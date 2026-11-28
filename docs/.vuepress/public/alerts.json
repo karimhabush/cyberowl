@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T23:08:07.467204+00:00",
+  "generated_at": "2026-11-28T21:59:39.062786+00:00",
   "sources": {
     "US-CERT": {
       "items": [
@@ -74,64 +74,64 @@
     "VulDB": {
       "items": [
         {
-          "title": "CVE-2026-107967  HCL Verse for Android prior 14.5.16 Decryption risky encryption",
-          "link": "https://vuldb.com/vuln/445032",
-          "date": "Fri, 27 Nov 2026 23:34:27 +0100",
-          "description": "A vulnerability classified as problematic has been found in HCL Verse for Android prior 14.5.16. This issue affects some unknown processing of the component Decryption. The manipulation leads to risky"
+          "title": "CVE-2026-138315  CodeAstro Student Management System 1.0.1 REST API sms/api.py student authorization",
+          "link": "https://vuldb.com/vuln/445140",
+          "date": "Sat, 28 Nov 2026 22:20:37 +0100",
+          "description": "A vulnerability identified as problematic has been detected in CodeAstro Student Management System 1.0.1. This affects an unknown part of the file sms/api.py of the component REST API. The manipulatio"
         },
         {
-          "title": "CVE-2026-138113  metadist synaplan up to 5.6.6 Legacy Api PHP WordPress-compatibility Endpoint LegacyApiController.php getUserIdFromRequest user_id missing authentication (GHSA-phrw-3wm4-3xcx)",
-          "link": "https://vuldb.com/vuln/445031",
-          "date": "Fri, 27 Nov 2026 22:05:47 +0100",
-          "description": "A vulnerability described as critical has been identified in metadist synaplan up to 5.6.6. This vulnerability affects the function getUserIdFromRequest of the file backend/src/Controller/LegacyApiCon"
+          "title": "CVE-2026-138314  RT-Thread up to 5.3.0 PCI MSI Driver/MSI-X Driver msi.c msix_table_remap array index (Issue 11985)",
+          "link": "https://vuldb.com/vuln/445139",
+          "date": "Sat, 28 Nov 2026 22:20:32 +0100",
+          "description": "A vulnerability categorized as critical has been discovered in RT-Thread up to 5.3.0. Affected by this issue is the function msix_table_remap of the file components/drivers/pci/msi/msi.c of the compon"
         },
         {
-          "title": "CVE-2026-138112  metadist synaplan up to 5.6.6 Legacy API Endpoint LegacyApiController.php createApiKey authorization (GHSA-phrw-3wm4-3xcx)",
-          "link": "https://vuldb.com/vuln/445030",
-          "date": "Fri, 27 Nov 2026 22:03:16 +0100",
-          "description": "A vulnerability marked as critical has been reported in metadist synaplan up to 5.6.6. This affects the function createApiKey of the file backend/src/Controller/LegacyApiController.php of the componen"
+          "title": "CVE-2026-138313  RT-Thread up to 5.3.0 Graphic Device Driver graphic.c _graphic_read/_graphic_write pos out-of-bounds write (Issue 11969)",
+          "link": "https://vuldb.com/vuln/445138",
+          "date": "Sat, 28 Nov 2026 22:20:27 +0100",
+          "description": "A vulnerability was found in RT-Thread up to 5.3.0. It has been rated as critical. Affected by this vulnerability is the function _graphic_read/_graphic_write of the file components/drivers/graphic/gr"
         },
         {
-          "title": "CVE-2026-138111  Armur-Ai Pentest-Swarm-AI up to 0.3.7 Exploit Executor executor.go executeWithVars improper authorization (Issue 93)",
-          "link": "https://vuldb.com/vuln/445029",
-          "date": "Fri, 27 Nov 2026 22:03:12 +0100",
-          "description": "A vulnerability labeled as critical has been found in Armur-Ai Pentest-Swarm-AI up to 0.3.7. Affected by this issue is the function executeWithVars of the file internal/agent/exploit/executor.go of th"
+          "title": "CVE-2026-138312  RT-Thread up to 5.3.0 POSIX Pipe IPC Driver pipe.c pipe_fops_ioctl out-of-bounds write (Issue 11958)",
+          "link": "https://vuldb.com/vuln/445137",
+          "date": "Sat, 28 Nov 2026 22:20:22 +0100",
+          "description": "A vulnerability was found in RT-Thread up to 5.3.0. It has been declared as problematic. Affected is the function pipe_fops_ioctl of the file components/drivers/ipc/pipe.c of the component POSIX Pipe"
         },
         {
-          "title": "CVE-2026-138110  VXControl PentAGI up to 2.2.0 Docker API sandbox.go parseSandboxReport failing open (Issue 486)",
-          "link": "https://vuldb.com/vuln/445028",
-          "date": "Fri, 27 Nov 2026 22:03:08 +0100",
-          "description": "A vulnerability identified as critical has been detected in VXControl PentAGI up to 2.2.0. Affected by this vulnerability is the function parseSandboxReport of the file backend/pkg/docker/sandbox.go o"
+          "title": "CVE-2026-138311  RT-Thread 5.3.0 9PFS Filesystem Driver dfs_9pfs.c get_rx_value64_of type conversion (Issue 11868)",
+          "link": "https://vuldb.com/vuln/445136",
+          "date": "Sat, 28 Nov 2026 22:20:17 +0100",
+          "description": "A vulnerability was found in RT-Thread 5.3.0. It has been classified as critical. This impacts the function get_rx_value64_of of the file components/dfs/dfs_v1/filesystems/9pfs/dfs_9pfs.c of the compo"
         },
         {
-          "title": "CVE-2026-138109  davenardella snap7 up to 1.4.3 S7 Server WriteVar Request src/core/s7_server.cpp PerformFunctionWrite ItemsCount stack-based overflow (Issue 42)",
-          "link": "https://vuldb.com/vuln/445027",
-          "date": "Fri, 27 Nov 2026 22:03:03 +0100",
-          "description": "A vulnerability categorized as critical has been discovered in davenardella snap7 up to 1.4.3. Affected is the function TS7Worker::PerformFunctionWrite of the file src/core/s7_server.cpp of the compon"
+          "title": "CVE-2026-138310  lettoz libnodave up to 0.8.5 nodave.c _daveReadISOPacket out-of-bounds write",
+          "link": "https://vuldb.com/vuln/445135",
+          "date": "Sat, 28 Nov 2026 22:20:12 +0100",
+          "description": "A vulnerability was found in lettoz libnodave up to 0.8.5 and classified as problematic. This affects the function _daveReadISOPacket of the file nodave.c. The manipulation results in out-of-bounds wr"
         },
         {
-          "title": "CVE-2026-138108  plexand-ai plandex up to 2.2.1 Server settings_helpers.go GetPlanSettings failing open (Issue 377)",
-          "link": "https://vuldb.com/vuln/445026",
-          "date": "Fri, 27 Nov 2026 22:02:53 +0100",
-          "description": "A vulnerability was found in plexand-ai plandex up to 2.2.1. It has been rated as problematic. This impacts the function GetPlanSettings of the file app/server/db/settings_helpers.go of the component"
+          "title": "CVE-2026-138309  lettoz libnodave up to 0.8.5 S7 Response PDU nodave.c _daveSetupReceivedPDU out-of-bounds",
+          "link": "https://vuldb.com/vuln/445134",
+          "date": "Sat, 28 Nov 2026 22:20:05 +0100",
+          "description": "A vulnerability has been found in lettoz libnodave up to 0.8.5 and classified as critical. The impacted element is the function _daveSetupReceivedPDU of the file nodave.c of the component S7 Response"
         },
         {
-          "title": "CVE-2026-138107  nextlevelbuilder GoClaw up to 3.15.0-beta.233 Gateway Sandbox cmd/gateway_setup.go setupToolRegistry failing open (Issue 1651)",
-          "link": "https://vuldb.com/vuln/445025",
-          "date": "Fri, 27 Nov 2026 22:02:49 +0100",
-          "description": "A vulnerability was found in nextlevelbuilder GoClaw up to 3.15.0-beta.233. It has been declared as critical. This affects the function setupToolRegistry of the file cmd/gateway_setup.go of the compon"
+          "title": "CVE-2026-138308  Ylianst MeshCentral up to 1.3.1 meshuser.js serverCommandAddDeviceUser rights privileges management",
+          "link": "https://vuldb.com/vuln/445133",
+          "date": "Sat, 28 Nov 2026 22:04:11 +0100",
+          "description": "A vulnerability, which was classified as critical, was found in Ylianst MeshCentral up to 1.3.1. The affected element is the function serverCommandAddDeviceUser of the file meshuser.js. Executing a ma"
         },
         {
-          "title": "CVE-2026-138106  Sipeed PicoClaw up to 0.5.3 Process Approval Hook pkg/agent/agent.go ReloadProviderAndConfig improper authorization (Issue 3456)",
-          "link": "https://vuldb.com/vuln/445024",
-          "date": "Fri, 27 Nov 2026 22:02:45 +0100",
-          "description": "A vulnerability was found in Sipeed PicoClaw up to 0.5.3. It has been classified as critical. The impacted element is the function ReloadProviderAndConfig of the file pkg/agent/agent.go of the compone"
+          "title": "CVE-2026-126988  Crmperks Database for Contact Form 7 up to 1.5.6 on WordPress Form Submission Endpoint post_id cross site scripting",
+          "link": "https://vuldb.com/vuln/445132",
+          "date": "Sat, 28 Nov 2026 21:01:26 +0100",
+          "description": "A vulnerability, which was classified as problematic, has been found in Crmperks Database for Contact Form 7, WPforms and Elementor forms Plugin up to 1.5.6 on WordPress. Impacted is an unknown functi"
         },
         {
-          "title": "CVE-2026-138105  ssssssss-team magic-api 2.2.2 Datasource JDBC Test Endpoint test driverClassName code injection (Issue 140)",
-          "link": "https://vuldb.com/vuln/445023",
-          "date": "Fri, 27 Nov 2026 21:53:05 +0100",
-          "description": "A vulnerability was found in ssssssss-team magic-api 2.2.2 and classified as critical. The affected element is an unknown function of the file /magic/web/datasource/jdbc/test of the component Datasour"
+          "title": "CVE-2026-138307  itsourcecode Stock Management System 1.0 createProduct.php productName sql injection",
+          "link": "https://vuldb.com/vuln/445131",
+          "date": "Sat, 28 Nov 2026 20:25:33 +0100",
+          "description": "A vulnerability classified as critical was found in itsourcecode Stock Management System 1.0. This issue affects some unknown processing of the file /php_action/createProduct.php. Such manipulation of"
         }
       ]
     },
@@ -327,70 +327,67 @@
         }
       ]
     },
-    "ZERODAYINITIATIVE": {
-      "items": []
-    },
     "OBS-Vigilance": {
       "items": [
         {
-          "title": "AMD Processor: information disclosure via Transient Scheduler Attack",
-          "link": "https://vigilance.fr/vulnerability/AMD-Processor-information-disclosure-via-Transient-Scheduler-Attack-53168",
+          "title": "Docker Desktop: read-write access via Unix Socket Port Forwards",
+          "link": "https://vigilance.fr/vulnerability/Docker-Desktop-read-write-access-via-Unix-Socket-Port-Forwards-52729",
           "date": "Visit link for details",
-          "description": "An attacker can bypass access restrictions to data of AMD Processor, via Transient Scheduler Attack, in order to read sensitive information..."
+          "description": "An attacker can bypass access restrictions of Docker Desktop, via Unix Socket Port Forwards, in order to read or alter data..."
         },
         {
-          "title": "QEMU: user access via 9pfs FID Path Mutation",
-          "link": "https://vigilance.fr/vulnerability/QEMU-user-access-via-9pfs-FID-Path-Mutation-52716",
+          "title": "libX11: multiple vulnerabilities dated 28/09/2026",
+          "link": "https://vigilance.fr/vulnerability/libX11-multiple-vulnerabilities-dated-28-09-2026-52728",
           "date": "Visit link for details",
-          "description": "An attacker, in a guest system, can bypass restrictions of QEMU, via 9pfs FID Path Mutation, in order to gain user privileges..."
+          "description": "An attacker can use several vulnerabilities of libX11, dated 28/09/2026..."
         },
         {
-          "title": "Adminer: file write via UTF-8 BOM Bypass",
-          "link": "https://vigilance.fr/vulnerability/Adminer-file-write-via-UTF-8-BOM-Bypass-52715",
+          "title": "Kubernetes kubectl: directory traversal via Windows Cp",
+          "link": "https://vigilance.fr/vulnerability/Kubernetes-kubectl-directory-traversal-via-Windows-Cp-52727",
           "date": "Visit link for details",
-          "description": "An attacker can bypass access restrictions of Adminer, via UTF-8 BOM Bypass, in order to alter files..."
+          "description": "An attacker can traverse directories of Kubernetes kubectl, via Windows Cp, in order to write a file outside the service root path..."
         },
         {
-          "title": "DOMPurify: Cross Site Scripting via IN_PLACE Sanitization",
-          "link": "https://vigilance.fr/vulnerability/DOMPurify-Cross-Site-Scripting-via-IN-PLACE-Sanitization-52713",
+          "title": "ImageMagick: multiple vulnerabilities dated 28/09/2026",
+          "link": "https://vigilance.fr/vulnerability/ImageMagick-multiple-vulnerabilities-dated-28-09-2026-52726",
           "date": "Visit link for details",
-          "description": "An attacker can trigger a Cross Site Scripting of DOMPurify, via IN_PLACE Sanitization, in order to run JavaScript code in the context of the web site..."
+          "description": "An attacker can use several vulnerabilities of ImageMagick, dated 28/09/2026..."
         },
         {
-          "title": "HAProxy: multiple vulnerabilities dated 25/09/2026",
-          "link": "https://vigilance.fr/vulnerability/HAProxy-multiple-vulnerabilities-dated-25-09-2026-52712",
+          "title": "libheif: multiple vulnerabilities dated 28/09/2026",
+          "link": "https://vigilance.fr/vulnerability/libheif-multiple-vulnerabilities-dated-28-09-2026-52724",
           "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of HAProxy, dated 25/09/2026..."
+          "description": "An attacker can use several vulnerabilities of libheif, dated 28/09/2026..."
         },
         {
-          "title": "Linux kernel: multiple vulnerabilities dated 25/09/2026",
-          "link": "https://vigilance.fr/vulnerability/Linux-kernel-multiple-vulnerabilities-dated-25-09-2026-52711",
+          "title": "Linux kernel: multiple vulnerabilities dated 28/09/2026",
+          "link": "https://vigilance.fr/vulnerability/Linux-kernel-multiple-vulnerabilities-dated-28-09-2026-52723",
           "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of the Linux kernel, dated 25/09/2026..."
+          "description": "An attacker can use several vulnerabilities of the Linux kernel, dated 28/09/2026..."
         },
         {
-          "title": "IBM i: file read/write via Network Authentication Service",
-          "link": "https://vigilance.fr/vulnerability/IBM-i-file-read-write-via-Network-Authentication-Service-52710",
+          "title": "Oj: multiple vulnerabilities dated 28/09/2026",
+          "link": "https://vigilance.fr/vulnerability/Oj-multiple-vulnerabilities-dated-28-09-2026-52722",
           "date": "Visit link for details",
-          "description": "An attacker can bypass access restrictions of IBM i, via Network Authentication Service, in order to read or alter files..."
+          "description": "An attacker can use several vulnerabilities of Oj, dated 28/09/2026..."
         },
         {
-          "title": "Notepad++: multiple vulnerabilities dated 24/09/2026",
-          "link": "https://vigilance.fr/vulnerability/Notepad-multiple-vulnerabilities-dated-24-09-2026-52708",
+          "title": "Lemonldap-NG: three vulnerabilities dated 28/09/2026",
+          "link": "https://vigilance.fr/vulnerability/Lemonldap-NG-three-vulnerabilities-dated-28-09-2026-52721",
           "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of Notepad++, dated 24/09/2026..."
+          "description": "An attacker can use several vulnerabilities of Lemonldap::NG, dated 28/09/2026..."
         },
         {
-          "title": "Python Core: denial of service via Http.cookiejar Other Domains Removal",
-          "link": "https://vigilance.fr/vulnerability/Python-Core-denial-of-service-via-Http-cookiejar-Other-Domains-Removal-53137",
+          "title": "Incus: multiple vulnerabilities dated 28/09/2026",
+          "link": "https://vigilance.fr/vulnerability/Incus-multiple-vulnerabilities-dated-28-09-2026-52720",
           "date": "Visit link for details",
-          "description": "An attacker can cause a fatal error of Python Core, via Http.cookiejar Other Domains Removal, in order to trigger a denial of service..."
+          "description": "An attacker can use several vulnerabilities of Incus, dated 28/09/2026..."
         },
         {
-          "title": "Red Hat Ansible Automation Platform: multiple vulnerabilities dated 24/09/2026",
-          "link": "https://vigilance.fr/vulnerability/Red-Hat-Ansible-Automation-Platform-multiple-vulnerabilities-dated-24-09-2026-52703",
+          "title": "Ghostscript: buffer overflow via JPEG 2000 Output Adapter",
+          "link": "https://vigilance.fr/vulnerability/Ghostscript-buffer-overflow-via-JPEG-2000-Output-Adapter-52719",
           "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of Red Hat Ansible Automation Platform, dated 24/09/2026..."
+          "description": "An attacker can trigger a buffer overflow of Ghostscript, via JPEG 2000 Output Adapter, in order to trigger a denial of service, and possibly to run code..."
         }
       ]
     },
@@ -457,6 +454,9 @@
           "description": "Microsoft a publié une mise à jour de sécurité qui permet de corriger des   vulnérabilités affectant le navigateur Microsoft Edge. L’exploitation de ces vulnérabilités peut permettre à un…"
         }
       ]
+    },
+    "ZERODAYINITIATIVE": {
+      "items": []
     }
   }
 }
