@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T21:59:39.062786+00:00",
+  "generated_at": "2026-11-29T22:00:01.872145+00:00",
   "sources": {
     "US-CERT": {
       "items": [
@@ -65,75 +65,78 @@
         }
       ]
     },
-    "CERT-FR": {
+    "IBM-X-FORCE-EXCHANGE": {
       "items": []
     },
-    "IBM-X-FORCE-EXCHANGE": {
+    "CERT-FR": {
       "items": []
     },
     "VulDB": {
       "items": [
         {
-          "title": "CVE-2026-138315  CodeAstro Student Management System 1.0.1 REST API sms/api.py student authorization",
-          "link": "https://vuldb.com/vuln/445140",
-          "date": "Sat, 28 Nov 2026 22:20:37 +0100",
-          "description": "A vulnerability identified as problematic has been detected in CodeAstro Student Management System 1.0.1. This affects an unknown part of the file sms/api.py of the component REST API. The manipulatio"
+          "title": "CVE-2026-95821  Zephyr Project up to 4.3.1 SOCKS5 Client socks.c socks5_tcp_connect use after free",
+          "link": "https://vuldb.com/vuln/445274",
+          "date": "Sun, 29 Nov 2026 22:24:39 +0100",
+          "description": "A vulnerability has been found in Zephyr Project Zephyr up to 4.3.1 and classified as critical. This issue affects the function socks5_tcp_connect of the file subsys/net/lib/socks/socks.c of the compo"
         },
         {
-          "title": "CVE-2026-138314  RT-Thread up to 5.3.0 PCI MSI Driver/MSI-X Driver msi.c msix_table_remap array index (Issue 11985)",
-          "link": "https://vuldb.com/vuln/445139",
-          "date": "Sat, 28 Nov 2026 22:20:32 +0100",
-          "description": "A vulnerability categorized as critical has been discovered in RT-Thread up to 5.3.0. Affected by this issue is the function msix_table_remap of the file components/drivers/pci/msi/msi.c of the compon"
+          "title": "CVE-2026-104378  ZephyrProject Zephyr up to 4.3.1/4.4.x I3C Controller Driver drivers/i3c/i3c_dw.c z_vrfy_i3c_do_ccc num_targets out-of-bounds write",
+          "link": "https://vuldb.com/vuln/445273",
+          "date": "Sun, 29 Nov 2026 22:24:02 +0100",
+          "description": "A vulnerability, which was classified as very critical, was found in ZephyrProject Zephyr up to 4.3.1/4.4.x. This vulnerability affects the function z_vrfy_i3c_do_ccc of the file drivers/i3c/i3c_dw.c"
         },
         {
-          "title": "CVE-2026-138313  RT-Thread up to 5.3.0 Graphic Device Driver graphic.c _graphic_read/_graphic_write pos out-of-bounds write (Issue 11969)",
-          "link": "https://vuldb.com/vuln/445138",
-          "date": "Sat, 28 Nov 2026 22:20:27 +0100",
-          "description": "A vulnerability was found in RT-Thread up to 5.3.0. It has been rated as critical. Affected by this vulnerability is the function _graphic_read/_graphic_write of the file components/drivers/graphic/gr"
+          "title": "CVE-2026-130477  Zephyr Project up to 1.12.0 User-Mode Object Management userspace.c unref_check heap-based overflow",
+          "link": "https://vuldb.com/vuln/445272",
+          "date": "Sun, 29 Nov 2026 22:23:30 +0100",
+          "description": "A vulnerability, which was classified as very critical, has been found in Zephyr Project Zephyr up to 1.12.0. This affects the function unref_check of the file kernel/userspace/userspace.c of the comp"
         },
         {
-          "title": "CVE-2026-138312  RT-Thread up to 5.3.0 POSIX Pipe IPC Driver pipe.c pipe_fops_ioctl out-of-bounds write (Issue 11958)",
-          "link": "https://vuldb.com/vuln/445137",
-          "date": "Sat, 28 Nov 2026 22:20:22 +0100",
-          "description": "A vulnerability was found in RT-Thread up to 5.3.0. It has been declared as problematic. Affected is the function pipe_fops_ioctl of the file components/drivers/ipc/pipe.c of the component POSIX Pipe"
+          "title": "CVE-2026-104376  Zephyr Project up to 4.3.1/4.4.x Object Core kernel/obj_core.c k_obj_core_link memory corruption",
+          "link": "https://vuldb.com/vuln/445271",
+          "date": "Sun, 29 Nov 2026 22:22:57 +0100",
+          "description": "A vulnerability classified as very critical was found in Zephyr Project Zephyr up to 4.3.1/4.4.x. Affected by this issue is the function k_obj_core_link of the file kernel/obj_core.c of the component"
         },
         {
-          "title": "CVE-2026-138311  RT-Thread 5.3.0 9PFS Filesystem Driver dfs_9pfs.c get_rx_value64_of type conversion (Issue 11868)",
-          "link": "https://vuldb.com/vuln/445136",
-          "date": "Sat, 28 Nov 2026 22:20:17 +0100",
-          "description": "A vulnerability was found in RT-Thread 5.3.0. It has been classified as critical. This impacts the function get_rx_value64_of of the file components/dfs/dfs_v1/filesystems/9pfs/dfs_9pfs.c of the compo"
+          "title": "CVE-2026-104930  Zephyr Project up to 4.3.1/4.4.x Ethernet Driver eth_stm32_hal_v2.c eth_stm32_rx denial of service",
+          "link": "https://vuldb.com/vuln/445270",
+          "date": "Sun, 29 Nov 2026 22:22:50 +0100",
+          "description": "A vulnerability classified as critical has been found in Zephyr Project Zephyr up to 4.3.1/4.4.x. Affected by this vulnerability is the function eth_stm32_rx of the file drivers/ethernet/eth_stm32_hal"
         },
         {
-          "title": "CVE-2026-138310  lettoz libnodave up to 0.8.5 nodave.c _daveReadISOPacket out-of-bounds write",
-          "link": "https://vuldb.com/vuln/445135",
-          "date": "Sat, 28 Nov 2026 22:20:12 +0100",
-          "description": "A vulnerability was found in lettoz libnodave up to 0.8.5 and classified as problematic. This affects the function _daveReadISOPacket of the file nodave.c. The manipulation results in out-of-bounds wr"
+          "title": "CVE-2026-102961  Zephyr Project up to 4.3.1/4.4.x Fragment Reassembly ipv6_fragment.c reassemble_packet race condition",
+          "link": "https://vuldb.com/vuln/445269",
+          "date": "Sun, 29 Nov 2026 22:22:31 +0100",
+          "description": "A vulnerability described as critical has been identified in Zephyr Project Zephyr up to 4.3.1/4.4.x. Affected is the function reassemble_packet of the file subsys/net/ip/ipv6_fragment.c of the compon"
         },
         {
-          "title": "CVE-2026-138309  lettoz libnodave up to 0.8.5 S7 Response PDU nodave.c _daveSetupReceivedPDU out-of-bounds",
-          "link": "https://vuldb.com/vuln/445134",
-          "date": "Sat, 28 Nov 2026 22:20:05 +0100",
-          "description": "A vulnerability has been found in lettoz libnodave up to 0.8.5 and classified as critical. The impacted element is the function _daveSetupReceivedPDU of the file nodave.c of the component S7 Response"
+          "title": "CVE-2026-105415  ZephyrProject Zephyr up to 4.4.x Espressif MCPWM PWM driver pwm_mc_esp32.c mcpwm_esp32_set_cycles channel_idx out-of-bounds",
+          "link": "https://vuldb.com/vuln/445268",
+          "date": "Sun, 29 Nov 2026 22:22:24 +0100",
+          "description": "A vulnerability marked as very critical has been reported in ZephyrProject Zephyr up to 4.4.x. This impacts the function mcpwm_esp32_set_cycles of the file drivers/pwm/pwm_mc_esp32.c of the component"
         },
         {
-          "title": "CVE-2026-138308  Ylianst MeshCentral up to 1.3.1 meshuser.js serverCommandAddDeviceUser rights privileges management",
-          "link": "https://vuldb.com/vuln/445133",
-          "date": "Sat, 28 Nov 2026 22:04:11 +0100",
-          "description": "A vulnerability, which was classified as critical, was found in Ylianst MeshCentral up to 1.3.1. The affected element is the function serverCommandAddDeviceUser of the file meshuser.js. Executing a ma"
+          "title": "CVE-2026-104379  Zephyr Project up to 4.3.1/4.4.x Network Interface subsys/net/ip/net_if.c net_if_try_send_data use after free",
+          "link": "https://vuldb.com/vuln/445267",
+          "date": "Sun, 29 Nov 2026 22:21:29 +0100",
+          "description": "A vulnerability labeled as critical has been found in Zephyr Project Zephyr up to 4.3.1/4.4.x. This affects the function net_if_try_send_data of the file subsys/net/ip/net_if.c of the component Networ"
         },
         {
-          "title": "CVE-2026-126988  Crmperks Database for Contact Form 7 up to 1.5.6 on WordPress Form Submission Endpoint post_id cross site scripting",
-          "link": "https://vuldb.com/vuln/445132",
-          "date": "Sat, 28 Nov 2026 21:01:26 +0100",
-          "description": "A vulnerability, which was classified as problematic, has been found in Crmperks Database for Contact Form 7, WPforms and Elementor forms Plugin up to 1.5.6 on WordPress. Impacted is an unknown functi"
+          "title": "CVE-2026-104377  ZephyrProject Zephyr up to 4.3.1/4.4.x Tftp Client Library tftp_client.c tftp_get/tftp_put/send_data error.msg out-of-bounds",
+          "link": "https://vuldb.com/vuln/445266",
+          "date": "Sun, 29 Nov 2026 22:21:10 +0100",
+          "description": "A vulnerability identified as problematic has been detected in ZephyrProject Zephyr up to 4.3.1/4.4.x. The impacted element is the function tftp_get/tftp_put/send_data of the file subsys/net/lib/tftp/"
         },
         {
-          "title": "CVE-2026-138307  itsourcecode Stock Management System 1.0 createProduct.php productName sql injection",
-          "link": "https://vuldb.com/vuln/445131",
-          "date": "Sat, 28 Nov 2026 20:25:33 +0100",
-          "description": "A vulnerability classified as critical was found in itsourcecode Stock Management System 1.0. This issue affects some unknown processing of the file /php_action/createProduct.php. Such manipulation of"
+          "title": "CVE-2026-104929  Zephyr Project up to 4.4.x STM32WBA HCI Driver hci_stm32wba.c BLECB_Indication input validation",
+          "link": "https://vuldb.com/vuln/445265",
+          "date": "Sun, 29 Nov 2026 22:20:29 +0100",
+          "description": "A vulnerability categorized as critical has been discovered in Zephyr Project Zephyr up to 4.4.x. The affected element is the function BLECB_Indication of the file drivers/bluetooth/hci/hci_stm32wba.c"
         }
       ]
+    },
+    "ZERODAYINITIATIVE": {
+      "items": []
     },
     "HK-CERT": {
       "items": [
@@ -263,6 +266,70 @@
         }
       ]
     },
+    "OBS-Vigilance": {
+      "items": [
+        {
+          "title": "Python Core: file deletion via tempfile.TemporaryDirectory",
+          "link": "https://vigilance.fr/vulnerability/Python-Core-file-deletion-via-tempfile-TemporaryDirectory-52741",
+          "date": "Visit link for details",
+          "description": "An attacker can bypass access restrictions of Python Core, via tempfile."
+        },
+        {
+          "title": "Grafana: four vulnerabilities dated 29/09/2026",
+          "link": "https://vigilance.fr/vulnerability/Grafana-four-vulnerabilities-dated-29-09-2026-52738",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of Grafana, dated 29/09/2026..."
+        },
+        {
+          "title": "Wind River VxWorks: four vulnerabilities dated 29/09/2026",
+          "link": "https://vigilance.fr/vulnerability/Wind-River-VxWorks-four-vulnerabilities-dated-29-09-2026-52736",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of Wind River VxWorks, dated 29/09/2026..."
+        },
+        {
+          "title": "libpng: use after free via png_read_end()",
+          "link": "https://vigilance.fr/vulnerability/libpng-use-after-free-via-png-read-end-52734",
+          "date": "Visit link for details",
+          "description": "An attacker can force the reuse of a freed memory area of libpng, via png_read_end(), in order to trigger a denial of service, and possibly to run code..."
+        },
+        {
+          "title": "groff: code execution dated 29/09/2026",
+          "link": "https://vigilance.fr/vulnerability/groff-code-execution-dated-29-09-2026-52733",
+          "date": "Visit link for details",
+          "description": "An attacker can use a vulnerability of groff, dated 29/09/2026, in order to run code..."
+        },
+        {
+          "title": "PCRE2: buffer overflow via JIT Matching",
+          "link": "https://vigilance.fr/vulnerability/PCRE2-buffer-overflow-via-JIT-Matching-52732",
+          "date": "Visit link for details",
+          "description": "An attacker can trigger a buffer overflow of PCRE2, via JIT Matching, in order to trigger a denial of service, and possibly to run code..."
+        },
+        {
+          "title": "Perl DBI: three vulnerabilities dated 29/09/2026",
+          "link": "https://vigilance.fr/vulnerability/Perl-DBI-three-vulnerabilities-dated-29-09-2026-52731",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of Perl DBI, dated 29/09/2026..."
+        },
+        {
+          "title": "Flatpak: multiple vulnerabilities dated 29/09/2026",
+          "link": "https://vigilance.fr/vulnerability/Flatpak-multiple-vulnerabilities-dated-29-09-2026-52730",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of Flatpak, dated 29/09/2026..."
+        },
+        {
+          "title": "Docker Desktop: read-write access via Unix Socket Port Forwards",
+          "link": "https://vigilance.fr/vulnerability/Docker-Desktop-read-write-access-via-Unix-Socket-Port-Forwards-52729",
+          "date": "Visit link for details",
+          "description": "An attacker can bypass access restrictions of Docker Desktop, via Unix Socket Port Forwards, in order to read or alter data..."
+        },
+        {
+          "title": "libX11: multiple vulnerabilities dated 28/09/2026",
+          "link": "https://vigilance.fr/vulnerability/libX11-multiple-vulnerabilities-dated-28-09-2026-52728",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of libX11, dated 28/09/2026..."
+        }
+      ]
+    },
     "CA-CCS": {
       "items": [
         {
@@ -324,70 +391,6 @@
           "link": "https://www.cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1205",
           "date": "2026-11-25",
           "description": "Visit link for details"
-        }
-      ]
-    },
-    "OBS-Vigilance": {
-      "items": [
-        {
-          "title": "Docker Desktop: read-write access via Unix Socket Port Forwards",
-          "link": "https://vigilance.fr/vulnerability/Docker-Desktop-read-write-access-via-Unix-Socket-Port-Forwards-52729",
-          "date": "Visit link for details",
-          "description": "An attacker can bypass access restrictions of Docker Desktop, via Unix Socket Port Forwards, in order to read or alter data..."
-        },
-        {
-          "title": "libX11: multiple vulnerabilities dated 28/09/2026",
-          "link": "https://vigilance.fr/vulnerability/libX11-multiple-vulnerabilities-dated-28-09-2026-52728",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of libX11, dated 28/09/2026..."
-        },
-        {
-          "title": "Kubernetes kubectl: directory traversal via Windows Cp",
-          "link": "https://vigilance.fr/vulnerability/Kubernetes-kubectl-directory-traversal-via-Windows-Cp-52727",
-          "date": "Visit link for details",
-          "description": "An attacker can traverse directories of Kubernetes kubectl, via Windows Cp, in order to write a file outside the service root path..."
-        },
-        {
-          "title": "ImageMagick: multiple vulnerabilities dated 28/09/2026",
-          "link": "https://vigilance.fr/vulnerability/ImageMagick-multiple-vulnerabilities-dated-28-09-2026-52726",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of ImageMagick, dated 28/09/2026..."
-        },
-        {
-          "title": "libheif: multiple vulnerabilities dated 28/09/2026",
-          "link": "https://vigilance.fr/vulnerability/libheif-multiple-vulnerabilities-dated-28-09-2026-52724",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of libheif, dated 28/09/2026..."
-        },
-        {
-          "title": "Linux kernel: multiple vulnerabilities dated 28/09/2026",
-          "link": "https://vigilance.fr/vulnerability/Linux-kernel-multiple-vulnerabilities-dated-28-09-2026-52723",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of the Linux kernel, dated 28/09/2026..."
-        },
-        {
-          "title": "Oj: multiple vulnerabilities dated 28/09/2026",
-          "link": "https://vigilance.fr/vulnerability/Oj-multiple-vulnerabilities-dated-28-09-2026-52722",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of Oj, dated 28/09/2026..."
-        },
-        {
-          "title": "Lemonldap-NG: three vulnerabilities dated 28/09/2026",
-          "link": "https://vigilance.fr/vulnerability/Lemonldap-NG-three-vulnerabilities-dated-28-09-2026-52721",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of Lemonldap::NG, dated 28/09/2026..."
-        },
-        {
-          "title": "Incus: multiple vulnerabilities dated 28/09/2026",
-          "link": "https://vigilance.fr/vulnerability/Incus-multiple-vulnerabilities-dated-28-09-2026-52720",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of Incus, dated 28/09/2026..."
-        },
-        {
-          "title": "Ghostscript: buffer overflow via JPEG 2000 Output Adapter",
-          "link": "https://vigilance.fr/vulnerability/Ghostscript-buffer-overflow-via-JPEG-2000-Output-Adapter-52719",
-          "date": "Visit link for details",
-          "description": "An attacker can trigger a buffer overflow of Ghostscript, via JPEG 2000 Output Adapter, in order to trigger a denial of service, and possibly to run code..."
         }
       ]
     },
@@ -454,9 +457,6 @@
           "description": "Microsoft a publié une mise à jour de sécurité qui permet de corriger des   vulnérabilités affectant le navigateur Microsoft Edge. L’exploitation de ces vulnérabilités peut permettre à un…"
         }
       ]
-    },
-    "ZERODAYINITIATIVE": {
-      "items": []
     }
   }
 }
