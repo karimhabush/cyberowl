@@ -4,14 +4,14 @@
 
  |Title|Description|Date|
  |---|---|---|
- |[Apache Struts security advisory (AV26-1218)](https://www.cyber.gc.ca/en/alerts-advisories/apache-struts-security-advisory-av26-1218)|Visit link for details|2026-12-01|
- |[Zyxel security advisory (AV26-1217)](https://www.cyber.gc.ca/en/alerts-advisories/zyxel-security-advisory-av26-1217)|Visit link for details|2026-12-01|
- |[[Control systems] Codesys security advisory (AV26-1216)](https://www.cyber.gc.ca/en/alerts-advisories/control-systems-codesys-security-advisory-av26-1216)|Visit link for details|2026-12-01|
- |[[Control systems] ABB security advisory (AV26-1215)](https://www.cyber.gc.ca/en/alerts-advisories/control-systems-abb-security-advisory-av26-1215)|Visit link for details|2026-11-30|
- |[Dell security advisory (AV26-1213)](https://www.cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1213)|Visit link for details|2026-11-30|
- |[Drupal security advisory (AV26-1209) – Update 1](https://www.cyber.gc.ca/en/alerts-advisories/drupal-security-advisory-av26-1209)|Visit link for details|2026-11-27|
- |[GeoServer security advisory (AV26-1207) – Update 1](https://www.cyber.gc.ca/en/alerts-advisories/geoserver-security-advisory-av26-1207)|Visit link for details|2026-11-27|
- |[Mitel security advisory (AV26-1212)](https://www.cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1212)|Visit link for details|2026-11-27|
- |[PostgreSQL security advisory (AV26-1211)](https://www.cyber.gc.ca/en/alerts-advisories/postgresql-security-advisory-av26-1211)|Visit link for details|2026-11-26|
- |[Mitel security advisory (AV26-1184) – Update 1](https://www.cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1184)|Visit link for details|2026-11-25|
+ |[vBulletin security advisory (AV26-1226)](https://www.cyber.gc.ca/en/alerts-advisories/vbulletin-security-advisory-av26-1226)|Visit link for details|2026-12-03|
+ |[OpenText security advisory (AV26-1225)](https://www.cyber.gc.ca/en/alerts-advisories/opentext-security-advisory-av26-1225)|Visit link for details|2026-12-03|
+ |[JetBrains security advisory (AV26-1224)](https://www.cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1224)|Visit link for details|2026-12-03|
+ |[Citrix security advisory (AV26-1223)](https://www.cyber.gc.ca/en/alerts-advisories/citrix-security-advisory-av26-1223)|Visit link for details|2026-12-02|
+ |[Red Hat security advisory (AV26-1214)](https://www.cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1214)|Visit link for details|2026-12-02|
+ |[WatchGuard security advisory (AV26-1222)](https://www.cyber.gc.ca/en/alerts-advisories/watchguard-security-advisory-av26-1222)|Visit link for details|2026-12-02|
+ |[Veeam security advisory (AV26-777) – Update 1](https://www.cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777)|Visit link for details|2026-12-02|
+ |[[Control systems] Advantech security advisory (AV26-1221)](https://www.cyber.gc.ca/en/alerts-advisories/control-systems-advantech-security-advisory-av26-1221)|Visit link for details|2026-12-02|
+ |[HPE security advisory (AV26-1220)](https://www.cyber.gc.ca/en/alerts-advisories/hpe-security-advisory-av26-1220)|Visit link for details|2026-12-02|
+ |[Django security advisory (AV26-1219)](https://www.cyber.gc.ca/en/alerts-advisories/django-security-advisory-av26-1219)|Visit link for details|2026-12-02|
  
