@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:17:04.889881+00:00",
+  "generated_at": "2026-12-05T22:07:13.359722+00:00",
   "sources": {
     "US-CERT": {
       "items": [
@@ -65,73 +65,76 @@
         }
       ]
     },
+    "IBM-X-FORCE-EXCHANGE": {
+      "items": []
+    },
     "CERT-FR": {
       "items": []
     },
-    "IBM-X-FORCE-EXCHANGE": {
+    "ZERODAYINITIATIVE": {
       "items": []
     },
     "VulDB": {
       "items": [
         {
-          "title": "CVE-2026-145367  Istio up to 1.30.8/1.31.4/1.32.0 Ambient Mode null pointer dereference",
-          "link": "https://vuldb.com/vuln/450095",
-          "date": "Fri, 04 Dec 2026 22:51:12 +0100",
-          "description": "A vulnerability categorized as critical has been discovered in Istio up to 1.30.8/1.31.4/1.32.0. The impacted element is an unknown function of the component Ambient Mode. Executing a manipulation can"
+          "title": "CVE-2026-141014  Exactly WWW EWWW Image Optimizer Plugin up to 8.9.2 on WordPress cross site scripting",
+          "link": "https://vuldb.com/vuln/450672",
+          "date": "Sat, 05 Dec 2026 17:25:44 +0100",
+          "description": "A vulnerability marked as problematic has been reported in Exactly WWW EWWW Image Optimizer Plugin up to 8.9.2 on WordPress. Affected by this issue is some unknown functionality. The manipulation lead"
         },
         {
-          "title": "CVE-2026-145366  Istio up to 1.30.8/1.31.4/1.32.0 SAN san.go ExtractIDsFromSAN certificate validation",
-          "link": "https://vuldb.com/vuln/450094",
-          "date": "Fri, 04 Dec 2026 22:50:03 +0100",
-          "description": "A vulnerability was found in Istio up to 1.30.8/1.31.4/1.32.0. It has been rated as problematic. The affected element is the function ExtractIDsFromSAN of the file security/pkg/pki/util/san.go of the"
+          "title": "CVE-2026-141061  WPFunnels Team WPFunnels Plugin up to 3.13.9 on WordPress missing authentication",
+          "link": "https://vuldb.com/vuln/450671",
+          "date": "Sat, 05 Dec 2026 17:25:41 +0100",
+          "description": "A vulnerability labeled as problematic has been found in WPFunnels Team WPFunnels Plugin up to 3.13.9 on WordPress. Affected by this vulnerability is an unknown functionality. Executing a manipulation"
         },
         {
-          "title": "CVE-2026-145354  Avahi up to 0.9-rc5 EntryGroup EntryGroup.AddService allocation of resources",
-          "link": "https://vuldb.com/vuln/450093",
-          "date": "Fri, 04 Dec 2026 22:38:38 +0100",
-          "description": "A vulnerability was found in Avahi up to 0.9-rc5. It has been declared as problematic. Impacted is the function EntryGroup.AddService of the component EntryGroup. Such manipulation leads to allocation"
+          "title": "CVE-2026-141087  WPFunnels Mail Mint Plugin up to 1.32.1 on WordPress cross-site request forgery",
+          "link": "https://vuldb.com/vuln/450670",
+          "date": "Sat, 05 Dec 2026 17:25:39 +0100",
+          "description": "A vulnerability identified as problematic has been detected in WPFunnels Mail Mint Plugin up to 1.32.1 on WordPress. Affected is an unknown function. Performing a manipulation results in cross-site re"
         },
         {
-          "title": "CVE-2026-145360  epiral bb-browser up to 0.14.2 missing authentication",
-          "link": "https://vuldb.com/vuln/450092",
-          "date": "Fri, 04 Dec 2026 22:37:46 +0100",
-          "description": "A vulnerability was found in epiral bb-browser up to 0.14.2. It has been classified as critical. This issue affects some unknown processing. This manipulation causes missing authentication.This vuln"
+          "title": "CVE-2026-136050  Bold Grid W3 Total Cache Plugin up to 2.11.0 on WordPress cross site scripting",
+          "link": "https://vuldb.com/vuln/450669",
+          "date": "Sat, 05 Dec 2026 17:25:21 +0100",
+          "description": "A vulnerability categorized as problematic has been discovered in Bold Grid W3 Total Cache Plugin up to 2.11.0 on WordPress. This impacts an unknown function. Such manipulation leads to cross site scr"
         },
         {
-          "title": "CVE-2026-145361  libid3tag up to 0.16.4 ID3 Tag Parser src/parse.c id3_parse_latin1 integer overflow",
-          "link": "https://vuldb.com/vuln/450091",
-          "date": "Fri, 04 Dec 2026 22:37:33 +0100",
-          "description": "A vulnerability was found in libid3tag up to 0.16.4 and classified as critical. This vulnerability affects the function id3_parse_latin1 of the file src/parse.c of the component ID3 Tag Parser. The ma"
+          "title": "CVE-2026-137989  SpeedyCache Plugin up to 1.4.3 on WordPress cross site scripting",
+          "link": "https://vuldb.com/vuln/450668",
+          "date": "Sat, 05 Dec 2026 17:24:53 +0100",
+          "description": "A vulnerability was found in SpeedyCache Plugin up to 1.4.3 on WordPress. It has been rated as problematic. This affects an unknown function. This manipulation causes cross site scripting.This vulne"
         },
         {
-          "title": "CVE-2026-145355  Turso AgentFS up to 0.6.4 NFS Listener lookup filenames path traversal",
-          "link": "https://vuldb.com/vuln/450090",
-          "date": "Fri, 04 Dec 2026 22:36:47 +0100",
-          "description": "A vulnerability has been found in Turso AgentFS up to 0.6.4 and classified as very critical. This affects the function lookup of the component NFS Listener. The manipulation of the argument filenames"
+          "title": "CVE-2026-143982  WP SYNTEX Polylang Plugin up to 3.9.1 on WordPress cross site scripting",
+          "link": "https://vuldb.com/vuln/450667",
+          "date": "Sat, 05 Dec 2026 17:24:42 +0100",
+          "description": "A vulnerability was found in WP SYNTEX Polylang Plugin up to 3.9.1 on WordPress. It has been declared as problematic. The impacted element is an unknown function. The manipulation results in cross sit"
         },
         {
-          "title": "CVE-2026-145348  EnterpriseDB repmgr up to 5.5.1 config_file os command injection",
-          "link": "https://vuldb.com/vuln/450089",
-          "date": "Fri, 04 Dec 2026 22:36:35 +0100",
-          "description": "A vulnerability, which was classified as problematic, was found in EnterpriseDB repmgr up to 5.5.1. Affected by this issue is some unknown functionality. Executing a manipulation of the argument confi"
+          "title": "CVE-2026-141056  ExpressTech Quiz and Survey Master Plugin up to 11.3.2 on WordPress deserialization",
+          "link": "https://vuldb.com/vuln/450666",
+          "date": "Sat, 05 Dec 2026 17:24:24 +0100",
+          "description": "A vulnerability was found in ExpressTech Quiz and Survey Master Plugin up to 11.3.2 on WordPress. It has been classified as critical. The affected element is an unknown function. The manipulation lead"
         },
         {
-          "title": "CVE-2026-145365  Istio up to 1.30.7/1.31.3 ztunnel src/proxy.rs TraceParent::try_from out-of-bounds",
-          "link": "https://vuldb.com/vuln/450088",
-          "date": "Fri, 04 Dec 2026 22:36:28 +0100",
-          "description": "A vulnerability, which was classified as critical, has been found in Istio up to 1.30.7/1.31.3. Affected by this vulnerability is the function TraceParent::try_from of the file src/proxy.rs of the com"
+          "title": "CVE-2026-137991  SpeedyCache Plugin up to 1.4.3 on WordPress cross site scripting",
+          "link": "https://vuldb.com/vuln/450665",
+          "date": "Sat, 05 Dec 2026 16:22:20 +0100",
+          "description": "A vulnerability was found in SpeedyCache Plugin up to 1.4.3 on WordPress and classified as problematic. Impacted is an unknown function. Executing a manipulation can lead to cross site scripting.The"
         },
         {
-          "title": "CVE-2026-145358  Teycir markdownify-mcp up to 1.x safeFetch resource consumption",
-          "link": "https://vuldb.com/vuln/450087",
-          "date": "Fri, 04 Dec 2026 22:35:52 +0100",
-          "description": "A vulnerability classified as problematic was found in Teycir markdownify-mcp up to 1.x. Affected is the function safeFetch. Such manipulation leads to resource consumption.This vulnerability is doc"
+          "title": "CVE-2026-145571  mesop up to 1.3.4 _recursive_update_dataclass_from_json_obj state issue",
+          "link": "https://vuldb.com/vuln/450664",
+          "date": "Sat, 05 Dec 2026 16:11:33 +0100",
+          "description": "A vulnerability has been found in mesop up to 1.3.4 and classified as critical. This issue affects the function _recursive_update_dataclass_from_json_obj. Performing a manipulation results in state is"
         },
         {
-          "title": "CVE-2026-145238  Istio up to 1.30.7/1.31.3 Debug debuggen.go parseAndValidateDebugRequest null pointer dereference",
-          "link": "https://vuldb.com/vuln/450086",
-          "date": "Fri, 04 Dec 2026 22:35:48 +0100",
-          "description": "A vulnerability classified as critical has been found in Istio up to 1.30.7/1.31.3. This impacts the function parseAndValidateDebugRequest of the file pilot/pkg/xds/debuggen.go of the component Debug"
+          "title": "CVE-2026-145575  HAXWeb HAXcms up to 26.10.x File cross site scripting",
+          "link": "https://vuldb.com/vuln/450663",
+          "date": "Sat, 05 Dec 2026 16:11:20 +0100",
+          "description": "A vulnerability, which was classified as problematic, was found in HAXWeb HAXcms up to 26.10.x. This vulnerability affects unknown code of the component File Handler. Such manipulation leads to cross"
         }
       ]
     },
@@ -202,6 +205,54 @@
     "OBS-Vigilance": {
       "items": [
         {
+          "title": "SABnzbd: multiple vulnerabilities dated 05/10/2026",
+          "link": "https://vigilance.fr/vulnerability/SABnzbd-multiple-vulnerabilities-dated-05-10-2026-52792",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of SABnzbd, dated 05/10/2026..."
+        },
+        {
+          "title": "ruby-oauth2: information disclosure via Bearer Token",
+          "link": "https://vigilance.fr/vulnerability/ruby-oauth2-information-disclosure-via-Bearer-Token-52791",
+          "date": "Visit link for details",
+          "description": "An attacker can bypass access restrictions to data of ruby-oauth2, via Bearer Token, in order to read sensitive information..."
+        },
+        {
+          "title": "CUPS: double free via CUPS-Add-Modify-Class",
+          "link": "https://vigilance.fr/vulnerability/CUPS-double-free-via-CUPS-Add-Modify-Class-52790",
+          "date": "Visit link for details",
+          "description": "An attacker can force a double memory free of CUPS, via CUPS-Add-Modify-"
+        },
+        {
+          "title": "Zabbix: multiple vulnerabilities dated 05/10/2026",
+          "link": "https://vigilance.fr/vulnerability/Zabbix-multiple-vulnerabilities-dated-05-10-2026-52788",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of Zabbix, dated 05/10/2026..."
+        },
+        {
+          "title": "TeamPass: two vulnerabilities dated 05/10/2026",
+          "link": "https://vigilance.fr/vulnerability/TeamPass-two-vulnerabilities-dated-05-10-2026-52787",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of TeamPass, dated 05/10/2026..."
+        },
+        {
+          "title": "LibreOffice: multiple vulnerabilities dated 05/10/2026",
+          "link": "https://vigilance.fr/vulnerability/LibreOffice-multiple-vulnerabilities-dated-05-10-2026-52786",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of LibreOffice, dated 05/10/2026..."
+        },
+        {
+          "title": "Apache Struts: four vulnerabilities dated 05/10/2026",
+          "link": "https://vigilance.fr/vulnerability/Apache-Struts-four-vulnerabilities-dated-05-10-2026-52784",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of Apache Struts, dated 05/10/2026..."
+        },
+        {
+          "title": "Microsoft Exchange Server: privilege escalation dated 05/10/2026",
+          "link": "https://vigilance.fr/vulnerability/Microsoft-Exchange-Server-privilege-escalation-dated-05-10-2026-52783",
+          "date": "Visit link for details",
+          "description": "An attacker can bypass restrictions of Microsoft Exchange Server, dated 05/10/2026, in order to escalate his privileges..."
+        },
+        {
           "title": "Apache Qpid Proton-J: multiple vulnerabilities dated 02/10/2026",
           "link": "https://vigilance.fr/vulnerability/Apache-Qpid-Proton-J-multiple-vulnerabilities-dated-02-10-2026-52782",
           "date": "Visit link for details",
@@ -212,121 +263,6 @@
           "link": "https://vigilance.fr/vulnerability/radsecproxy-memory-corruption-via-MS-PPPE-Packets-52781",
           "date": "Visit link for details",
           "description": "An attacker can trigger a memory corruption of radsecproxy, via MS-PPPE Packets, in order to trigger a denial of service, and possibly to run code..."
-        },
-        {
-          "title": "php-mongodb: three vulnerabilities dated 02/10/2026",
-          "link": "https://vigilance.fr/vulnerability/php-mongodb-three-vulnerabilities-dated-02-10-2026-52780",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of php-mongodb, dated 02/10/2026..."
-        },
-        {
-          "title": "open-iscsi: multiple vulnerabilities dated 02/10/2026",
-          "link": "https://vigilance.fr/vulnerability/open-iscsi-multiple-vulnerabilities-dated-02-10-2026-52777",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of open-iscsi, dated 02/10/2026..."
-        },
-        {
-          "title": "ISC DHCP: overload via OMAPI Interface",
-          "link": "https://vigilance.fr/vulnerability/ISC-DHCP-overload-via-OMAPI-Interface-52775",
-          "date": "Visit link for details",
-          "description": "An attacker can trigger an overload of ISC DHCP, via OMAPI Interface, in order to trigger a denial of service..."
-        },
-        {
-          "title": "Sos: directory traversal via Clean Tar Extraction",
-          "link": "https://vigilance.fr/vulnerability/Sos-directory-traversal-via-Clean-Tar-Extraction-52774",
-          "date": "Visit link for details",
-          "description": "An attacker can traverse directories of Sos, via Clean Tar Extraction, in order to write a file outside the service root path..."
-        },
-        {
-          "title": "Logback: directory traversal dated 01/10/2026",
-          "link": "https://vigilance.fr/vulnerability/Logback-directory-traversal-dated-01-10-2026-52771",
-          "date": "Visit link for details",
-          "description": "An attacker can traverse directories of Logback, dated 01/10/2026, in order to write a file outside the service root path..."
-        },
-        {
-          "title": "Redmine: three vulnerabilities dated 01/10/2026",
-          "link": "https://vigilance.fr/vulnerability/Redmine-three-vulnerabilities-dated-01-10-2026-52770",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of Redmine, dated 01/10/2026..."
-        },
-        {
-          "title": "TeamPass: three vulnerabilities dated 01/10/2026",
-          "link": "https://vigilance.fr/vulnerability/TeamPass-three-vulnerabilities-dated-01-10-2026-52768",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of TeamPass, dated 01/10/2026..."
-        },
-        {
-          "title": "Angular: three vulnerabilities dated 01/10/2026",
-          "link": "https://vigilance.fr/vulnerability/Angular-three-vulnerabilities-dated-01-10-2026-52766",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of Angular, dated 01/10/2026..."
-        }
-      ]
-    },
-    "ZERODAYINITIATIVE": {
-      "items": []
-    },
-    "CA-CCS": {
-      "items": [
-        {
-          "title": "Microsoft security advisory (AV26-1232)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1232",
-          "date": "2026-12-04",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "JetBrains security advisory (AV26-1224) – Update 1",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1224",
-          "date": "2026-12-04",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "Google security advisory (AV26-1231)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1231",
-          "date": "2026-12-04",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "Acronis security advisory (AV26-1230)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1230",
-          "date": "2026-12-04",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "TeamViewer security advisory (AV26-1229)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/teamviewer-security-advisory-av26-1229",
-          "date": "2026-12-03",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "Fortra security advisory (AV26-1228)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/fortra-security-advisory-av26-1228",
-          "date": "2026-12-03",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "Mitel security advisory (AV26-1227)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1227",
-          "date": "2026-12-03",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "vBulletin security advisory (AV26-1226)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/vbulletin-security-advisory-av26-1226",
-          "date": "2026-12-03",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "OpenText security advisory (AV26-1225)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/opentext-security-advisory-av26-1225",
-          "date": "2026-12-03",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "Citrix security advisory (AV26-1223)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/citrix-security-advisory-av26-1223",
-          "date": "2026-12-02",
-          "description": "Visit link for details"
         }
       ]
     },
@@ -394,8 +330,78 @@
         }
       ]
     },
+    "CA-CCS": {
+      "items": [
+        {
+          "title": "Microsoft security advisory (AV26-1232)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1232",
+          "date": "2026-12-04",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "JetBrains security advisory (AV26-1224) – Update 1",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1224",
+          "date": "2026-12-04",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "Google security advisory (AV26-1231)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1231",
+          "date": "2026-12-04",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "Acronis security advisory (AV26-1230)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1230",
+          "date": "2026-12-04",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "TeamViewer security advisory (AV26-1229)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/teamviewer-security-advisory-av26-1229",
+          "date": "2026-12-03",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "Fortra security advisory (AV26-1228)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/fortra-security-advisory-av26-1228",
+          "date": "2026-12-03",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "Mitel security advisory (AV26-1227)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1227",
+          "date": "2026-12-03",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "vBulletin security advisory (AV26-1226)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/vbulletin-security-advisory-av26-1226",
+          "date": "2026-12-03",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "OpenText security advisory (AV26-1225)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/opentext-security-advisory-av26-1225",
+          "date": "2026-12-03",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "Citrix security advisory (AV26-1223)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/citrix-security-advisory-av26-1223",
+          "date": "2026-12-02",
+          "description": "Visit link for details"
+        }
+      ]
+    },
     "MA-CERT": {
       "items": [
+        {
+          "title": "72290512/26 - Vulnérabilités critiques identifiées affectant Ping Identity",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-identifiees-affectant-ping-identity",
+          "date": " ",
+          "description": "Ping Identity a corrigée deux vulnérabilités critiques affectant sa solution de gestion des identités PingIDM. Leur exploitation peut permettre à un attaquant de contourner les contrôles d’accès,…"
+        },
         {
           "title": "72280412/26 - Vulnérabilités critiques activement exploitées affectant Mitel MiCollab et…",
           "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-activement-exploitees-affectant-mitel-micollab-et-mitel-mivoice",
@@ -449,12 +455,6 @@
           "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-vbulletin",
           "date": " ",
           "description": "vBulletin a publié des mises à jour de sécurité afin de corriger trois vulnérabilités affectant vBulletin auto-hébergé. La plus critique, référencée « CVE-2026-137330 » et baptisée « vBulletin2Shell…"
-        },
-        {
-          "title": "72190412/26 - Vulnérabilités critiques dans Zimbra Collaboration",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-dans-zimbra-collaboration",
-          "date": " ",
-          "description": "Des chercheurs en cybersécurité ont identifié plusieurs vulnérabilités critiques de type « zero-day » affectant Zimbra Collaboration Suite (ZCS). Ces failles, pour lesquelles aucun correctif n'était…"
         }
       ]
     }
