@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:07:13.359722+00:00",
+  "generated_at": "2026-12-06T22:13:03.810534+00:00",
   "sources": {
     "US-CERT": {
       "items": [
@@ -68,75 +68,72 @@
     "IBM-X-FORCE-EXCHANGE": {
       "items": []
     },
-    "CERT-FR": {
-      "items": []
-    },
-    "ZERODAYINITIATIVE": {
-      "items": []
-    },
     "VulDB": {
       "items": [
         {
-          "title": "CVE-2026-141014  Exactly WWW EWWW Image Optimizer Plugin up to 8.9.2 on WordPress cross site scripting",
-          "link": "https://vuldb.com/vuln/450672",
-          "date": "Sat, 05 Dec 2026 17:25:44 +0100",
-          "description": "A vulnerability marked as problematic has been reported in Exactly WWW EWWW Image Optimizer Plugin up to 8.9.2 on WordPress. Affected by this issue is some unknown functionality. The manipulation lead"
+          "title": "CVE-2026-145894  D-Link DCS-6501LH 3.03.02 mydlink StreamProxy aoni_ipc GetContentlen stack-based overflow",
+          "link": "https://vuldb.com/vuln/450917",
+          "date": "Sun, 06 Dec 2026 23:01:08 +0100",
+          "description": "A vulnerability was found in D-Link DCS-6501LH 3.03.02 and classified as very critical. This issue affects the function GetContentlen of the file aoni_ipc of the component mydlink StreamProxy. Executi"
         },
         {
-          "title": "CVE-2026-141061  WPFunnels Team WPFunnels Plugin up to 3.13.9 on WordPress missing authentication",
-          "link": "https://vuldb.com/vuln/450671",
-          "date": "Sat, 05 Dec 2026 17:25:41 +0100",
-          "description": "A vulnerability labeled as problematic has been found in WPFunnels Team WPFunnels Plugin up to 3.13.9 on WordPress. Affected by this vulnerability is an unknown functionality. Executing a manipulation"
+          "title": "CVE-2026-145893  D-Link DCS-6501LH 3.03.02 mydlink StreamProxy aoni_ipc ExecuteOneAccept Content-Length stack-based overflow",
+          "link": "https://vuldb.com/vuln/450916",
+          "date": "Sun, 06 Dec 2026 23:01:03 +0100",
+          "description": "A vulnerability has been found in D-Link DCS-6501LH 3.03.02 and classified as very critical. This vulnerability affects the function ExecuteOneAccept of the file aoni_ipc of the component mydlink Stre"
         },
         {
-          "title": "CVE-2026-141087  WPFunnels Mail Mint Plugin up to 1.32.1 on WordPress cross-site request forgery",
-          "link": "https://vuldb.com/vuln/450670",
-          "date": "Sat, 05 Dec 2026 17:25:39 +0100",
-          "description": "A vulnerability identified as problematic has been detected in WPFunnels Mail Mint Plugin up to 1.32.1 on WordPress. Affected is an unknown function. Performing a manipulation results in cross-site re"
+          "title": "CVE-2026-145892  D-Link DCS-6501LH 3.03.02 RTSP Server ValidateAuthorizationHeader username stack-based overflow",
+          "link": "https://vuldb.com/vuln/450915",
+          "date": "Sun, 06 Dec 2026 23:00:58 +0100",
+          "description": "A vulnerability, which was classified as very critical, was found in D-Link DCS-6501LH 3.03.02. This affects the function ValidateAuthorizationHeader of the component RTSP Server. Such manipulation of"
         },
         {
-          "title": "CVE-2026-136050  Bold Grid W3 Total Cache Plugin up to 2.11.0 on WordPress cross site scripting",
-          "link": "https://vuldb.com/vuln/450669",
-          "date": "Sat, 05 Dec 2026 17:25:21 +0100",
-          "description": "A vulnerability categorized as problematic has been discovered in Bold Grid W3 Total Cache Plugin up to 2.11.0 on WordPress. This impacts an unknown function. Such manipulation leads to cross site scr"
+          "title": "CVE-2026-145891  D-Link DCS-6501LH 3.03.02 aoni_ipc ValidateAuthorizationHeader uri free of memory not on the heap",
+          "link": "https://vuldb.com/vuln/450914",
+          "date": "Sun, 06 Dec 2026 23:00:54 +0100",
+          "description": "A vulnerability, which was classified as critical, has been found in D-Link DCS-6501LH 3.03.02. Affected by this issue is the function ValidateAuthorizationHeader of the component aoni_ipc. This manip"
         },
         {
-          "title": "CVE-2026-137989  SpeedyCache Plugin up to 1.4.3 on WordPress cross site scripting",
-          "link": "https://vuldb.com/vuln/450668",
-          "date": "Sat, 05 Dec 2026 17:24:53 +0100",
-          "description": "A vulnerability was found in SpeedyCache Plugin up to 1.4.3 on WordPress. It has been rated as problematic. This affects an unknown function. This manipulation causes cross site scripting.This vulne"
+          "title": "CVE-2026-145890  D-Link DCS-6501LH 3.03.02 RTSP Server /mnt/mtd/aoni_ipc RTSPServerParseMessage out-of-bounds write",
+          "link": "https://vuldb.com/vuln/450913",
+          "date": "Sun, 06 Dec 2026 23:00:50 +0100",
+          "description": "A vulnerability classified as very critical was found in D-Link DCS-6501LH 3.03.02. Affected by this vulnerability is the function RTSPServerParseMessage of the file /mnt/mtd/aoni_ipc of the component"
         },
         {
-          "title": "CVE-2026-143982  WP SYNTEX Polylang Plugin up to 3.9.1 on WordPress cross site scripting",
-          "link": "https://vuldb.com/vuln/450667",
-          "date": "Sat, 05 Dec 2026 17:24:42 +0100",
-          "description": "A vulnerability was found in WP SYNTEX Polylang Plugin up to 3.9.1 on WordPress. It has been declared as problematic. The impacted element is an unknown function. The manipulation results in cross sit"
+          "title": "CVE-2026-145889  TedLiangHK jqp-admin up to 6b028c92b4a13501aea1052bf558bafccf0410ad PageServiceImpl.java query orderDir sql injection",
+          "link": "https://vuldb.com/vuln/450912",
+          "date": "Sun, 06 Dec 2026 23:00:46 +0100",
+          "description": "A vulnerability classified as critical has been found in TedLiangHK jqp-admin up to 6b028c92b4a13501aea1052bf558bafccf0410ad. Affected is the function Query of the file PageServiceImpl.java. The manip"
         },
         {
-          "title": "CVE-2026-141056  ExpressTech Quiz and Survey Master Plugin up to 11.3.2 on WordPress deserialization",
-          "link": "https://vuldb.com/vuln/450666",
-          "date": "Sat, 05 Dec 2026 17:24:24 +0100",
-          "description": "A vulnerability was found in ExpressTech Quiz and Survey Master Plugin up to 11.3.2 on WordPress. It has been classified as critical. The affected element is an unknown function. The manipulation lead"
+          "title": "CVE-2026-145888  Molunerfinn PicGo up to 3.0.3 Remote Notice index.ts RemoteNoticeHandler.doActions redirect (Issue 1458)",
+          "link": "https://vuldb.com/vuln/450911",
+          "date": "Sun, 06 Dec 2026 22:54:09 +0100",
+          "description": "A vulnerability described as problematic has been identified in Molunerfinn PicGo up to 3.0.3. This impacts the function RemoteNoticeHandler.doActions of the file src/main/apis/app/remoteNotice/index."
         },
         {
-          "title": "CVE-2026-137991  SpeedyCache Plugin up to 1.4.3 on WordPress cross site scripting",
-          "link": "https://vuldb.com/vuln/450665",
-          "date": "Sat, 05 Dec 2026 16:22:20 +0100",
-          "description": "A vulnerability was found in SpeedyCache Plugin up to 1.4.3 on WordPress and classified as problematic. Impacted is an unknown function. Executing a manipulation can lead to cross site scripting.The"
+          "title": "CVE-2026-145887  chrisvel tududi up to 1.5.0 CalDAV remote-calendar-controller.js isPrivateOrLocalhost server_url server-side request forgery (GHSA-379w-qqfr-cm6v)",
+          "link": "https://vuldb.com/vuln/450910",
+          "date": "Sun, 06 Dec 2026 22:49:07 +0100",
+          "description": "A vulnerability marked as problematic has been reported in chrisvel tududi up to 1.5.0. This affects the function isPrivateOrLocalhost of the file backend/modules/caldav/api/remote-calendar-controller"
         },
         {
-          "title": "CVE-2026-145571  mesop up to 1.3.4 _recursive_update_dataclass_from_json_obj state issue",
-          "link": "https://vuldb.com/vuln/450664",
-          "date": "Sat, 05 Dec 2026 16:11:33 +0100",
-          "description": "A vulnerability has been found in mesop up to 1.3.4 and classified as critical. This issue affects the function _recursive_update_dataclass_from_json_obj. Performing a manipulation results in state is"
+          "title": "CVE-2026-145886  chrisvel tududi up to 1.5.0 OIDC SSO Provisioning provisioningService.js provisionUser improper authentication (GHSA-5vmr-mg4w-2cjv)",
+          "link": "https://vuldb.com/vuln/450909",
+          "date": "Sun, 06 Dec 2026 22:49:01 +0100",
+          "description": "A vulnerability labeled as critical has been found in chrisvel tududi up to 1.5.0. The impacted element is the function provisionUser of the file backend/modules/oidc/provisioningService.js of the com"
         },
         {
-          "title": "CVE-2026-145575  HAXWeb HAXcms up to 26.10.x File cross site scripting",
-          "link": "https://vuldb.com/vuln/450663",
-          "date": "Sat, 05 Dec 2026 16:11:20 +0100",
-          "description": "A vulnerability, which was classified as problematic, was found in HAXWeb HAXcms up to 26.10.x. This vulnerability affects unknown code of the component File Handler. Such manipulation leads to cross"
+          "title": "CVE-2026-145885  chrisvel tududi up to 1.5.0 Task Metrics metrics-queries.js fetchTasksDueToday/fetchOverdueTasks uid sql injection (GHSA-qch6-85pp-7j3c)",
+          "link": "https://vuldb.com/vuln/450908",
+          "date": "Sun, 06 Dec 2026 22:48:57 +0100",
+          "description": "A vulnerability identified as critical has been detected in chrisvel tududi up to 1.5.0. The affected element is the function fetchTasksDueToday/fetchOverdueTasks of the file backend/modules/tasks/que"
         }
       ]
+    },
+    "ZERODAYINITIATIVE": {
+      "items": []
     },
     "HK-CERT": {
       "items": [
@@ -202,70 +199,6 @@
         }
       ]
     },
-    "OBS-Vigilance": {
-      "items": [
-        {
-          "title": "SABnzbd: multiple vulnerabilities dated 05/10/2026",
-          "link": "https://vigilance.fr/vulnerability/SABnzbd-multiple-vulnerabilities-dated-05-10-2026-52792",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of SABnzbd, dated 05/10/2026..."
-        },
-        {
-          "title": "ruby-oauth2: information disclosure via Bearer Token",
-          "link": "https://vigilance.fr/vulnerability/ruby-oauth2-information-disclosure-via-Bearer-Token-52791",
-          "date": "Visit link for details",
-          "description": "An attacker can bypass access restrictions to data of ruby-oauth2, via Bearer Token, in order to read sensitive information..."
-        },
-        {
-          "title": "CUPS: double free via CUPS-Add-Modify-Class",
-          "link": "https://vigilance.fr/vulnerability/CUPS-double-free-via-CUPS-Add-Modify-Class-52790",
-          "date": "Visit link for details",
-          "description": "An attacker can force a double memory free of CUPS, via CUPS-Add-Modify-"
-        },
-        {
-          "title": "Zabbix: multiple vulnerabilities dated 05/10/2026",
-          "link": "https://vigilance.fr/vulnerability/Zabbix-multiple-vulnerabilities-dated-05-10-2026-52788",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of Zabbix, dated 05/10/2026..."
-        },
-        {
-          "title": "TeamPass: two vulnerabilities dated 05/10/2026",
-          "link": "https://vigilance.fr/vulnerability/TeamPass-two-vulnerabilities-dated-05-10-2026-52787",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of TeamPass, dated 05/10/2026..."
-        },
-        {
-          "title": "LibreOffice: multiple vulnerabilities dated 05/10/2026",
-          "link": "https://vigilance.fr/vulnerability/LibreOffice-multiple-vulnerabilities-dated-05-10-2026-52786",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of LibreOffice, dated 05/10/2026..."
-        },
-        {
-          "title": "Apache Struts: four vulnerabilities dated 05/10/2026",
-          "link": "https://vigilance.fr/vulnerability/Apache-Struts-four-vulnerabilities-dated-05-10-2026-52784",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of Apache Struts, dated 05/10/2026..."
-        },
-        {
-          "title": "Microsoft Exchange Server: privilege escalation dated 05/10/2026",
-          "link": "https://vigilance.fr/vulnerability/Microsoft-Exchange-Server-privilege-escalation-dated-05-10-2026-52783",
-          "date": "Visit link for details",
-          "description": "An attacker can bypass restrictions of Microsoft Exchange Server, dated 05/10/2026, in order to escalate his privileges..."
-        },
-        {
-          "title": "Apache Qpid Proton-J: multiple vulnerabilities dated 02/10/2026",
-          "link": "https://vigilance.fr/vulnerability/Apache-Qpid-Proton-J-multiple-vulnerabilities-dated-02-10-2026-52782",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of Apache Qpid Proton-J, dated 02/10/2026..."
-        },
-        {
-          "title": "radsecproxy: memory corruption via MS-PPPE Packets",
-          "link": "https://vigilance.fr/vulnerability/radsecproxy-memory-corruption-via-MS-PPPE-Packets-52781",
-          "date": "Visit link for details",
-          "description": "An attacker can trigger a memory corruption of radsecproxy, via MS-PPPE Packets, in order to trigger a denial of service, and possibly to run code..."
-        }
-      ]
-    },
     "EU-CERT": {
       "items": [
         {
@@ -327,6 +260,73 @@
           "link": "https://cert.europa.eu/publications/security-advisories/2026-013/",
           "date": "Tuesday, September 22, 2026 06:52:36 PM CEST",
           "description": "On 22 September 2026, F5 published an advisory addressing a critical vulnerability affecting its BIG-IP APM product. The vendor confirmed active exploitation in the wild."
+        }
+      ]
+    },
+    "CERT-FR": {
+      "items": []
+    },
+    "OBS-Vigilance": {
+      "items": [
+        {
+          "title": "WordPress Core: multiple vulnerabilities dated 06/10/2026",
+          "link": "https://vigilance.fr/vulnerability/WordPress-Core-multiple-vulnerabilities-dated-06-10-2026-52802",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of WordPress Core, dated 06/10/2026..."
+        },
+        {
+          "title": "Mozilla Firefox: read-write access via File Handling Component",
+          "link": "https://vigilance.fr/vulnerability/Mozilla-Firefox-read-write-access-via-File-Handling-Component-52801",
+          "date": "Visit link for details",
+          "description": "An attacker can bypass access restrictions of Mozilla Firefox, via File Handling Component, in order to read or alter data..."
+        },
+        {
+          "title": "SPIP: multiple vulnerabilities dated 06/10/2026",
+          "link": "https://vigilance.fr/vulnerability/SPIP-multiple-vulnerabilities-dated-06-10-2026-52799",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of SPIP, dated 06/10/2026..."
+        },
+        {
+          "title": "Linux kernel: multiple vulnerabilities dated 06/10/2026",
+          "link": "https://vigilance.fr/vulnerability/Linux-kernel-multiple-vulnerabilities-dated-06-10-2026-52798",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of the Linux kernel, dated 06/10/2026..."
+        },
+        {
+          "title": "7-Zip: multiple vulnerabilities dated 06/10/2026",
+          "link": "https://vigilance.fr/vulnerability/7-Zip-multiple-vulnerabilities-dated-06-10-2026-52796",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of 7-Zip, dated 06/10/2026..."
+        },
+        {
+          "title": "Atlassian Confluence  Jira  Bamboo: file reading dated 06/10/2026",
+          "link": "https://vigilance.fr/vulnerability/Atlassian-Confluence-Jira-Bamboo-file-reading-dated-06-10-2026-52795",
+          "date": "Visit link for details",
+          "description": "An attacker can read a file of Atlassian Confluence  Jira  Bamboo, dated 06/10/2026, in order to obtain sensitive information..."
+        },
+        {
+          "title": "Hono: overload via Access-Control-Request-Headers",
+          "link": "https://vigilance.fr/vulnerability/Hono-overload-via-Access-Control-Request-Headers-52794",
+          "date": "Visit link for details",
+          "description": "An attacker can trigger an overload of Hono, via Access-Control-"
+        },
+        {
+          "title": "SABnzbd: multiple vulnerabilities dated 05/10/2026",
+          "link": "https://vigilance.fr/vulnerability/SABnzbd-multiple-vulnerabilities-dated-05-10-2026-52792",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of SABnzbd, dated 05/10/2026..."
+        },
+        {
+          "title": "ruby-oauth2: information disclosure via Bearer Token",
+          "link": "https://vigilance.fr/vulnerability/ruby-oauth2-information-disclosure-via-Bearer-Token-52791",
+          "date": "Visit link for details",
+          "description": "An attacker can bypass access restrictions to data of ruby-oauth2, via Bearer Token, in order to read sensitive information..."
+        },
+        {
+          "title": "CUPS: double free via CUPS-Add-Modify-Class",
+          "link": "https://vigilance.fr/vulnerability/CUPS-double-free-via-CUPS-Add-Modify-Class-52790",
+          "date": "Visit link for details",
+          "description": "An attacker can force a double memory free of CUPS, via CUPS-Add-Modify-"
         }
       ]
     },
