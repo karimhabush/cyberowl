@@ -1,9 +1,6 @@
 {
-  "generated_at": "2026-12-08T03:56:33.402504+00:00",
+  "generated_at": "2026-12-09T01:06:26.796547+00:00",
   "sources": {
-    "CERT-FR": {
-      "items": []
-    },
     "US-CERT": {
       "items": [
         {
@@ -71,70 +68,67 @@
     "IBM-X-FORCE-EXCHANGE": {
       "items": []
     },
-    "ZERODAYINITIATIVE": {
-      "items": []
-    },
     "VulDB": {
       "items": [
         {
-          "title": "CVE-2026-142372  team-alembic ash_authentication up to 4.15.2/5.0.0-rc.19 OAuth2 User Resolver improper authentication",
-          "link": "https://vuldb.com/vuln/451753",
-          "date": "Tue, 08 Dec 2026 03:58:24 +0100",
-          "description": "A vulnerability classified as critical was found in team-alembic ash_authentication up to 4.15.2/5.0.0-rc.19. This issue affects the function AshAuthentication.Strategy.OAuth2.UserResolver.resolve of"
+          "title": "CVE-2026-141704  Google Chrome up to 158.0.8127.88 Skia out-of-bounds",
+          "link": "https://vuldb.com/vuln/454193",
+          "date": "Wed, 09 Dec 2026 01:14:47 +0100",
+          "description": "A vulnerability was found in Google Chrome and classified as problematic. This affects an unknown part of the component Skia. Executing a manipulation can lead to out-of-bounds read.This vulnerabili"
         },
         {
-          "title": "CVE-2026-140445  team-alembic ash_authentication up to 5.0.0-rc.20 audit_log excessive authentication",
-          "link": "https://vuldb.com/vuln/451752",
-          "date": "Tue, 08 Dec 2026 03:58:11 +0100",
-          "description": "A vulnerability classified as problematic has been found in team-alembic ash_authentication up to 5.0.0-rc.20. This vulnerability affects unknown code of the component audit_log. The manipulation lead"
+          "title": "CVE-2026-141705  Google Chrome up to 158.0.8127.88 Selection use after free",
+          "link": "https://vuldb.com/vuln/454192",
+          "date": "Wed, 09 Dec 2026 01:14:42 +0100",
+          "description": "A vulnerability has been found in Google Chrome and classified as critical. Affected by this issue is some unknown functionality of the component Selection. Performing a manipulation results in use af"
         },
         {
-          "title": "CVE-2026-146445  Zyxel NR2101 1.00(ABUS.4)C0 qcmap_web_cgi command injection",
-          "link": "https://vuldb.com/vuln/451751",
-          "date": "Tue, 08 Dec 2026 03:36:30 +0100",
-          "description": "A vulnerability described as very critical has been identified in Zyxel NR2101 1.00(ABUS.4)C0. This affects an unknown part of the component qcmap_web_cgi. Executing a manipulation can lead to command"
+          "title": "CVE-2026-141703  Google Chrome up to 158.0.8127.88 V8 use after free",
+          "link": "https://vuldb.com/vuln/454191",
+          "date": "Wed, 09 Dec 2026 01:14:22 +0100",
+          "description": "A vulnerability, which was classified as critical, was found in Google Chrome. Affected by this vulnerability is an unknown functionality of the component V8. Such manipulation leads to use after free"
         },
         {
-          "title": "CVE-2026-144756  SAP Cloud Connector 2.0 improper authorization",
-          "link": "https://vuldb.com/vuln/451750",
-          "date": "Tue, 08 Dec 2026 03:25:28 +0100",
-          "description": "A vulnerability marked as problematic has been reported in SAP Cloud Connector 2.0. Affected by this issue is some unknown functionality. Performing a manipulation results in improper authorization."
+          "title": "CVE-2026-141702  Google Chrome up to 158.0.8127.88 PageInfo use after free",
+          "link": "https://vuldb.com/vuln/454190",
+          "date": "Wed, 09 Dec 2026 01:13:46 +0100",
+          "description": "A vulnerability, which was classified as critical, has been found in Google Chrome. Affected is an unknown function of the component PageInfo. This manipulation causes use after free.The identificat"
         },
         {
-          "title": "CVE-2026-135836  SAP Human Capital Management 608/EA-HRRXX 607 HR Leave Request improper authorization",
-          "link": "https://vuldb.com/vuln/451749",
-          "date": "Tue, 08 Dec 2026 03:24:50 +0100",
-          "description": "A vulnerability labeled as problematic has been found in SAP Human Capital Management 608/EA-HRRXX 607. Affected by this vulnerability is an unknown functionality of the component HR Leave Request. Su"
+          "title": "CVE-2026-141701  Google Chrome up to 158.0.8127.88 Chromoting use after free",
+          "link": "https://vuldb.com/vuln/454189",
+          "date": "Wed, 09 Dec 2026 01:13:41 +0100",
+          "description": "A vulnerability classified as critical was found in Google Chrome. This impacts an unknown function of the component Chromoting. The manipulation results in use after free.This vulnerability was nam"
         },
         {
-          "title": "CVE-2026-135835  SAP Human Capital Management 608/EA-HRRXX 607 ICM HTTP service unrestricted upload",
-          "link": "https://vuldb.com/vuln/451748",
-          "date": "Tue, 08 Dec 2026 03:24:50 +0100",
-          "description": "A vulnerability identified as critical has been detected in SAP Human Capital Management 608/EA-HRRXX 607. Affected is an unknown function of the component ICM HTTP service. This manipulation causes u"
+          "title": "CVE-2026-141698  Google Chrome up to 158.0.8127.88 Track use after free",
+          "link": "https://vuldb.com/vuln/454188",
+          "date": "Wed, 09 Dec 2026 01:13:40 +0100",
+          "description": "A vulnerability classified as critical has been found in Google Chrome. This affects an unknown function of the component Track. The manipulation leads to use after free.This vulnerability is unique"
         },
         {
-          "title": "CVE-2026-135831  SAP HCM Employee Profile UI5 608/EA-HRGXX 607 improper authorization",
-          "link": "https://vuldb.com/vuln/451747",
-          "date": "Tue, 08 Dec 2026 03:24:44 +0100",
-          "description": "A vulnerability categorized as problematic has been discovered in SAP HCM Employee Profile UI5 608/EA-HRGXX 607. This impacts an unknown function. The manipulation results in improper authorization."
+          "title": "CVE-2026-141697  Google Chrome up to 158.0.8127.88 type confusion",
+          "link": "https://vuldb.com/vuln/454187",
+          "date": "Wed, 09 Dec 2026 01:13:21 +0100",
+          "description": "A vulnerability described as critical has been identified in Google Chrome. The impacted element is an unknown function. Executing a manipulation can lead to type confusion.This vulnerability is han"
         },
         {
-          "title": "CVE-2026-135830  SAP HCM Employee Profile UI5 application 608/EA-HRGXX 607 unrestricted upload",
-          "link": "https://vuldb.com/vuln/451746",
-          "date": "Tue, 08 Dec 2026 03:24:24 +0100",
-          "description": "A vulnerability was found in SAP HCM Employee Profile UI5 application 608/EA-HRGXX 607. It has been rated as critical. This affects an unknown function. The manipulation leads to unrestricted upload."
+          "title": "CVE-2026-141696  Google Chrome up to 158.0.8127.88 V8 improper authorization",
+          "link": "https://vuldb.com/vuln/454186",
+          "date": "Wed, 09 Dec 2026 01:12:46 +0100",
+          "description": "A vulnerability marked as critical has been reported in Google Chrome. The affected element is an unknown function of the component V8. Performing a manipulation results in improper authorization.Th"
         },
         {
-          "title": "CVE-2026-135834  SAP Cloud Connector 2.0 privileges management",
-          "link": "https://vuldb.com/vuln/451745",
-          "date": "Tue, 08 Dec 2026 03:23:51 +0100",
-          "description": "A vulnerability was found in SAP Cloud Connector 2.0. It has been declared as problematic. The impacted element is an unknown function. Executing a manipulation can lead to improper privilege manageme"
+          "title": "CVE-2026-141682  Google Chrome up to 158.0.8127.88 Sources type confusion",
+          "link": "https://vuldb.com/vuln/454185",
+          "date": "Wed, 09 Dec 2026 01:12:43 +0100",
+          "description": "A vulnerability labeled as critical has been found in Google Chrome. Impacted is an unknown function of the component Sources. Such manipulation leads to type confusion.This vulnerability is traded"
         },
         {
-          "title": "CVE-2026-135829  SAP Cloud Connector 2.0 code injection",
-          "link": "https://vuldb.com/vuln/451744",
-          "date": "Tue, 08 Dec 2026 03:23:49 +0100",
-          "description": "A vulnerability was found in SAP Cloud Connector 2.0. It has been classified as problematic. The affected element is an unknown function. Performing a manipulation results in code injection.This vul"
+          "title": "CVE-2026-141681  Google Chrome up to 158.0.8127.88 Loader race condition",
+          "link": "https://vuldb.com/vuln/454184",
+          "date": "Wed, 09 Dec 2026 01:12:23 +0100",
+          "description": "A vulnerability identified as critical has been detected in Google Chrome. This issue affects some unknown processing of the component Loader. This manipulation causes race condition.This vulnerabil"
         }
       ]
     },
@@ -202,6 +196,137 @@
         }
       ]
     },
+    "CERT-FR": {
+      "items": []
+    },
+    "OBS-Vigilance": {
+      "items": [
+        {
+          "title": "IBM Db2: multiple vulnerabilities dated 08/10/2026",
+          "link": "https://vigilance.fr/vulnerability/IBM-Db2-multiple-vulnerabilities-dated-08-10-2026-52824",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of IBM Db2, dated 08/10/2026..."
+        },
+        {
+          "title": "IBM Power System: denial of service via OPENBMC",
+          "link": "https://vigilance.fr/vulnerability/IBM-Power-System-denial-of-service-via-OPENBMC-52823",
+          "date": "Visit link for details",
+          "description": "An attacker can cause a fatal error of IBM Power System, via OPENBMC, in order to trigger a denial of service..."
+        },
+        {
+          "title": "Apache Log4net: write access via XmlLayout",
+          "link": "https://vigilance.fr/vulnerability/Apache-Log4net-write-access-via-XmlLayout-52822",
+          "date": "Visit link for details",
+          "description": "An attacker can bypass access restrictions of Apache Log4net, via XmlLayout, in order to alter data..."
+        },
+        {
+          "title": "Linux kernel: two vulnerabilities dated 08/10/2026",
+          "link": "https://vigilance.fr/vulnerability/Linux-kernel-two-vulnerabilities-dated-08-10-2026-52818",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of the Linux kernel, dated 08/10/2026..."
+        },
+        {
+          "title": "Rundeck: code execution via Windows OS Command Injection",
+          "link": "https://vigilance.fr/vulnerability/Rundeck-code-execution-via-Windows-OS-Command-Injection-52813",
+          "date": "Visit link for details",
+          "description": "An attacker can use a vulnerability of Rundeck, via Windows OS Command Injection, in order to run code..."
+        },
+        {
+          "title": "Puma: two vulnerabilities dated 07/10/2026",
+          "link": "https://vigilance.fr/vulnerability/Puma-two-vulnerabilities-dated-07-10-2026-52812",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of Puma, dated 07/10/2026..."
+        },
+        {
+          "title": "X.Org Server: multiple vulnerabilities dated 07/10/2026",
+          "link": "https://vigilance.fr/vulnerability/X-Org-Server-multiple-vulnerabilities-dated-07-10-2026-52805",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of X.Org Server, dated 07/10/2026..."
+        },
+        {
+          "title": "WordPress Core: multiple vulnerabilities dated 06/10/2026",
+          "link": "https://vigilance.fr/vulnerability/WordPress-Core-multiple-vulnerabilities-dated-06-10-2026-52802",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of WordPress Core, dated 06/10/2026..."
+        },
+        {
+          "title": "Mozilla Firefox: read-write access via File Handling Component",
+          "link": "https://vigilance.fr/vulnerability/Mozilla-Firefox-read-write-access-via-File-Handling-Component-52801",
+          "date": "Visit link for details",
+          "description": "An attacker can bypass access restrictions of Mozilla Firefox, via File Handling Component, in order to read or alter data..."
+        },
+        {
+          "title": "SPIP: multiple vulnerabilities dated 06/10/2026",
+          "link": "https://vigilance.fr/vulnerability/SPIP-multiple-vulnerabilities-dated-06-10-2026-52799",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of SPIP, dated 06/10/2026..."
+        }
+      ]
+    },
+    "CA-CCS": {
+      "items": [
+        {
+          "title": "Microsoft security advisory – December 2026 monthly rollup (AV26-1243)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-december-2026-monthly-rollup-av26-1243",
+          "date": "2026-12-08",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "Ivanti security advisory (AV26-1242)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/ivanti-security-advisory-av26-1242",
+          "date": "2026-12-08",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "Qualcomm security advisory (AV26-1241)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/qualcomm-security-advisory-av26-1241",
+          "date": "2026-12-08",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "Android security advisory – December 2026 monthly rollup (AV26-1240)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/android-security-advisory-december-2026-monthly-rollup-av26-1240",
+          "date": "2026-12-08",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "SAP security advisory – December 2026 monthly rollup (AV26-1239)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/sap-security-advisory-december-2026-monthly-rollup-av26-1239",
+          "date": "2026-12-08",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "[Control systems] Hitachi security advisory (AV26-1238)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/control-systems-hitachi-security-advisory-av26-1238",
+          "date": "2026-12-08",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "TeamViewer security advisory (AV26-1237)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/teamviewer-security-advisory-av26-1237",
+          "date": "2026-12-08",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "Microsoft security advisory (AV26-1236)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1236",
+          "date": "2026-12-07",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "Red Hat security advisory (AV26-1235)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1235",
+          "date": "2026-12-07",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "Apache security advisory (AV26-1234)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/apache-security-advisory-av26-1234",
+          "date": "2026-12-07",
+          "description": "Visit link for details"
+        }
+      ]
+    },
     "EU-CERT": {
       "items": [
         {
@@ -266,72 +391,35 @@
         }
       ]
     },
-    "OBS-Vigilance": {
-      "items": [
-        {
-          "title": "Rundeck: code execution via Windows OS Command Injection",
-          "link": "https://vigilance.fr/vulnerability/Rundeck-code-execution-via-Windows-OS-Command-Injection-52813",
-          "date": "Visit link for details",
-          "description": "An attacker can use a vulnerability of Rundeck, via Windows OS Command Injection, in order to run code..."
-        },
-        {
-          "title": "Puma: two vulnerabilities dated 07/10/2026",
-          "link": "https://vigilance.fr/vulnerability/Puma-two-vulnerabilities-dated-07-10-2026-52812",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of Puma, dated 07/10/2026..."
-        },
-        {
-          "title": "X.Org Server: multiple vulnerabilities dated 07/10/2026",
-          "link": "https://vigilance.fr/vulnerability/X-Org-Server-multiple-vulnerabilities-dated-07-10-2026-52805",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of X.Org Server, dated 07/10/2026..."
-        },
-        {
-          "title": "WordPress Core: multiple vulnerabilities dated 06/10/2026",
-          "link": "https://vigilance.fr/vulnerability/WordPress-Core-multiple-vulnerabilities-dated-06-10-2026-52802",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of WordPress Core, dated 06/10/2026..."
-        },
-        {
-          "title": "Mozilla Firefox: read-write access via File Handling Component",
-          "link": "https://vigilance.fr/vulnerability/Mozilla-Firefox-read-write-access-via-File-Handling-Component-52801",
-          "date": "Visit link for details",
-          "description": "An attacker can bypass access restrictions of Mozilla Firefox, via File Handling Component, in order to read or alter data..."
-        },
-        {
-          "title": "SPIP: multiple vulnerabilities dated 06/10/2026",
-          "link": "https://vigilance.fr/vulnerability/SPIP-multiple-vulnerabilities-dated-06-10-2026-52799",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of SPIP, dated 06/10/2026..."
-        },
-        {
-          "title": "Linux kernel: multiple vulnerabilities dated 06/10/2026",
-          "link": "https://vigilance.fr/vulnerability/Linux-kernel-multiple-vulnerabilities-dated-06-10-2026-52798",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of the Linux kernel, dated 06/10/2026..."
-        },
-        {
-          "title": "7-Zip: multiple vulnerabilities dated 06/10/2026",
-          "link": "https://vigilance.fr/vulnerability/7-Zip-multiple-vulnerabilities-dated-06-10-2026-52796",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of 7-Zip, dated 06/10/2026..."
-        },
-        {
-          "title": "Atlassian Confluence  Jira  Bamboo: file reading dated 06/10/2026",
-          "link": "https://vigilance.fr/vulnerability/Atlassian-Confluence-Jira-Bamboo-file-reading-dated-06-10-2026-52795",
-          "date": "Visit link for details",
-          "description": "An attacker can read a file of Atlassian Confluence  Jira  Bamboo, dated 06/10/2026, in order to obtain sensitive information..."
-        },
-        {
-          "title": "Hono: overload via Access-Control-Request-Headers",
-          "link": "https://vigilance.fr/vulnerability/Hono-overload-via-Access-Control-Request-Headers-52794",
-          "date": "Visit link for details",
-          "description": "An attacker can trigger an overload of Hono, via Access-Control-"
-        }
-      ]
+    "ZERODAYINITIATIVE": {
+      "items": []
     },
     "MA-CERT": {
       "items": [
+        {
+          "title": "72370812/26 - Vulnérabilités dans Android et Android Automotive OS",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-android-et-android-automotive-os",
+          "date": " ",
+          "description": "Plusieurs vulnérabilités ont été identifiées dans Android et Android Automotive OS (AAOS). Leur exploitation pourrait permettre à un attaquant d’élever ses privilèges, d’accéder à des informations…"
+        },
+        {
+          "title": "72360812/26 - Vulnérabilités dans Progress WhatsUp Gold",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-progress-whatsup-gold-0",
+          "date": " ",
+          "description": "Progress a publié une mise à jour de sécurité afin de corriger plusieurs vulnérabilités affectant WhatsUp Gold. Leur exploitation pourrait permettre à un attaquant d’exécuter du code arbitraire à…"
+        },
+        {
+          "title": "72370812/26 - Vulnérabilités affectant les produits SAP",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-affectant-les-produits-sap",
+          "date": " ",
+          "description": "SAP a publié des mises à jour de sécurité afin de corriger plusieurs vulnérabilités critiques affectant les produits susmentionnés. Leur exploitation pourrait permettre à un attaquant d’exécuter du…"
+        },
+        {
+          "title": "72350812/26 - Vulnérabilité critique affectant IBM Aspera HTTP Gateway",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-critique-affectant-ibm-aspera-http-gateway",
+          "date": " ",
+          "description": "IBM annonce la correction d’une vulnérabilité critique affectant les versions susmentionnées de son produit Aspera HTTP Gateway. L’exploitation de cette vulnérabilité permet à un   attaquant…"
+        },
         {
           "title": "72340712/26 - Vulnérabilité critique dans TeamViewer",
           "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-critique-dans-teamviewer",
@@ -367,94 +455,6 @@
           "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-identifiees-affectant-ping-identity",
           "date": " ",
           "description": "Ping Identity a corrigée deux vulnérabilités critiques affectant sa solution de gestion des identités PingIDM. Leur exploitation peut permettre à un attaquant de contourner les contrôles d’accès,…"
-        },
-        {
-          "title": "72280412/26 - Vulnérabilités critiques activement exploitées affectant Mitel MiCollab et…",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-activement-exploitees-affectant-mitel-micollab-et-mitel-mivoice",
-          "date": " ",
-          "description": "Mitel annonce la découverte de nouvelles vulnérabilités critiques affectant les versions susmentionnées de ses produits MiCollab et MiVoice. Selon Mitel ces vulnérabilités sont activement exploitées…"
-        },
-        {
-          "title": "72270412/26 - Vulnérabilité critique dans Microsoft Copilot",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-critique-dans-microsoft-copilot",
-          "date": " ",
-          "description": "Microsoft a publié un avis de sécurité concernant une vulnérabilité critique affectant Microsoft Copilot. Son exploitation pourrait permettre à un attaquant disposant de faibles privilèges d’élever…"
-        },
-        {
-          "title": "72260412/26 - Vulnérabilités critiques dans Microsoft Azure",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-dans-microsoft-azure-3",
-          "date": " ",
-          "description": "Microsoft a publié deux avis de sécurité concernant deux vulnérabilités critiques affectant les produits susmentionnés. Leur exploitation pourrait permettre à un attaquant distant non authentifié…"
-        },
-        {
-          "title": "72250412/26 - Vulnérabilités critiques affectant les produits Veeam",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-affectant-les-produits-veeam",
-          "date": " ",
-          "description": "Veeam a publié des mises à jour de sécurité afin de corriger plusieurs vulnérabilités critiques affectant les produits susmentionnés. Leur exploitation pourrait permettre à un attaquant d’exécuter du…"
-        }
-      ]
-    },
-    "CA-CCS": {
-      "items": [
-        {
-          "title": "Microsoft security advisory (AV26-1236)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1236",
-          "date": "2026-12-07",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "Red Hat security advisory (AV26-1235)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1235",
-          "date": "2026-12-07",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "Apache security advisory (AV26-1234)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/apache-security-advisory-av26-1234",
-          "date": "2026-12-07",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "Dell security advisory (AV26-1233)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1233",
-          "date": "2026-12-07",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "Atlassian security advisory (AV26-1166) – Update 1",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/atlassian-security-advisory-av26-1166",
-          "date": "2026-12-07",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "Microsoft security advisory (AV26-1232)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1232",
-          "date": "2026-12-04",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "JetBrains security advisory (AV26-1224) – Update 1",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1224",
-          "date": "2026-12-04",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "Google security advisory (AV26-1231)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1231",
-          "date": "2026-12-04",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "Acronis security advisory (AV26-1230)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1230",
-          "date": "2026-12-04",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "TeamViewer security advisory (AV26-1229)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/teamviewer-security-advisory-av26-1229",
-          "date": "2026-12-03",
-          "description": "Visit link for details"
         }
       ]
     }
