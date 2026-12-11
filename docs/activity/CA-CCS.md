@@ -4,14 +4,14 @@
 
  |Title|Description|Date|
  |---|---|---|
- |[Grafana security advisory (AV26-1252)](https://www.cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1252)|Visit link for details|2026-12-09|
- |[Fortra security advisory (AV26-1251)](https://www.cyber.gc.ca/en/alerts-advisories/fortra-security-advisory-av26-1251)|Visit link for details|2026-12-09|
- |[Cisco security advisory (AV26-1250)](https://www.cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1250)|Visit link for details|2026-12-09|
- |[F5 security advisory (AV26-1249)](https://www.cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-1249)|Visit link for details|2026-12-09|
- |[Adobe security advisory (AV26-1248)](https://www.cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1248)|Visit link for details|2026-12-09|
- |[Erlang security advisory (AV26-1247)](https://www.cyber.gc.ca/en/alerts-advisories/erlang-security-advisory-av26-1247)|Visit link for details|2026-12-09|
- |[Google security advisory (AV26-1246)](https://www.cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1246)|Visit link for details|2026-12-09|
- |[MongoDB security advisory (AV26-1245)](https://www.cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1245)|Visit link for details|2026-12-09|
- |[WatchGuard security advisory (AV26-1244)](https://www.cyber.gc.ca/en/alerts-advisories/watchguard-security-advisory-av26-1244)|Visit link for details|2026-12-09|
- |[Microsoft security advisory – December 2026 monthly rollup (AV26-1243) – Update 1](https://www.cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-december-2026-monthly-rollup-av26-1243)|Visit link for details|2026-12-09|
+ |[AL26-031 - Vulnerability impacting Microsoft Internet Information Services (IIS) - CVE-2026-105519](https://www.cyber.gc.ca/en/alerts-advisories/al26-031-vulnerability-impacting-microsoft-internet-information-services-iis-cve-2026-105519)|Visit link for details|2026-12-11|
+ |[Microsoft security advisory (AV26-1260)](https://www.cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1260)|Visit link for details|2026-12-10|
+ |[SolarWinds security advisory (AV26-1259)](https://www.cyber.gc.ca/en/alerts-advisories/solarwinds-security-advisory-av26-1259)|Visit link for details|2026-12-10|
+ |[Fortinet security advisory (AV26-1256) – Update 1](https://www.cyber.gc.ca/en/alerts-advisories/fortinet-security-advisory-av26-1256)|Visit link for details|2026-12-10|
+ |[Palo Alto Networks security advisory (AV26-1253) – Update 1](https://www.cyber.gc.ca/en/alerts-advisories/palo-alto-networks-security-advisory-av26-1253)|Visit link for details|2026-12-10|
+ |[JetBrains security advisory (AV26-1224) – Update 2](https://www.cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1224)|Visit link for details|2026-12-10|
+ |[Atlassian security advisory (AV26-1258)](https://www.cyber.gc.ca/en/alerts-advisories/atlassian-security-advisory-av26-1258)|Visit link for details|2026-12-10|
+ |[Citrix security advisory (AV26-1257)](https://www.cyber.gc.ca/en/alerts-advisories/citrix-security-advisory-av26-1257)|Visit link for details|2026-12-10|
+ |[Apache security advisory (AV26-1255)](https://www.cyber.gc.ca/en/alerts-advisories/apache-security-advisory-av26-1255)|Visit link for details|2026-12-10|
+ |[GitLab security advisory (AV26-1254)](https://www.cyber.gc.ca/en/alerts-advisories/gitlab-security-advisory-av26-1254)|Visit link for details|2026-12-10|
  

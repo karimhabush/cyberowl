@@ -4,6 +4,7 @@
 
  |Title|Description|Date|
  |---|---|---|
+ |[Shadow: denial of service via newuidmap / newgidmap](https://vigilance.fr/vulnerability/Shadow-denial-of-service-via-newuidmap-newgidmap-53355)|An attacker can cause a fatal error of Shadow, via newuidmap / newgidmap, in order to trigger a denial of service...|Visit link for details|
  |[MariaDB Server: multiple vulnerabilities dated 09/10/2026](https://vigilance.fr/vulnerability/MariaDB-Server-multiple-vulnerabilities-dated-09-10-2026-52842)|An attacker can use several vulnerabilities of MariaDB Server, dated 09/10/2026...|Visit link for details|
  |[zstd-jni: multiple vulnerabilities dated 09/10/2026](https://vigilance.fr/vulnerability/zstd-jni-multiple-vulnerabilities-dated-09-10-2026-52841)|An attacker can use several vulnerabilities of zstd-jni, dated 09/10/2026...|Visit link for details|
  |[Apache OpenNLP: two vulnerabilities dated 09/10/2026](https://vigilance.fr/vulnerability/Apache-OpenNLP-two-vulnerabilities-dated-09-10-2026-52840)|An attacker can use several vulnerabilities of Apache OpenNLP, dated 09/10/2026...|Visit link for details|
@@ -13,5 +14,4 @@
  |[Go: multiple vulnerabilities dated 09/10/2026](https://vigilance.fr/vulnerability/Go-multiple-vulnerabilities-dated-09-10-2026-52834)|An attacker can use several vulnerabilities of Go, dated 09/10/2026...|Visit link for details|
  |[CUPS: NULL pointer dereference via cupsdCheckJobs()](https://vigilance.fr/vulnerability/CUPS-NULL-pointer-dereference-via-cupsdCheckJobs-52833)|An attacker can force a NULL pointer to be dereferenced on CUPS, via cupsdCheckJobs(), in order to trigger a denial of service...|Visit link for details|
  |[CUPS: NULL pointer dereference via Repeated IPP Group Tags](https://vigilance.fr/vulnerability/CUPS-NULL-pointer-dereference-via-Repeated-IPP-Group-Tags-52832)|An attacker can force a NULL pointer to be dereferenced on CUPS, via Repeated IPP Group Tags, in order to trigger a denial of service...|Visit link for details|
- |[MIT krb5: NULL pointer dereference via make_cred_list()](https://vigilance.fr/vulnerability/MIT-krb5-NULL-pointer-dereference-via-make-cred-list-52831)|An attacker can force a NULL pointer to be dereferenced on MIT krb5, via make_cred_list(), in order to trigger a denial of service...|Visit link for details|
  
