@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T05:47:52.157605+00:00",
+  "generated_at": "2026-12-14T05:24:41.307309+00:00",
   "sources": {
     "US-CERT": {
       "items": [
@@ -65,14 +65,99 @@
         }
       ]
     },
+    "CERT-FR": {
+      "items": []
+    },
     "IBM-X-FORCE-EXCHANGE": {
       "items": []
     },
-    "CERT-FR": {
+    "VulDB": {
+      "items": [
+        {
+          "title": "CVE-2026-151186  doobidoo mcp-memory-service up to 12.10.x improper authorization",
+          "link": "https://vuldb.com/vuln/457327",
+          "date": "Mon, 14 Dec 2026 03:52:12 +0100",
+          "description": "A vulnerability, which was classified as problematic, was found in doobidoo mcp-memory-service up to 12.10.x. Affected by this issue is some unknown functionality. The manipulation results in improper"
+        },
+        {
+          "title": "CVE-2026-151185  Vim up to 9.2.1345 PowerShell Plugin runtime/ftplugin/ps1.vim os command injection",
+          "link": "https://vuldb.com/vuln/457326",
+          "date": "Mon, 14 Dec 2026 03:51:26 +0100",
+          "description": "A vulnerability, which was classified as problematic, has been found in Vim up to 9.2.1345. Affected by this vulnerability is an unknown functionality of the file runtime/ftplugin/ps1.vim of the compo"
+        },
+        {
+          "title": "CVE-2026-151178  Yurunsoft YurunHttp up to 5.1.0 Curl handler insufficiently protected credentials (EUVD-2026-154970)",
+          "link": "https://vuldb.com/vuln/457325",
+          "date": "Mon, 14 Dec 2026 03:50:46 +0100",
+          "description": "A vulnerability classified as problematic was found in Yurunsoft YurunHttp up to 5.1.0. Affected is an unknown function of the component Curl handler. Executing a manipulation can lead to insufficient"
+        },
+        {
+          "title": "CVE-2026-151175  foliojs fontkit up to 3.0.0 OTProcessor.applyLookupList recursion (EUVD-2026-154973)",
+          "link": "https://vuldb.com/vuln/457324",
+          "date": "Mon, 14 Dec 2026 03:50:41 +0100",
+          "description": "A vulnerability classified as problematic has been found in foliojs fontkit up to 3.0.0. This impacts the function OTProcessor.applyLookupList. Performing a manipulation results in uncontrolled recurs"
+        },
+        {
+          "title": "CVE-2026-144686  GROWI up to 8.0.9 missing authentication",
+          "link": "https://vuldb.com/vuln/457323",
+          "date": "Mon, 14 Dec 2026 03:50:24 +0100",
+          "description": "A vulnerability described as problematic has been identified in GROWI up to 8.0.9. This affects an unknown function. Such manipulation leads to missing authentication.This vulnerability is uniquely"
+        },
+        {
+          "title": "CVE-2026-151182  Yurunsoft YurunHttp up to 5.1.0 FormDataBuilder FormDataBuilder::build crlf injection (EUVD-2026-155013)",
+          "link": "https://vuldb.com/vuln/457322",
+          "date": "Mon, 14 Dec 2026 03:50:06 +0100",
+          "description": "A vulnerability marked as problematic has been reported in Yurunsoft YurunHttp up to 5.1.0. The impacted element is the function FormDataBuilder::build of the component FormDataBuilder. This manipulat"
+        },
+        {
+          "title": "CVE-2026-151184  Yurunsoft YurunHttp up to 5.1.0 Swoole handler createConnection certificate validation",
+          "link": "https://vuldb.com/vuln/457321",
+          "date": "Mon, 14 Dec 2026 03:49:45 +0100",
+          "description": "A vulnerability labeled as problematic has been found in Yurunsoft YurunHttp up to 5.1.0. The affected element is the function SwooleHttp2ConnectionPool::createConnection of the component Swoole handl"
+        },
+        {
+          "title": "CVE-2026-151183  Yurunsoft YurunHttp up to 5.1.0 Curl crlf injection (EUVD-2026-155012)",
+          "link": "https://vuldb.com/vuln/457320",
+          "date": "Mon, 14 Dec 2026 03:49:44 +0100",
+          "description": "A vulnerability identified as critical has been detected in Yurunsoft YurunHttp up to 5.1.0. Impacted is the function withHeader/withAddedHeader/setHeader/parseHeadersFormat of the component Curl Hand"
+        },
+        {
+          "title": "CVE-2026-151181  Yurunsoft YurunHttp up to 5.1.x isVerifyCA certificate validation (EUVD-2026-155014)",
+          "link": "https://vuldb.com/vuln/457319",
+          "date": "Mon, 14 Dec 2026 03:49:22 +0100",
+          "description": "A vulnerability categorized as problematic has been discovered in Yurunsoft YurunHttp up to 5.1.x. This issue affects some unknown processing. Executing a manipulation of the argument isVerifyCA can l"
+        },
+        {
+          "title": "CVE-2026-151177  alireza0 S-UI up to 1.6.10 Login Lockout initRouter X-Forwarded-For excessive authentication (EUVD-2026-154971)",
+          "link": "https://vuldb.com/vuln/457318",
+          "date": "Mon, 14 Dec 2026 03:48:45 +0100",
+          "description": "A vulnerability was found in alireza0 S-UI up to 1.6.10. It has been rated as problematic. This vulnerability affects the function initRouter of the component Login Lockout. Performing a manipulation"
+        }
+      ]
+    },
+    "ZERODAYINITIATIVE": {
       "items": []
     },
     "HK-CERT": {
       "items": [
+        {
+          "title": "SUSE Linux Kernel Multiple Vulnerabilities",
+          "link": "https://www.hkcert.org/security-bulletin/suse-linux-kernel-multiple-vulnerabilities_20261201",
+          "date": " Release Date: 1 Dec 2026 ",
+          "description": "Multiple vulnerabilities were identified in SUSE Linux Kernel. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, elevation of privilege, security restriction bypass, sensitive information disclosure and remote code execution on the targeted system. [Updated on 2026-12..."
+        },
+        {
+          "title": "Ubuntu Linux Kernel Multiple Vulnerabilities",
+          "link": "https://www.hkcert.org/security-bulletin/ubuntu-linux-kernel-multiple-vulnerabilities_20261201",
+          "date": " Release Date: 1 Dec 2026 ",
+          "description": "Multiple vulnerabilities were identified in Ubuntu Linux Kernel. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, elevation of privilege, security restriction bypass, sensitive information disclosure, remote code execution and data manipulation on the targeted system.[Updated on..."
+        },
+        {
+          "title": "F5 Products Multiple Vulnerabilities",
+          "link": "https://www.hkcert.org/security-bulletin/f5-products-multiple-vulnerabilities_20261214",
+          "date": "Release Date: 14 Dec 2026 ",
+          "description": "Multiple vulnerabilities were identified in F5 Products. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, sensitive information disclosure and data manipulation on the targeted system. Note:No patch is currently available for CVE-2026-32316 of F5OS..."
+        },
         {
           "title": "Microsoft Internet Information Services (IIS) Remote Code Execution Vulnerability",
           "link": "https://www.hkcert.org/security-bulletin/microsoft-internet-information-services-iis-remote-code-execution-vulnerability_20261211",
@@ -114,93 +199,8 @@
           "link": "https://www.hkcert.org/security-bulletin/mongodb-multiple-vulnerabilities_20261210",
           "date": "Release Date: 10 Dec 2026 ",
           "description": "Multiple vulnerabilities were identified in MongoDB. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, elevation of privilege, security restriction bypass, sensitive information disclosure and data manipulation on the targeted system."
-        },
-        {
-          "title": "Mozilla Products Multiple Vulnerabilities",
-          "link": "https://www.hkcert.org/security-bulletin/mozilla-products-multiple-vulnerabilities_20261210",
-          "date": "Release Date: 10 Dec 2026 ",
-          "description": "Multiple vulnerabilities were identified in Mozilla Products. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, elevation of privilege, security restriction bypass, sensitive information disclosure, remote code execution, data manipulation and spoofing on the targeted system."
-        },
-        {
-          "title": "Microsoft Monthly Security Update (December 2026)",
-          "link": "https://www.hkcert.org/security-bulletin/microsoft-monthly-security-update-december-2026",
-          "date": " Release Date: 9 Dec 2026 ",
-          "description": "Microsoft has released monthly security update for their products: Vulnerable ProductRisk LevelImpactsNotesWindows Medium RiskElevation of PrivilegeInformation DisclosureRemote Code ExecutionDenial of ServiceData ManipulationSecurity Restriction BypassSpoofing Microsoft..."
-        },
-        {
-          "title": "Adobe Monthly Security Update (December 2026)",
-          "link": "https://www.hkcert.org/security-bulletin/adobe-monthly-security-update-december-2026",
-          "date": "Release Date: 9 Dec 2026 ",
-          "description": "Adobe has released monthly security update for their products: Vulnerable ProductRisk LevelImpactsNotesDetails (including CVE)Adobe ColdFusion Medium RiskRemote Code ExecutionCross-site ScriptingElevation of PrivilegeSecurity Restriction BypassInformation Disclosure..."
         }
       ]
-    },
-    "VulDB": {
-      "items": [
-        {
-          "title": "CVE-2026-108512  Zephyrproject Zephyr up to 4.3.1/4.4.x Quectel BG9x Modem Driver quectel-bg9x.c on_cmd_atcmdinfo_iccid out-of-bounds write",
-          "link": "https://vuldb.com/vuln/457204",
-          "date": "Sun, 13 Dec 2026 06:26:25 +0100",
-          "description": "A vulnerability was found in Zephyrproject Zephyr up to 4.3.1/4.4.x. It has been classified as problematic. Affected is the function on_cmd_atcmdinfo_iccid of the file drivers/modem/vendor_standalone/"
-        },
-        {
-          "title": "CVE-2026-111176  Zephyr Project up to 4.3.1/4.4.x PTP Stack subsys/net/lib/ptp/tlv.c tlv_mgmt_pre_send stack-based overflow",
-          "link": "https://vuldb.com/vuln/457203",
-          "date": "Sun, 13 Dec 2026 06:25:43 +0100",
-          "description": "A vulnerability was found in Zephyr Project Zephyr up to 4.3.1/4.4.x and classified as very critical. This impacts the function tlv_mgmt_pre_send of the file subsys/net/lib/ptp/tlv.c of the component"
-        },
-        {
-          "title": "CVE-2026-112925  Zephyr Project up to 4.4.x TLV Parser subsys/net/lib/ptp/tlv.c tlv_mgmt_post_recv buffer overflow",
-          "link": "https://vuldb.com/vuln/457202",
-          "date": "Sun, 13 Dec 2026 06:25:28 +0100",
-          "description": "A vulnerability has been found in Zephyr Project Zephyr up to 4.4.x and classified as critical. This affects the function tlv_mgmt_post_recv of the file subsys/net/lib/ptp/tlv.c of the component TLV P"
-        },
-        {
-          "title": "CVE-2026-110731  Zephyr Project up to 4.3.1/4.4.x I2C Target Driver i2c_handlers.c device denial of service",
-          "link": "https://vuldb.com/vuln/457201",
-          "date": "Sun, 13 Dec 2026 06:25:08 +0100",
-          "description": "A vulnerability, which was classified as problematic, was found in Zephyr Project Zephyr up to 4.3.1/4.4.x. The impacted element is the function z_vrfy_i2c_target_driver_register/z_vrfy_i2c_target_dri"
-        },
-        {
-          "title": "CVE-2026-102958  Zephyr Project up to 4.3.1/4.4.x I3C Controller Driver i3c_handlers.c z_vrfy_i3c_do_ccc ccc.data/targets.payloads null pointer dereference",
-          "link": "https://vuldb.com/vuln/457200",
-          "date": "Sun, 13 Dec 2026 06:24:38 +0100",
-          "description": "A vulnerability, which was classified as problematic, has been found in Zephyr Project Zephyr up to 4.3.1/4.4.x. The affected element is the function z_vrfy_i3c_do_ccc of the file drivers/i3c/i3c_hand"
-        },
-        {
-          "title": "CVE-2026-151031  FFmpeg up to 9.1 libavfilter libavfilter/textutils.c ff_print_pts uninitialized pointer",
-          "link": "https://vuldb.com/vuln/457199",
-          "date": "Sun, 13 Dec 2026 03:16:49 +0100",
-          "description": "A vulnerability classified as problematic was found in FFmpeg up to 9.1. Impacted is the function ff_print_pts of the file libavfilter/textutils.c of the component libavfilter. Executing a manipulatio"
-        },
-        {
-          "title": "CVE-2026-151022  FFmpeg up to 9.1 LADSPA Filter libavfilter/af_ladspa.c connect_ports null pointer dereference",
-          "link": "https://vuldb.com/vuln/457198",
-          "date": "Sun, 13 Dec 2026 03:16:49 +0100",
-          "description": "A vulnerability classified as problematic has been found in FFmpeg up to 9.1. This issue affects the function connect_ports of the file libavfilter/af_ladspa.c of the component LADSPA Filter. Performi"
-        },
-        {
-          "title": "CVE-2026-151035  FFmpeg up to 9.1 Remove Logo Filter vf_removelogo.c load_mask uninitialized pointer",
-          "link": "https://vuldb.com/vuln/457197",
-          "date": "Sun, 13 Dec 2026 03:16:24 +0100",
-          "description": "A vulnerability described as problematic has been identified in FFmpeg up to 9.1. This vulnerability affects the function load_mask of the file libavfilter/vf_removelogo.c of the component Remove Logo"
-        },
-        {
-          "title": "CVE-2026-151032  FFmpeg up to 9.1 Echo libavfilter/af_aecho.c config_output out-of-bounds",
-          "link": "https://vuldb.com/vuln/457196",
-          "date": "Sun, 13 Dec 2026 03:16:22 +0100",
-          "description": "A vulnerability marked as problematic has been reported in FFmpeg up to 9.1. This affects the function config_output of the file libavfilter/af_aecho.c of the component Echo. This manipulation causes"
-        },
-        {
-          "title": "CVE-2026-151030  FFmpeg up to 9.1 Headphone Filter af_headphone.c query_formats/convert_coeffs out-of-bounds",
-          "link": "https://vuldb.com/vuln/457195",
-          "date": "Sun, 13 Dec 2026 03:15:55 +0100",
-          "description": "A vulnerability labeled as critical has been found in FFmpeg up to 9.1. Affected by this issue is the function query_formats/convert_coeffs of the file libavfilter/af_headphone.c of the component Head"
-        }
-      ]
-    },
-    "ZERODAYINITIATIVE": {
-      "items": []
     },
     "EU-CERT": {
       "items": [
@@ -269,64 +269,64 @@
     "OBS-Vigilance": {
       "items": [
         {
-          "title": "TeamPass: two vulnerabilities dated 12/10/2026",
-          "link": "https://vigilance.fr/vulnerability/TeamPass-two-vulnerabilities-dated-12-10-2026-52851",
+          "title": "Microsoft Defender: privilege escalation dated 13/10/2026",
+          "link": "https://vigilance.fr/vulnerability/Microsoft-Defender-privilege-escalation-dated-13-10-2026-52876",
           "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of TeamPass, dated 12/10/2026..."
+          "description": "An attacker can bypass restrictions of Microsoft Defender, dated 13/10/2026, in order to escalate his privileges..."
         },
         {
-          "title": "ImageMagick: multiple vulnerabilities dated 12/10/2026",
-          "link": "https://vigilance.fr/vulnerability/ImageMagick-multiple-vulnerabilities-dated-12-10-2026-52849",
+          "title": "Microsoft Configuration Manager: privilege escalation dated 13/10/2026",
+          "link": "https://vigilance.fr/vulnerability/Microsoft-Configuration-Manager-privilege-escalation-dated-13-10-2026-52875",
           "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of ImageMagick, dated 12/10/2026..."
+          "description": "An attacker can bypass restrictions of Microsoft Configuration Manager, dated 13/10/2026, in order to escalate his privileges..."
         },
         {
-          "title": "Tor: multiple vulnerabilities dated 12/10/2026",
-          "link": "https://vigilance.fr/vulnerability/Tor-multiple-vulnerabilities-dated-12-10-2026-52846",
+          "title": "js-yaml: overload via maxTotalMergeKeys",
+          "link": "https://vigilance.fr/vulnerability/js-yaml-overload-via-maxTotalMergeKeys-52872",
           "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of Tor, dated 12/10/2026..."
+          "description": "An attacker can trigger an overload of js-yaml, via maxTotalMergeKeys, in order to trigger a denial of service..."
         },
         {
-          "title": "Ghostscript: two vulnerabilities dated 12/10/2026",
-          "link": "https://vigilance.fr/vulnerability/Ghostscript-two-vulnerabilities-dated-12-10-2026-52845",
+          "title": "FortiOS: two vulnerabilities dated 13/10/2026",
+          "link": "https://vigilance.fr/vulnerability/FortiOS-two-vulnerabilities-dated-13-10-2026-52869",
           "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of Ghostscript, dated 12/10/2026..."
+          "description": "An attacker can use several vulnerabilities of FortiOS, dated 13/10/2026..."
         },
         {
-          "title": "Linux kernel: use after free via sched_cache_group()",
-          "link": "https://vigilance.fr/vulnerability/Linux-kernel-use-after-free-via-sched-cache-group-52844",
+          "title": "IBM i: three vulnerabilities dated 13/10/2026",
+          "link": "https://vigilance.fr/vulnerability/IBM-i-three-vulnerabilities-dated-13-10-2026-52868",
           "date": "Visit link for details",
-          "description": "An attacker can force the reuse of a freed memory area of the Linux kernel, via sched_cache_group(), in order to trigger a denial of service, and possibly to run code..."
+          "description": "An attacker can use several vulnerabilities of IBM i, dated 13/10/2026..."
         },
         {
-          "title": "Cyrus SASL: multiple vulnerabilities dated 12/10/2026",
-          "link": "https://vigilance.fr/vulnerability/Cyrus-SASL-multiple-vulnerabilities-dated-12-10-2026-52843",
+          "title": "TYPO3 Core: file reading via FileUpload / ImageUpload saveToFileMount",
+          "link": "https://vigilance.fr/vulnerability/TYPO3-Core-file-reading-via-FileUpload-ImageUpload-saveToFileMount-52866",
           "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of Cyrus SASL, dated 12/10/2026..."
+          "description": "An attacker can read a file of TYPO3 Core, via FileUpload / ImageUpload saveToFileMount, in order to obtain sensitive information..."
         },
         {
-          "title": "WebKit: memory corruption via Coruna",
-          "link": "https://vigilance.fr/vulnerability/WebKit-memory-corruption-via-Coruna-50015",
+          "title": "rsyslog: buffer overflow via RainerScript",
+          "link": "https://vigilance.fr/vulnerability/rsyslog-buffer-overflow-via-RainerScript-52865",
           "date": "Visit link for details",
-          "description": "An attacker can trigger a memory corruption of WebKit, via Coruna, in order to trigger a denial of service, and possibly to run code..."
+          "description": "An attacker can trigger a buffer overflow of rsyslog, via RainerScript, in order to trigger a denial of service, and possibly to run code..."
         },
         {
-          "title": "Splunk Enterprise: code execution via /splunkd/__upload/indexing/preview",
-          "link": "https://vigilance.fr/vulnerability/Splunk-Enterprise-code-execution-via-splunkd-upload-indexing-preview-50005",
+          "title": "SIMATIC: multiple vulnerabilities dated 13/10/2026",
+          "link": "https://vigilance.fr/vulnerability/SIMATIC-multiple-vulnerabilities-dated-13-10-2026-52864",
           "date": "Visit link for details",
-          "description": "An attacker can use a vulnerability of Splunk Enterprise, via /splunkd/__upload/"
+          "description": "An attacker can use several vulnerabilities of SIMATIC, dated 13/10/2026..."
         },
         {
-          "title": "Shadow: denial of service via newuidmap / newgidmap",
-          "link": "https://vigilance.fr/vulnerability/Shadow-denial-of-service-via-newuidmap-newgidmap-53355",
+          "title": "Grafana: four vulnerabilities dated 13/10/2026",
+          "link": "https://vigilance.fr/vulnerability/Grafana-four-vulnerabilities-dated-13-10-2026-52863",
           "date": "Visit link for details",
-          "description": "An attacker can cause a fatal error of Shadow, via newuidmap / newgidmap, in order to trigger a denial of service..."
+          "description": "An attacker can use several vulnerabilities of Grafana, dated 13/10/2026..."
         },
         {
-          "title": "MariaDB Server: multiple vulnerabilities dated 09/10/2026",
-          "link": "https://vigilance.fr/vulnerability/MariaDB-Server-multiple-vulnerabilities-dated-09-10-2026-52842",
+          "title": "Xen: multiple vulnerabilities dated 13/10/2026",
+          "link": "https://vigilance.fr/vulnerability/Xen-multiple-vulnerabilities-dated-13-10-2026-52862",
           "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of MariaDB Server, dated 09/10/2026..."
+          "description": "An attacker can use several vulnerabilities of Xen, dated 13/10/2026..."
         }
       ]
     },
