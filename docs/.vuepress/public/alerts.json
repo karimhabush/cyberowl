@@ -1,8 +1,20 @@
 {
-  "generated_at": "2026-12-14T05:24:41.307309+00:00",
+  "generated_at": "2026-12-15T11:47:59.726712+00:00",
   "sources": {
+    "CERT-FR": {
+      "items": []
+    },
+    "IBM-X-FORCE-EXCHANGE": {
+      "items": []
+    },
     "US-CERT": {
       "items": [
+        {
+          "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
+          "link": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
+          "date": "Dec 14, 2026",
+          "description": "Visit link for details."
+        },
         {
           "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
           "link": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
@@ -56,95 +68,156 @@
           "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
           "date": "Nov 30, 2026",
           "description": "Visit link for details."
-        },
-        {
-          "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
-          "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
-          "date": "Nov 30, 2026",
-          "description": "Visit link for details."
         }
       ]
-    },
-    "CERT-FR": {
-      "items": []
-    },
-    "IBM-X-FORCE-EXCHANGE": {
-      "items": []
     },
     "VulDB": {
       "items": [
         {
-          "title": "CVE-2026-151186  doobidoo mcp-memory-service up to 12.10.x improper authorization",
-          "link": "https://vuldb.com/vuln/457327",
-          "date": "Mon, 14 Dec 2026 03:52:12 +0100",
-          "description": "A vulnerability, which was classified as problematic, was found in doobidoo mcp-memory-service up to 12.10.x. Affected by this issue is some unknown functionality. The manipulation results in improper"
+          "title": "CVE-2026-151699  N-able N-central up to 2026.4.1 Legacy API privileges management",
+          "link": "https://vuldb.com/vuln/458271",
+          "date": "Tue, 15 Dec 2026 12:26:20 +0100",
+          "description": "A vulnerability categorized as very critical has been discovered in N-able N-central up to 2026.4.1. Affected is an unknown function of the component Legacy API. Such manipulation leads to improper pr"
         },
         {
-          "title": "CVE-2026-151185  Vim up to 9.2.1345 PowerShell Plugin runtime/ftplugin/ps1.vim os command injection",
-          "link": "https://vuldb.com/vuln/457326",
-          "date": "Mon, 14 Dec 2026 03:51:26 +0100",
-          "description": "A vulnerability, which was classified as problematic, has been found in Vim up to 9.2.1345. Affected by this vulnerability is an unknown functionality of the file runtime/ftplugin/ps1.vim of the compo"
+          "title": "CVE-2026-93663  Apache Grails up to 7.0.16/7.1.6/7.2.3/8.0.0-M6 GORM for MongoDB query handling token neutralization",
+          "link": "https://vuldb.com/vuln/458270",
+          "date": "Tue, 15 Dec 2026 12:26:03 +0100",
+          "description": "A vulnerability was found in Apache Grails up to 7.0.16/7.1.6/7.2.3/8.0.0-M6. It has been rated as critical. This impacts an unknown function of the component GORM for MongoDB query handling. This man"
         },
         {
-          "title": "CVE-2026-151178  Yurunsoft YurunHttp up to 5.1.0 Curl handler insufficiently protected credentials (EUVD-2026-154970)",
-          "link": "https://vuldb.com/vuln/457325",
-          "date": "Mon, 14 Dec 2026 03:50:46 +0100",
-          "description": "A vulnerability classified as problematic was found in Yurunsoft YurunHttp up to 5.1.0. Affected is an unknown function of the component Curl handler. Executing a manipulation can lead to insufficient"
+          "title": "CVE-2026-113636  Apache Grails Data Mapping Core up to 7.0.17/7.1.7/7.2.4/8.0.0 Discriminator Multi-Tenancy get id authorization",
+          "link": "https://vuldb.com/vuln/458269",
+          "date": "Tue, 15 Dec 2026 12:25:27 +0100",
+          "description": "A vulnerability was found in Apache Grails Data Mapping Core up to 7.0.17/7.1.7/7.2.4/8.0.0. It has been declared as critical. This affects the function get of the component Discriminator Multi-Tenanc"
         },
         {
-          "title": "CVE-2026-151175  foliojs fontkit up to 3.0.0 OTProcessor.applyLookupList recursion (EUVD-2026-154973)",
-          "link": "https://vuldb.com/vuln/457324",
-          "date": "Mon, 14 Dec 2026 03:50:41 +0100",
-          "description": "A vulnerability classified as problematic has been found in foliojs fontkit up to 3.0.0. This impacts the function OTProcessor.applyLookupList. Performing a manipulation results in uncontrolled recurs"
+          "title": "CVE-2026-113635  Apache Grails Data Mapping Core up to 7.0.17/7.1.7/7.2.4/8.0.0 DISCRIMINATOR multi-tenancy improper authorization",
+          "link": "https://vuldb.com/vuln/458268",
+          "date": "Tue, 15 Dec 2026 12:25:20 +0100",
+          "description": "A vulnerability was found in Apache Grails Data Mapping Core, Grails Data Hibernate 5 Core and Grails Data Hibernate 7 Core up to 7.0.17/7.1.7/7.2.4/8.0.0. It has been classified as critical. The impa"
         },
         {
-          "title": "CVE-2026-144686  GROWI up to 8.0.9 missing authentication",
-          "link": "https://vuldb.com/vuln/457323",
-          "date": "Mon, 14 Dec 2026 03:50:24 +0100",
-          "description": "A vulnerability described as problematic has been identified in GROWI up to 8.0.9. This affects an unknown function. Such manipulation leads to missing authentication.This vulnerability is uniquely"
+          "title": "CVE-2026-113634  Apache Grails Data Hibernate 5 Core prior 7.0.18/7.1.8/7.2.5/8.0.1 Discriminator Multi-Tenancy improper authorization",
+          "link": "https://vuldb.com/vuln/458267",
+          "date": "Tue, 15 Dec 2026 12:24:59 +0100",
+          "description": "A vulnerability was found in Apache Grails Data Hibernate 5 Core and Grails Data Hibernate 7 Core and classified as problematic. The affected element is an unknown function of the component Discrimina"
         },
         {
-          "title": "CVE-2026-151182  Yurunsoft YurunHttp up to 5.1.0 FormDataBuilder FormDataBuilder::build crlf injection (EUVD-2026-155013)",
-          "link": "https://vuldb.com/vuln/457322",
-          "date": "Mon, 14 Dec 2026 03:50:06 +0100",
-          "description": "A vulnerability marked as problematic has been reported in Yurunsoft YurunHttp up to 5.1.0. The impacted element is the function FormDataBuilder::build of the component FormDataBuilder. This manipulat"
+          "title": "CVE-2026-113467  Apache Grails Data Hibernate 5 Core up to 7.0.17/7.1.7/7.2.4/8.0.0 TenantResolver improper authorization",
+          "link": "https://vuldb.com/vuln/458266",
+          "date": "Tue, 15 Dec 2026 12:24:27 +0100",
+          "description": "A vulnerability has been found in Apache Grails Data Hibernate 5 Core, Grails Data Hibernate 7 Core and Grails Data Mapping Core up to 7.0.17/7.1.7/7.2.4/8.0.0 and classified as critical. Impacted is"
         },
         {
-          "title": "CVE-2026-151184  Yurunsoft YurunHttp up to 5.1.0 Swoole handler createConnection certificate validation",
-          "link": "https://vuldb.com/vuln/457321",
-          "date": "Mon, 14 Dec 2026 03:49:45 +0100",
-          "description": "A vulnerability labeled as problematic has been found in Yurunsoft YurunHttp up to 5.1.0. The affected element is the function SwooleHttp2ConnectionPool::createConnection of the component Swoole handl"
+          "title": "CVE-2026-150626  TYPO3 Apache Solr up to 13.1.6/14.0.3 Filter Query filters information disclosure",
+          "link": "https://vuldb.com/vuln/458265",
+          "date": "Tue, 15 Dec 2026 12:14:11 +0100",
+          "description": "A vulnerability, which was classified as problematic, was found in TYPO3 Apache Solr up to 13.1.6/14.0.3. This issue affects some unknown processing of the component Filter Query. Such manipulation of"
         },
         {
-          "title": "CVE-2026-151183  Yurunsoft YurunHttp up to 5.1.0 Curl crlf injection (EUVD-2026-155012)",
-          "link": "https://vuldb.com/vuln/457320",
-          "date": "Mon, 14 Dec 2026 03:49:44 +0100",
-          "description": "A vulnerability identified as critical has been detected in Yurunsoft YurunHttp up to 5.1.0. Impacted is the function withHeader/withAddedHeader/setHeader/parseHeadersFormat of the component Curl Hand"
+          "title": "CVE-2026-150594  TYPO3 xima-recordlist Extension up to 15.1.0 cross site scripting",
+          "link": "https://vuldb.com/vuln/458264",
+          "date": "Tue, 15 Dec 2026 12:13:45 +0100",
+          "description": "A vulnerability, which was classified as problematic, has been found in TYPO3 xima-recordlist Extension up to 15.1.0. This vulnerability affects unknown code. This manipulation causes cross site scrip"
         },
         {
-          "title": "CVE-2026-151181  Yurunsoft YurunHttp up to 5.1.x isVerifyCA certificate validation (EUVD-2026-155014)",
-          "link": "https://vuldb.com/vuln/457319",
-          "date": "Mon, 14 Dec 2026 03:49:22 +0100",
-          "description": "A vulnerability categorized as problematic has been discovered in Yurunsoft YurunHttp up to 5.1.x. This issue affects some unknown processing. Executing a manipulation of the argument isVerifyCA can l"
+          "title": "CVE-2026-150610  TYPO3 Femanager Extension up to 7.5.5/8.4.2/13.4.1 Hash Generation privileges management",
+          "link": "https://vuldb.com/vuln/458263",
+          "date": "Tue, 15 Dec 2026 12:13:21 +0100",
+          "description": "A vulnerability classified as critical was found in TYPO3 Femanager Extension up to 7.5.5/8.4.2/13.4.1. This affects an unknown part of the component Hash Generation. The manipulation results in impro"
         },
         {
-          "title": "CVE-2026-151177  alireza0 S-UI up to 1.6.10 Login Lockout initRouter X-Forwarded-For excessive authentication (EUVD-2026-154971)",
-          "link": "https://vuldb.com/vuln/457318",
-          "date": "Mon, 14 Dec 2026 03:48:45 +0100",
-          "description": "A vulnerability was found in alireza0 S-UI up to 1.6.10. It has been rated as problematic. This vulnerability affects the function initRouter of the component Login Lockout. Performing a manipulation"
+          "title": "CVE-2026-149923  TYPO3 Events Extension up to 2.0.4/3.0.3/4.1.0 Event/Schedule Backend Modules permission",
+          "link": "https://vuldb.com/vuln/458262",
+          "date": "Tue, 15 Dec 2026 12:12:47 +0100",
+          "description": "A vulnerability classified as problematic has been found in TYPO3 Events Extension up to 2.0.4/3.0.3/4.1.0. Affected by this issue is some unknown functionality of the component Event/Schedule Backend"
         }
       ]
     },
-    "ZERODAYINITIATIVE": {
-      "items": []
+    "OBS-Vigilance": {
+      "items": [
+        {
+          "title": "Symfony: three vulnerabilities dated 15/10/2026",
+          "link": "https://vigilance.fr/vulnerability/Symfony-three-vulnerabilities-dated-15-10-2026-52915",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of Symfony, dated 15/10/2026..."
+        },
+        {
+          "title": "ImageMagick: two vulnerabilities dated 15/10/2026",
+          "link": "https://vigilance.fr/vulnerability/ImageMagick-two-vulnerabilities-dated-15-10-2026-52914",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of ImageMagick, dated 15/10/2026..."
+        },
+        {
+          "title": "containerd: three vulnerabilities dated 15/10/2026",
+          "link": "https://vigilance.fr/vulnerability/containerd-three-vulnerabilities-dated-15-10-2026-52913",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of containerd, dated 15/10/2026..."
+        },
+        {
+          "title": "HAProxy: two vulnerabilities dated 15/10/2026",
+          "link": "https://vigilance.fr/vulnerability/HAProxy-two-vulnerabilities-dated-15-10-2026-52912",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of HAProxy, dated 15/10/2026..."
+        },
+        {
+          "title": "Netty: multiple vulnerabilities dated 15/10/2026",
+          "link": "https://vigilance.fr/vulnerability/Netty-multiple-vulnerabilities-dated-15-10-2026-52911",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of Netty, dated 15/10/2026..."
+        },
+        {
+          "title": "Libarchive: multiple vulnerabilities dated 15/10/2026",
+          "link": "https://vigilance.fr/vulnerability/Libarchive-multiple-vulnerabilities-dated-15-10-2026-52910",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of Libarchive, dated 15/10/2026..."
+        },
+        {
+          "title": "libde265: NULL pointer dereference via de265_push_NAL()",
+          "link": "https://vigilance.fr/vulnerability/libde265-NULL-pointer-dereference-via-de265-push-NAL-53378",
+          "date": "Visit link for details",
+          "description": "An attacker can force a NULL pointer to be dereferenced on libde265, via de265_push_NAL(), in order to trigger a denial of service..."
+        },
+        {
+          "title": "FreeBSD: three vulnerabilities dated 14/10/2026",
+          "link": "https://vigilance.fr/vulnerability/FreeBSD-three-vulnerabilities-dated-14-10-2026-52906",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of FreeBSD, dated 14/10/2026..."
+        },
+        {
+          "title": "Dell Unisphere: three vulnerabilities dated 14/10/2026",
+          "link": "https://vigilance.fr/vulnerability/Dell-Unisphere-three-vulnerabilities-dated-14-10-2026-52900",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of Dell Unisphere, dated 14/10/2026..."
+        },
+        {
+          "title": "Linux kernel: multiple vulnerabilities dated 14/10/2026",
+          "link": "https://vigilance.fr/vulnerability/Linux-kernel-multiple-vulnerabilities-dated-14-10-2026-52899",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of the Linux kernel, dated 14/10/2026..."
+        }
+      ]
     },
     "HK-CERT": {
       "items": [
+        {
+          "title": "RedHat Linux Kernel Multiple Vulnerabilities",
+          "link": "https://www.hkcert.org/security-bulletin/redhat-linux-kernel-multiple-vulnerabilities_20261201",
+          "date": " Release Date: 1 Dec 2026 ",
+          "description": "Multiple vulnerabilities were identified in Red Hat Enterprise Linux Kernel. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, elevation of privilege, security restriction bypass, sensitive information disclosure, remote code execution and data manipulation on the targeted system. [..."
+        },
         {
           "title": "SUSE Linux Kernel Multiple Vulnerabilities",
           "link": "https://www.hkcert.org/security-bulletin/suse-linux-kernel-multiple-vulnerabilities_20261201",
           "date": " Release Date: 1 Dec 2026 ",
           "description": "Multiple vulnerabilities were identified in SUSE Linux Kernel. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, elevation of privilege, security restriction bypass, sensitive information disclosure and remote code execution on the targeted system. [Updated on 2026-12..."
+        },
+        {
+          "title": "Xen Multiple Vulnerabilities",
+          "link": "https://www.hkcert.org/security-bulletin/xen-multiple-vulnerabilities_20261215",
+          "date": "Release Date: 15 Dec 2026 ",
+          "description": "Multiple vulnerabilities have been identified in Xen. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition."
         },
         {
           "title": "Ubuntu Linux Kernel Multiple Vulnerabilities",
@@ -187,18 +260,6 @@
           "link": "https://www.hkcert.org/security-bulletin/chromeos-remote-code-execution-vulnerability_20261210",
           "date": "Release Date: 10 Dec 2026 ",
           "description": "A vulnerability has been identified in ChromeOS. A remote attacker could exploit this vulnerability to trigger remote code execution on the targeted system."
-        },
-        {
-          "title": "GitLab Multiple Vulnerabilities",
-          "link": "https://www.hkcert.org/security-bulletin/gitlab-multiple-vulnerabilities_20261210",
-          "date": "Release Date: 10 Dec 2026 ",
-          "description": "Multiple vulnerabilities were identified in GitLab. A remote attacker could exploit some of these vulnerabilities to trigger cross-site scripting, denial of service condition, remote code execution, sensitive information disclosure, security restriction bypass and data manipulation on the targeted system."
-        },
-        {
-          "title": "MongoDB Multiple Vulnerabilities",
-          "link": "https://www.hkcert.org/security-bulletin/mongodb-multiple-vulnerabilities_20261210",
-          "date": "Release Date: 10 Dec 2026 ",
-          "description": "Multiple vulnerabilities were identified in MongoDB. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, elevation of privilege, security restriction bypass, sensitive information disclosure and data manipulation on the targeted system."
         }
       ]
     },
@@ -266,72 +327,29 @@
         }
       ]
     },
-    "OBS-Vigilance": {
-      "items": [
-        {
-          "title": "Microsoft Defender: privilege escalation dated 13/10/2026",
-          "link": "https://vigilance.fr/vulnerability/Microsoft-Defender-privilege-escalation-dated-13-10-2026-52876",
-          "date": "Visit link for details",
-          "description": "An attacker can bypass restrictions of Microsoft Defender, dated 13/10/2026, in order to escalate his privileges..."
-        },
-        {
-          "title": "Microsoft Configuration Manager: privilege escalation dated 13/10/2026",
-          "link": "https://vigilance.fr/vulnerability/Microsoft-Configuration-Manager-privilege-escalation-dated-13-10-2026-52875",
-          "date": "Visit link for details",
-          "description": "An attacker can bypass restrictions of Microsoft Configuration Manager, dated 13/10/2026, in order to escalate his privileges..."
-        },
-        {
-          "title": "js-yaml: overload via maxTotalMergeKeys",
-          "link": "https://vigilance.fr/vulnerability/js-yaml-overload-via-maxTotalMergeKeys-52872",
-          "date": "Visit link for details",
-          "description": "An attacker can trigger an overload of js-yaml, via maxTotalMergeKeys, in order to trigger a denial of service..."
-        },
-        {
-          "title": "FortiOS: two vulnerabilities dated 13/10/2026",
-          "link": "https://vigilance.fr/vulnerability/FortiOS-two-vulnerabilities-dated-13-10-2026-52869",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of FortiOS, dated 13/10/2026..."
-        },
-        {
-          "title": "IBM i: three vulnerabilities dated 13/10/2026",
-          "link": "https://vigilance.fr/vulnerability/IBM-i-three-vulnerabilities-dated-13-10-2026-52868",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of IBM i, dated 13/10/2026..."
-        },
-        {
-          "title": "TYPO3 Core: file reading via FileUpload / ImageUpload saveToFileMount",
-          "link": "https://vigilance.fr/vulnerability/TYPO3-Core-file-reading-via-FileUpload-ImageUpload-saveToFileMount-52866",
-          "date": "Visit link for details",
-          "description": "An attacker can read a file of TYPO3 Core, via FileUpload / ImageUpload saveToFileMount, in order to obtain sensitive information..."
-        },
-        {
-          "title": "rsyslog: buffer overflow via RainerScript",
-          "link": "https://vigilance.fr/vulnerability/rsyslog-buffer-overflow-via-RainerScript-52865",
-          "date": "Visit link for details",
-          "description": "An attacker can trigger a buffer overflow of rsyslog, via RainerScript, in order to trigger a denial of service, and possibly to run code..."
-        },
-        {
-          "title": "SIMATIC: multiple vulnerabilities dated 13/10/2026",
-          "link": "https://vigilance.fr/vulnerability/SIMATIC-multiple-vulnerabilities-dated-13-10-2026-52864",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of SIMATIC, dated 13/10/2026..."
-        },
-        {
-          "title": "Grafana: four vulnerabilities dated 13/10/2026",
-          "link": "https://vigilance.fr/vulnerability/Grafana-four-vulnerabilities-dated-13-10-2026-52863",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of Grafana, dated 13/10/2026..."
-        },
-        {
-          "title": "Xen: multiple vulnerabilities dated 13/10/2026",
-          "link": "https://vigilance.fr/vulnerability/Xen-multiple-vulnerabilities-dated-13-10-2026-52862",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of Xen, dated 13/10/2026..."
-        }
-      ]
+    "ZERODAYINITIATIVE": {
+      "items": []
     },
     "CA-CCS": {
       "items": [
+        {
+          "title": "Progress security advisory (AV26-1265)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/progress-security-advisory-av26-1265",
+          "date": "2026-12-14",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "Red Hat security advisory (AV26-1264)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1264",
+          "date": "2026-12-14",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "Dell security advisory (AV26-1263)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1263",
+          "date": "2026-12-14",
+          "description": "Visit link for details"
+        },
         {
           "title": "PostgreSQL security advisory (AV26-1262)",
           "link": "https://www.cyber.gc.ca/en/alerts-advisories/postgresql-security-advisory-av26-1262",
@@ -373,29 +391,53 @@
           "link": "https://www.cyber.gc.ca/en/alerts-advisories/palo-alto-networks-security-advisory-av26-1253",
           "date": "2026-12-10",
           "description": "Visit link for details"
-        },
-        {
-          "title": "JetBrains security advisory (AV26-1224) – Update 2",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1224",
-          "date": "2026-12-10",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "Atlassian security advisory (AV26-1258)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/atlassian-security-advisory-av26-1258",
-          "date": "2026-12-10",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "Citrix security advisory (AV26-1257)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/citrix-security-advisory-av26-1257",
-          "date": "2026-12-10",
-          "description": "Visit link for details"
         }
       ]
     },
     "MA-CERT": {
       "items": [
+        {
+          "title": "72781412/26 - Vulnérabilités dans Microsoft Defender",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-microsoft-defender",
+          "date": " ",
+          "description": "Microsoft a publié des mises à jour de sécurité afin de corriger trois vulnérabilités affectant les produits susmentionnés. Leur exploitation pourrait permettre à un attaquant d’exécuter du code…"
+        },
+        {
+          "title": "72771412/26 - Vulnérabilité critique activement exploitée affectant Vite",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-critique-activement-exploitee-affectant-vite",
+          "date": " ",
+          "description": "Une vulnérabilité critique activement exploitée affectant les versions susmentionnées de l’outil et le serveur  de     développement « vite » a été corrigée. Un attaquant…"
+        },
+        {
+          "title": "72751412/26 - Vulnérabilités dans Samba",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-samba-1",
+          "date": " ",
+          "description": "Samba a publié des mises à jour de sécurité afin de corriger plusieurs vulnérabilités affectant les mécanismes de réauthentification et de signature du protocole SMB, les contrôleurs de domaine Active…"
+        },
+        {
+          "title": "72741412/26 - Vulnérabilités affectant vBulletin",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-affectant-vbulletin",
+          "date": " ",
+          "description": "vBulletin a publié des mises à jour de sécurité afin de corriger quatre vulnérabilités affectant les versions auto-hébergées de vBulletin. Leur exploitation pourrait permettre à un attaquant de…"
+        },
+        {
+          "title": "72761412/26 - Vulnérabilité critique affectant Microsoft Teams SDK",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-critique-affectant-microsoft-teams-sdk",
+          "date": " ",
+          "description": "Microsoft annonce la correction d’une vulnérabilité critique affectant les versions susmentionnées de son produit Teams SDK. L’exploitation de cette vulnérabilité peut permettre à un attaquant …"
+        },
+        {
+          "title": "72731412/26 - Vulnérabilité affectant webmin",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-affectant-webmin",
+          "date": " ",
+          "description": "Une vulnérabilité liée à une mauvaise attribution des permissions dans le module System Logs affecte Webmin. Son exploitation pourrait permettre à un attaquant authentifié disposant d’un accès à ce…"
+        },
+        {
+          "title": "72721412/26 - Vulnérabilités affectant PostgreSQL pgAdmin",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-affectant-postgresql-pgadmin",
+          "date": " ",
+          "description": "PostgreSQL Global Development Group annonce la correction de plusieurs vulnérabilités  affectant les versions susmentionnées de son produit pgAdmin. L’exploitation de ces vulnérabilités…"
+        },
         {
           "title": "72691112/26 - Vulnérabilités dans des extensions Joomla",
           "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-des-extensions-joomla-1",
@@ -413,48 +455,6 @@
           "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critique-affectant-hikvision-hikcentral-professional",
           "date": " ",
           "description": "Hikvision a publié un correctif de sécurité pour plusieurs vulnérabilités critiques affectant HikCentral Professional. Leur exploitation pourrait permettre à un attaquant d’obtenir des droits…"
-        },
-        {
-          "title": "72661112/26 - Vulnérabilités critiques affectant les Produits Atlassian",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-affectant-les-produits-atlassian-0",
-          "date": " ",
-          "description": "Atlassian a publié des mises à jour de sécurité afin de corriger plusieurs vulnérabilités critiques affectant ses produits. Leur exploitation pourrait permettre à un attaquant d’exécuter du code ou…"
-        },
-        {
-          "title": "72681112/26 - Vulnérabilités critiques affectant SolarWinds Web Help Desk",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-affectant-solarwinds-web-help-desk",
-          "date": " ",
-          "description": "SolarWinds a publié une mise à jour de sécurité afin de corriger plusieurs vulnérabilités critiques affectant Web Help Desk. Leur exploitation pourrait permettre à un attaquant d’exécuter du code à…"
-        },
-        {
-          "title": "72651112/26 - Vulnérabilités critiques affectant des produits Citrix",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-affectant-des-produits-citrix",
-          "date": " ",
-          "description": "Citrix annonce la correction de plusieurs  vulnérabilités affectant ses produits susmentionnés. L’exploitation de ces vulnérabilités peut permettre à un attaquant d’exécuter du code à distance,…"
-        },
-        {
-          "title": "72641112/26 - Nouvelle vulnérabilité critique activement exploitée affectant Microsoft…",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/nouvelle-vulnerabilite-critique-activement-exploitee-affectant-microsoft-iis",
-          "date": " ",
-          "description": "Microsoft annonce la correction d’une nouvelle vulnérabilité critique activement exploitée affectant ASP.NET et plus particulièrement les serveurs IIS.  Cette vulnérabilité peut permettre à un…"
-        },
-        {
-          "title": "72631012/26 - Vulnérabilités critiques identifiées affectant NVIDIA",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-identifiees-affectant-nvidia",
-          "date": " ",
-          "description": "Une vulnérabilité critique a été identifiée dans le produit NVIDIA susmentionné. L’exploitation de cette vulnérabilité peut permettre à un attaquant d’exécuter du code arbitraire, d’élever ses…"
-        },
-        {
-          "title": "72581012/26 - Vulnérabilités critiques affectant les produits Fotrinet",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-affectant-les-produits-fotrinet-1",
-          "date": " ",
-          "description": "Fortinet annonce la disponibilité des mises à jour de sécurité pour corriger plusieurs vulnérabilités critiques affectant les produits susmentionnés. L’une de ces vulnérabilités, identifiée sous la…"
-        },
-        {
-          "title": "72611012/26 - Vulnérabilités affectant les produits Palo Alto",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-affectant-les-produits-palo-alto",
-          "date": " ",
-          "description": "Palo Alto Networks a publié des mises à jour de sécurité afin de corriger plusieurs vulnérabilités affectant les produits susmentionnés. Leur exploitation pourrait permettre à un attaquant d’exécuter…"
         }
       ]
     }
