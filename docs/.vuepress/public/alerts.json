@@ -1,8 +1,14 @@
 {
-  "generated_at": "2026-12-18T19:25:18.263493+00:00",
+  "generated_at": "2026-12-19T18:59:29.724927+00:00",
   "sources": {
     "US-CERT": {
       "items": [
+        {
+          "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+          "date": "Dec 18, 2026",
+          "description": "Visit link for details."
+        },
         {
           "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
           "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
@@ -56,148 +62,81 @@
           "link": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
           "date": "Dec 07, 2026",
           "description": "Visit link for details."
-        },
-        {
-          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-          "link": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-          "date": "Dec 04, 2026",
-          "description": "Visit link for details."
         }
       ]
     },
     "CERT-FR": {
       "items": []
     },
-    "VulDB": {
-      "items": [
-        {
-          "title": "CVE-2026-93407  shelfnu up to 2.0.0 Booking Endpoint privileges management",
-          "link": "https://vuldb.com/vuln/461463",
-          "date": "Fri, 18 Dec 2026 19:53:19 +0100",
-          "description": "A vulnerability categorized as critical has been discovered in shelfnu up to 2.0.0. Affected by this issue is some unknown functionality of the component Booking Endpoint. Such manipulation leads to i"
-        },
-        {
-          "title": "CVE-2026-81183  OpenStack osp-director-dev-tools CNOSP demo privileges management",
-          "link": "https://vuldb.com/vuln/461462",
-          "date": "Fri, 18 Dec 2026 19:39:34 +0100",
-          "description": "A vulnerability was found in OpenStack osp-director-dev-tools. It has been rated as critical. Affected by this vulnerability is an unknown functionality of the component CNOSP demo. This manipulation"
-        },
-        {
-          "title": "CVE-2026-146652  ConnectWise RMM prior 1247 Scripting Plugin privileges management",
-          "link": "https://vuldb.com/vuln/461461",
-          "date": "Fri, 18 Dec 2026 19:38:45 +0100",
-          "description": "A vulnerability was found in ConnectWise RMM. It has been declared as very critical. Affected is an unknown function of the component Scripting Plugin. The manipulation results in improper privilege m"
-        },
-        {
-          "title": "CVE-2026-81184  openstack-k8s-operators osp-director-dev-tools CNOSP Demo privileges management",
-          "link": "https://vuldb.com/vuln/461460",
-          "date": "Fri, 18 Dec 2026 19:38:21 +0100",
-          "description": "A vulnerability was found in openstack-k8s-operators osp-director-dev-tools. It has been classified as critical. This impacts an unknown function of the component CNOSP Demo. The manipulation leads to"
-        },
-        {
-          "title": "CVE-2026-13085  PackageKit DNF UpgradeSystem path traversal",
-          "link": "https://vuldb.com/vuln/461459",
-          "date": "Fri, 18 Dec 2026 19:36:17 +0100",
-          "description": "A vulnerability was found in PackageKit and classified as very critical. This affects an unknown function of the component DNF UpgradeSystem. Executing a manipulation can lead to path traversal.This"
-        },
-        {
-          "title": "CVE-2026-152331  Pepro Dev Group Ultimate Invoice Plugin up to 3.2.52 on WordPress cross site scripting",
-          "link": "https://vuldb.com/vuln/461458",
-          "date": "Fri, 18 Dec 2026 19:24:16 +0100",
-          "description": "A vulnerability has been found in Pepro Dev Group Ultimate Invoice Plugin up to 3.2.52 on WordPress and classified as problematic. The impacted element is an unknown function. Performing a manipulatio"
-        },
-        {
-          "title": "CVE-2026-152332  Pepro Dev Group PeproDev Ultimate Invoice Plugin up to 3.2.52 on WordPress cross site scripting",
-          "link": "https://vuldb.com/vuln/461457",
-          "date": "Fri, 18 Dec 2026 19:23:45 +0100",
-          "description": "A vulnerability, which was classified as problematic, was found in Pepro Dev Group PeproDev Ultimate Invoice Plugin up to 3.2.52 on WordPress. The affected element is an unknown function. Such manipul"
-        },
-        {
-          "title": "CVE-2026-152337  Booknetic Plugin up to 6.3.x on WordPress cross site scripting",
-          "link": "https://vuldb.com/vuln/461456",
-          "date": "Fri, 18 Dec 2026 19:23:40 +0100",
-          "description": "A vulnerability, which was classified as problematic, has been found in Booknetic Plugin up to 6.3.x on WordPress. Impacted is an unknown function. This manipulation causes cross site scripting.This"
-        },
-        {
-          "title": "CVE-2026-155336  Vim up to 9.2.1542 Spell Checking null pointer dereference",
-          "link": "https://vuldb.com/vuln/461455",
-          "date": "Fri, 18 Dec 2026 19:23:21 +0100",
-          "description": "A vulnerability classified as critical was found in Vim up to 9.2.1542. This issue affects some unknown processing of the component Spell Checking. The manipulation results in null pointer dereference"
-        },
-        {
-          "title": "CVE-2026-153640  Tecnick TCPDF up to 6.9.2 deserialization",
-          "link": "https://vuldb.com/vuln/461454",
-          "date": "Fri, 18 Dec 2026 19:11:15 +0100",
-          "description": "A vulnerability classified as critical has been found in Tecnick TCPDF up to 6.9.2. This vulnerability affects unknown code. The manipulation leads to deserialization.This vulnerability is listed as"
-        }
-      ]
-    },
     "IBM-X-FORCE-EXCHANGE": {
       "items": []
     },
-    "OBS-Vigilance": {
+    "VulDB": {
       "items": [
         {
-          "title": "GNU InetUtils: buffer overflow via telnetd LINEMODE SLC",
-          "link": "https://vigilance.fr/vulnerability/GNU-InetUtils-buffer-overflow-via-telnetd-LINEMODE-SLC-50078",
-          "date": "Visit link for details",
-          "description": "An attacker can trigger a buffer overflow of GNU InetUtils, via telnetd LINEMODE SLC, in order to trigger a denial of service, and possibly to run code..."
+          "title": "CVE-2026-152407  8theme XStore up to 9.7.11 on WordPress sql injection",
+          "link": "https://vuldb.com/vuln/461991",
+          "date": "Sat, 19 Dec 2026 19:29:21 +0100",
+          "description": "A vulnerability was found in 8theme XStore up to 9.7.11 on WordPress and classified as critical. Affected by this issue is some unknown functionality. Such manipulation leads to sql injection.This v"
         },
         {
-          "title": "WebKit: code execution via Navigation API",
-          "link": "https://vigilance.fr/vulnerability/WebKit-code-execution-via-Navigation-API-50074",
-          "date": "Visit link for details",
-          "description": "An attacker can use a vulnerability of WebKit, via Navigation API, in order to run code..."
+          "title": "CVE-2026-156000  Red Hat Policy Controller Operator RBAC Role Aggregation privileges management",
+          "link": "https://vuldb.com/vuln/461990",
+          "date": "Sat, 19 Dec 2026 18:23:49 +0100",
+          "description": "A vulnerability has been found in Red Hat Policy Controller Operator and classified as very critical. Affected by this vulnerability is an unknown functionality of the component RBAC Role Aggregation."
         },
         {
-          "title": "TYPO3 Mailqueue: code execution via Deserialization",
-          "link": "https://vigilance.fr/vulnerability/TYPO3-Mailqueue-code-execution-via-Deserialization-50060",
-          "date": "Visit link for details",
-          "description": "An attacker can use a vulnerability of TYPO3 Mailqueue, via Deserialization, in order to run code..."
+          "title": "CVE-2026-156221  code-projects Shoes Store In PHP 1.0 storeClass.php getInfoById storeId sql injection",
+          "link": "https://vuldb.com/vuln/461989",
+          "date": "Sat, 19 Dec 2026 18:16:30 +0100",
+          "description": "A vulnerability, which was classified as critical, was found in code-projects Shoes Store In PHP 1.0. Affected is the function getInfoById of the file storeClass.php. The manipulation of the argument"
         },
         {
-          "title": "Angular: information disclosure via XSRF Token",
-          "link": "https://vigilance.fr/vulnerability/Angular-information-disclosure-via-XSRF-Token-52929",
-          "date": "Visit link for details",
-          "description": "An attacker can bypass access restrictions to data of Angular, via XSRF Token, in order to read sensitive information..."
+          "title": "CVE-2026-156220  Linksys WRT320N 1.0.05.002 httpd find_proto null pointer dereference",
+          "link": "https://vuldb.com/vuln/461988",
+          "date": "Sat, 19 Dec 2026 18:16:25 +0100",
+          "description": "A vulnerability, which was classified as critical, has been found in Linksys WRT320N 1.0.05.002. This impacts the function find_proto of the component httpd. The manipulation leads to null pointer der"
         },
         {
-          "title": "Ivanti Connect Secure: privilege escalation via Dsinvoked Broker",
-          "link": "https://vigilance.fr/vulnerability/Ivanti-Connect-Secure-privilege-escalation-via-Dsinvoked-Broker-52925",
-          "date": "Visit link for details",
-          "description": "An attacker can bypass restrictions of Ivanti Connect Secure, via Dsinvoked Broker, in order to escalate his privileges..."
+          "title": "CVE-2026-156219  Linksys WRT320N 1.0.05.002 Single Port Forwarding Validator apply.cgi validate_forward_single enable buffer overflow",
+          "link": "https://vuldb.com/vuln/461987",
+          "date": "Sat, 19 Dec 2026 18:16:21 +0100",
+          "description": "A vulnerability classified as very critical was found in Linksys WRT320N 1.0.05.002. This affects the function validate_forward_single of the file apply.cgi of the component Single Port Forwarding Val"
         },
         {
-          "title": "GeoTools: directory traversal via SchemaCache.resolveLocation",
-          "link": "https://vigilance.fr/vulnerability/GeoTools-directory-traversal-via-SchemaCache-resolveLocation-52924",
-          "date": "Visit link for details",
-          "description": "An attacker can traverse directories of GeoTools, via SchemaCache."
+          "title": "CVE-2026-156218  Linksys WRT320N 1.0.05.002 httpd get_merge_ipaddr stack-based overflow",
+          "link": "https://vuldb.com/vuln/461986",
+          "date": "Sat, 19 Dec 2026 18:16:17 +0100",
+          "description": "A vulnerability classified as very critical has been found in Linksys WRT320N 1.0.05.002. The impacted element is the function get_merge_ipaddr of the component httpd. Performing a manipulation result"
         },
         {
-          "title": "Linux kernel: memory reading via skb_checksum_help()",
-          "link": "https://vigilance.fr/vulnerability/Linux-kernel-memory-reading-via-skb-checksum-help-52921",
-          "date": "Visit link for details",
-          "description": "An attacker, in a guest system, can read a memory fragment of the Linux kernel, via skb_checksum_help(), in order to obtain sensitive information..."
+          "title": "CVE-2026-156217  D-Link DAP-2310 1.00 ATP CGI redirect_htm SetPath stack-based overflow",
+          "link": "https://vuldb.com/vuln/461985",
+          "date": "Sat, 19 Dec 2026 18:16:13 +0100",
+          "description": "A vulnerability described as critical has been identified in D-Link DAP-2310 1.00. The affected element is the function redirect_htm of the component ATP CGI Handler. Such manipulation of the argument"
         },
         {
-          "title": "jpeg-xl: out-of-bounds memory reading via APNG Parser",
-          "link": "https://vigilance.fr/vulnerability/jpeg-xl-out-of-bounds-memory-reading-via-APNG-Parser-52920",
-          "date": "Visit link for details",
-          "description": "An attacker can force a read at an invalid memory address of jpeg-xl, via APNG Parser, in order to trigger a denial of service, or to obtain sensitive information..."
+          "title": "CVE-2026-156216  D-Link DAP-2310 1.00_o772 Web Backend /sbin/atp ExeShell exeshell os command injection",
+          "link": "https://vuldb.com/vuln/461984",
+          "date": "Sat, 19 Dec 2026 18:16:09 +0100",
+          "description": "A vulnerability marked as very critical has been reported in D-Link DAP-2310 1.00_o772. Impacted is the function ExeShell of the file /sbin/atp of the component Web Backend. This manipulation of the a"
         },
         {
-          "title": "Sonatype Nexus Repository Manager: four vulnerabilities dated 15/10/2026",
-          "link": "https://vigilance.fr/vulnerability/Sonatype-Nexus-Repository-Manager-four-vulnerabilities-dated-15-10-2026-52919",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of Sonatype Nexus Repository Manager, dated 15/10/2026..."
+          "title": "CVE-2026-156215  D-Link DIR-1260 up to 4.5.2 anweb action_ping/action_traceroute I/s os command injection",
+          "link": "https://vuldb.com/vuln/461983",
+          "date": "Sat, 19 Dec 2026 18:16:02 +0100",
+          "description": "A vulnerability labeled as very critical has been found in D-Link DIR-1260 up to 4.5.2. This issue affects the function action_ping/action_traceroute of the component anweb. The manipulation of the ar"
         },
         {
-          "title": "Microsoft Office SharePoint: privilege escalation dated 15/10/2026",
-          "link": "https://vigilance.fr/vulnerability/Microsoft-Office-SharePoint-privilege-escalation-dated-15-10-2026-52918",
-          "date": "Visit link for details",
-          "description": "An attacker can bypass restrictions of Microsoft Office SharePoint, dated 15/10/2026, in order to escalate his privileges..."
+          "title": "CVE-2026-156214  hejunhui DDXJ-CMS up to bdf054e7aeaae9d37395a9f9b2fa0275c267c5be User Management CmsController.java cmsUserChangePasswordPOST userId authorization (IL0L8T)",
+          "link": "https://vuldb.com/vuln/461982",
+          "date": "Sat, 19 Dec 2026 18:15:57 +0100",
+          "description": "A vulnerability identified as critical has been detected in hejunhui DDXJ-CMS up to bdf054e7aeaae9d37395a9f9b2fa0275c267c5be. This vulnerability affects the function cmsUserChangePasswordPOST of the f"
         }
       ]
+    },
+    "ZERODAYINITIATIVE": {
+      "items": []
     },
     "HK-CERT": {
       "items": [
@@ -263,78 +202,87 @@
         }
       ]
     },
-    "ZERODAYINITIATIVE": {
-      "items": []
-    },
-    "EU-CERT": {
+    "OBS-Vigilance": {
       "items": [
         {
-          "title": "2026-029: Critical Vulnerability in Keycloak",
-          "link": "https://cert.europa.eu/publications/security-advisories/2026-029/",
-          "date": "Thursday, December 17, 2026 11:31:50 AM CET",
-          "description": "On 15 December 2026, RedHat published an advisory addressing a critical authentication bypass affecting Keycloak deployments configured with external identity brokering. An attacker could exploit this vulnerability to impersonate local users, including realm administrators."
+          "title": "FasterXML Jackson Databind: read-write access via Type Parameters",
+          "link": "https://vigilance.fr/vulnerability/FasterXML-Jackson-Databind-read-write-access-via-Type-Parameters-52934",
+          "date": "Visit link for details",
+          "description": "An attacker can bypass access restrictions of FasterXML Jackson Databind, via Type Parameters, in order to read or alter data..."
         },
         {
-          "title": "2026-028: Critical Vulnerability in Cisco ASA and FTD",
-          "link": "https://cert.europa.eu/publications/security-advisories/2026-028/",
-          "date": "Thursday, December 17, 2026 11:31:02 AM CET",
-          "description": "On 16 December 2026, Cisco published a security advisory addressing a critical vulnerability affecting Cisco Secure Firewall Adaptive Security Appliance (ASA) and Firewall Threat Defense (FTD) software. The vulnerability could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. According to Cisco, the vulnerability was fixed in the first fixed releases that are listed in the security hardening advisory published in September 2026."
+          "title": "Xen: denial of service via VCVTPS2PH",
+          "link": "https://vigilance.fr/vulnerability/Xen-denial-of-service-via-VCVTPS2PH-53457",
+          "date": "Visit link for details",
+          "description": "An attacker, in a guest system, can cause a fatal error of Xen, via VCVTPS2PH, in order to trigger a denial of service..."
         },
         {
-          "title": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
-          "link": "https://cert.europa.eu/publications/security-advisories/2026-027/",
-          "date": "Thursday, December 10, 2026 11:19:17 PM CET",
-          "description": "On 10 December 2026, Citrix published a security bulletin addressing 12 vulnerabilities affecting NetScaler ADC, NetScaler Gateway and NetScaler SVM, among which 4 are critical."
+          "title": "Linux kernel: multiple vulnerabilities dated 19/10/2026",
+          "link": "https://vigilance.fr/vulnerability/Linux-kernel-multiple-vulnerabilities-dated-19-10-2026-52932",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of the Linux kernel, dated 19/10/2026..."
         },
         {
-          "title": "2026-026: Critical Code Injection Vulnerability in Cisco Secure Email Gateway",
-          "link": "https://cert.europa.eu/publications/security-advisories/2026-026/",
-          "date": "Thursday, December 10, 2026 02:36:06 PM CET",
-          "description": "On 9 December 2026, Cisco published a security advisory addressing a code injection vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway. The vulnerability could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system by sending a crafted email through an affected device."
+          "title": "GNU InetUtils: buffer overflow via telnetd LINEMODE SLC",
+          "link": "https://vigilance.fr/vulnerability/GNU-InetUtils-buffer-overflow-via-telnetd-LINEMODE-SLC-50078",
+          "date": "Visit link for details",
+          "description": "An attacker can trigger a buffer overflow of GNU InetUtils, via telnetd LINEMODE SLC, in order to trigger a denial of service, and possibly to run code..."
         },
         {
-          "title": "2026-025: Critical Vulnerability in F5 BIG-IP Access Policy Manager",
-          "link": "https://cert.europa.eu/publications/security-advisories/2026-025/",
-          "date": "Thursday, December 10, 2026 02:35:33 PM CET",
-          "description": "On 9 December 2026, F5 published a security advisory and an out-of-band security notification addressing a critical vulnerability affecting BIG-IP Access Policy Manager (APM) with a configured Virtual Desktop Infrastructure (VDI) profile. An unauthenticated remote attacker can exploit the flaw to run arbitrary code."
+          "title": "WebKit: code execution via Navigation API",
+          "link": "https://vigilance.fr/vulnerability/WebKit-code-execution-via-Navigation-API-50074",
+          "date": "Visit link for details",
+          "description": "An attacker can use a vulnerability of WebKit, via Navigation API, in order to run code..."
         },
         {
-          "title": "2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys",
-          "link": "https://cert.europa.eu/publications/security-advisories/2026-024/",
-          "date": "Thursday, December 10, 2026 10:05:24 PM CET",
-          "description": "On 8 December 2026, Microsoft released security updates addressing two critical vulnerabilities affecting web servers running Microsoft Internet Information Services (IIS):"
+          "title": "TYPO3 Mailqueue: code execution via Deserialization",
+          "link": "https://vigilance.fr/vulnerability/TYPO3-Mailqueue-code-execution-via-Deserialization-50060",
+          "date": "Visit link for details",
+          "description": "An attacker can use a vulnerability of TYPO3 Mailqueue, via Deserialization, in order to run code..."
         },
         {
-          "title": "2026-023: Critical Zero-Day Vulnerability in Microsoft Exchange Server",
-          "link": "https://cert.europa.eu/publications/security-advisories/2026-023/",
-          "date": "Monday, December 07, 2026 03:16:17 PM CET",
-          "description": "On 6 December 2026, Microsoft published a security advisory for a vulnerability affecting Exchange Server Outlook Web Access (OWA), tracked as CVE-2026-145693, which can lead to arbitrary JavaScript being executed in the user's browser context."
+          "title": "Angular: information disclosure via XSRF Token",
+          "link": "https://vigilance.fr/vulnerability/Angular-information-disclosure-via-XSRF-Token-52929",
+          "date": "Visit link for details",
+          "description": "An attacker can bypass access restrictions to data of Angular, via XSRF Token, in order to read sensitive information..."
         },
         {
-          "title": "2026-022: Critical vulnerabilities in Nginx",
-          "link": "https://cert.europa.eu/publications/security-advisories/2026-022/",
-          "date": "Wednesday, November 18, 2026 06:30:42 PM CET",
-          "description": "On 18 November 2026, F5 published an advisory addressing five vulnerabilities in NGINX that allow an unauthenticated remote attacker to execute code with the privileges of the NGINX worker process."
+          "title": "Ivanti Connect Secure: privilege escalation via Dsinvoked Broker",
+          "link": "https://vigilance.fr/vulnerability/Ivanti-Connect-Secure-privilege-escalation-via-Dsinvoked-Broker-52925",
+          "date": "Visit link for details",
+          "description": "An attacker can bypass restrictions of Ivanti Connect Secure, via Dsinvoked Broker, in order to escalate his privileges..."
         },
         {
-          "title": "2026-021: High Severity Vulnerability in Java SE and OpenJDK",
-          "link": "https://cert.europa.eu/publications/security-advisories/2026-021/",
-          "date": "Wednesday, November 18, 2026 10:11:05 AM CET",
-          "description": "On 17 November 2026, Oracle and the OpenJDK project released fixes for CVE-2026-114938, a high severity vulnerability in OpenJDK which could lead, under certain circumstances, in unauthenticated Remote Code Execution (RCE)."
+          "title": "GeoTools: directory traversal via SchemaCache.resolveLocation",
+          "link": "https://vigilance.fr/vulnerability/GeoTools-directory-traversal-via-SchemaCache-resolveLocation-52924",
+          "date": "Visit link for details",
+          "description": "An attacker can traverse directories of GeoTools, via SchemaCache."
         },
         {
-          "title": "2026-020: Critical Vulnerabilities in Citrix NetScaler ADC and NetScaler Gateway",
-          "link": "https://cert.europa.eu/publications/security-advisories/2026-020/",
-          "date": "Thursday, November 12, 2026 06:20:53 PM CET",
-          "description": "On 12 November 2026, the Cloud Software Group published security bulletins for its Citrix products addressing 28 memory flaws in Citrix NetScaler ADC and Citrix NetScaler Gateway. One of these vulnerabilities, CVE-2026-120868, affects every deployment, including those using the default configuration. The vendor bulletin describes the impact as unpredictable behaviour and denial of service."
+          "title": "Linux kernel: memory reading via skb_checksum_help()",
+          "link": "https://vigilance.fr/vulnerability/Linux-kernel-memory-reading-via-skb-checksum-help-52921",
+          "date": "Visit link for details",
+          "description": "An attacker, in a guest system, can read a memory fragment of the Linux kernel, via skb_checksum_help(), in order to obtain sensitive information..."
         }
       ]
     },
-    "MA-CERT": {
+    "EU-CERT": {
       "items": []
     },
     "CA-CCS": {
       "items": [
+        {
+          "title": "Mitel security advisory (AV26-1227) – Update 2",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1227",
+          "date": "2026-12-18",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "Acronis security advisory (AV26-1281) - Update 1",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1281",
+          "date": "2026-12-18",
+          "description": "Visit link for details"
+        },
         {
           "title": "SonicWall security advisory (AV26-1289)",
           "link": "https://www.cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1289",
@@ -356,12 +304,6 @@
         {
           "title": "Nodejs security advisory (AV26-1286)",
           "link": "https://www.cyber.gc.ca/en/alerts-advisories/nodejs-security-advisory-av26-1286",
-          "date": "2026-12-18",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "Mitel security advisory (AV26-1227) – Update 1",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1227",
           "date": "2026-12-18",
           "description": "Visit link for details"
         },
@@ -388,12 +330,70 @@
           "link": "https://www.cyber.gc.ca/en/alerts-advisories/zimbra-security-advisory-av26-1282",
           "date": "2026-12-17",
           "description": "Visit link for details"
+        }
+      ]
+    },
+    "MA-CERT": {
+      "items": [
+        {
+          "title": "73211812/26 - Vulnérabilité critique activement exploitée affectant ONLYOFFICE Workspace",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-critique-activement-exploitee-affectant-onlyoffice-workspace",
+          "date": " ",
+          "description": "ONLYOFFICE annonce la correction d’une vulnérabilité critique activement exploitée affectant les versions susmentionnée Workspace. L’exploitation de cette vulnérabilité peut permettre à un…"
         },
         {
-          "title": "Acronis security advisory (AV26-1281)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1281",
-          "date": "2026-12-17",
-          "description": "Visit link for details"
+          "title": "73201812/26 - Vulnérabilité critique activement exploitée affectant F5 BIG-IP",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-critique-activement-exploitee-affectant-f5-big-ip",
+          "date": " ",
+          "description": "F5 annonce la correction d’une vulnérabilité critique activement exploitées affectant les versions susmentionnées. L’exploitation de ces vulnérabilités peut permettre à un attaquant  authentifié…"
+        },
+        {
+          "title": "73191812/26 - Vulnérabilités affectant Cisco Secure Firewall Adaptive Security Appliance…",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-affectant-cisco-secure-firewall-adaptive-security-appliance-and-secure",
+          "date": " ",
+          "description": "Cisco annonce la correction de plusieurs vulnérabilités affectant certaines versions de ses produits susmentionnés. L’exploitation de ces vulnérabilités peut   permettre  à un attaquant…"
+        },
+        {
+          "title": "73181812/26 - Vulnérabilités activement exploitée affectant Acronis Backup plugin for…",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-activement-exploitee-affectant-acronis-backup-plugin-cpanel",
+          "date": " ",
+          "description": "Deux vulnérabilités affectant les versions susmentionnées d’Acronis Backup plugin for cPanel and WHM (Linux)  ont été corrigées. Ces   vulnérabilités sont activement exploitées et…"
+        },
+        {
+          "title": "73171812/26 - Vulnérabilités critiques affectant des produits de VMware",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-affectant-des-produits-de-vmware-0",
+          "date": " ",
+          "description": "VMware annonce la correction de plusieurs vulnérabilités critiques affectant ses produits susmentionnés. L'exploitation de ces vulnérabilités peut  permettre à un attaquant d’exécuter du…"
+        },
+        {
+          "title": "73161812/26 - Vulnérabilités dans HAProxy",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-haproxy",
+          "date": " ",
+          "description": "Deux vulnérabilités ont été identifiées dans HAProxy, affectant les mécanismes de multiplexage des protocoles QUIC et HTTP/2. Leur exploitation pourrait permettre à un attaquant distant non…"
+        },
+        {
+          "title": "73151812/26 - Vulnérabilités affectant Google Chrome",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-affectant-google-chrome-0",
+          "date": " ",
+          "description": "Google vient de publier une mise à jour de sécurité afin de corriger plusieurs vulnérabilités affectant le navigateur Google Chrome. L’exploitation de ces vulnérabilités pourrait permettre à un…"
+        },
+        {
+          "title": "73141812/26 - Vulnérabilités dans les produits Apache",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-les-produits-apache-10",
+          "date": " ",
+          "description": "Apache a publié des mises à jour de sécurité afin de corriger plusieurs vulnérabilités affectant les produits susmentionnés. Leur exploitation pourrait permettre à un attaquant d’exécuter du code ou…"
+        },
+        {
+          "title": "73131812/26 - Vulnérabilités dans les produits IBM",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-les-produits-ibm-31",
+          "date": " ",
+          "description": "IBM a publié des mises à jour de sécurité afin de corriger plusieurs vulnérabilités affectant les produits susmentionnés. Leur exploitation pourrait permettre à un attaquant d’exécuter du code ou des…"
+        },
+        {
+          "title": "73121812/26 - Vulnérabilités dans les produits Tenable",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-les-produits-tenable-1",
+          "date": " ",
+          "description": "Tenable a publié des mises à jour de sécurité afin de corriger plusieurs vulnérabilités affectant les produits susmentionnés. Leur exploitation pourrait permettre à un attaquant d’exécuter des…"
         }
       ]
     }
