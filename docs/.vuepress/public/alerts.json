@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:59:29.724927+00:00",
+  "generated_at": "2026-12-20T18:59:50.879604+00:00",
   "sources": {
     "US-CERT": {
       "items": [
@@ -74,69 +74,66 @@
     "VulDB": {
       "items": [
         {
-          "title": "CVE-2026-152407  8theme XStore up to 9.7.11 on WordPress sql injection",
-          "link": "https://vuldb.com/vuln/461991",
-          "date": "Sat, 19 Dec 2026 19:29:21 +0100",
-          "description": "A vulnerability was found in 8theme XStore up to 9.7.11 on WordPress and classified as critical. Affected by this issue is some unknown functionality. Such manipulation leads to sql injection.This v"
+          "title": "CVE-2026-155502  Eclipse Ditto up to 3.8.16/3.9.11 Policies Service privileges management",
+          "link": "https://vuldb.com/vuln/462223",
+          "date": "Sun, 20 Dec 2026 19:39:24 +0100",
+          "description": "A vulnerability described as problematic has been identified in Eclipse Ditto up to 3.8.16/3.9.11. This affects an unknown part of the component Policies Service. The manipulation results in improper"
         },
         {
-          "title": "CVE-2026-156000  Red Hat Policy Controller Operator RBAC Role Aggregation privileges management",
-          "link": "https://vuldb.com/vuln/461990",
-          "date": "Sat, 19 Dec 2026 18:23:49 +0100",
-          "description": "A vulnerability has been found in Red Hat Policy Controller Operator and classified as very critical. Affected by this vulnerability is an unknown functionality of the component RBAC Role Aggregation."
+          "title": "CVE-2026-152786  Eclipse Ditto up to 3.8.16/3.9.11 Things Service privileges management",
+          "link": "https://vuldb.com/vuln/462222",
+          "date": "Sun, 20 Dec 2026 19:38:50 +0100",
+          "description": "A vulnerability marked as problematic has been reported in Eclipse Ditto up to 3.8.16/3.9.11. Affected by this issue is some unknown functionality of the component Things Service. The manipulation lea"
         },
         {
-          "title": "CVE-2026-156221  code-projects Shoes Store In PHP 1.0 storeClass.php getInfoById storeId sql injection",
-          "link": "https://vuldb.com/vuln/461989",
-          "date": "Sat, 19 Dec 2026 18:16:30 +0100",
-          "description": "A vulnerability, which was classified as critical, was found in code-projects Shoes Store In PHP 1.0. Affected is the function getInfoById of the file storeClass.php. The manipulation of the argument"
+          "title": "CVE-2026-142001  Eclipse INCEpTION up to 42.3 TEI Import Format server-side request forgery",
+          "link": "https://vuldb.com/vuln/462221",
+          "date": "Sun, 20 Dec 2026 19:38:42 +0100",
+          "description": "A vulnerability labeled as critical has been found in Eclipse INCEpTION up to 42.3. Affected by this vulnerability is an unknown functionality of the component TEI Import Format. Executing a manipulat"
         },
         {
-          "title": "CVE-2026-156220  Linksys WRT320N 1.0.05.002 httpd find_proto null pointer dereference",
-          "link": "https://vuldb.com/vuln/461988",
-          "date": "Sat, 19 Dec 2026 18:16:25 +0100",
-          "description": "A vulnerability, which was classified as critical, has been found in Linksys WRT320N 1.0.05.002. This impacts the function find_proto of the component httpd. The manipulation leads to null pointer der"
+          "title": "CVE-2026-155137  Eclipse Ditto up to 3.9.11 Policy Enforcer Cache privilege context switching",
+          "link": "https://vuldb.com/vuln/462220",
+          "date": "Sun, 20 Dec 2026 19:38:22 +0100",
+          "description": "A vulnerability identified as critical has been detected in Eclipse Ditto up to 3.9.11. Affected is an unknown function of the component Policy Enforcer Cache. Performing a manipulation results in pri"
         },
         {
-          "title": "CVE-2026-156219  Linksys WRT320N 1.0.05.002 Single Port Forwarding Validator apply.cgi validate_forward_single enable buffer overflow",
-          "link": "https://vuldb.com/vuln/461987",
-          "date": "Sat, 19 Dec 2026 18:16:21 +0100",
-          "description": "A vulnerability classified as very critical was found in Linksys WRT320N 1.0.05.002. This affects the function validate_forward_single of the file apply.cgi of the component Single Port Forwarding Val"
+          "title": "CVE-2026-151685  Eclipse Ditto up to 3.8.16/3.9.11 Explorer UI cross site scripting",
+          "link": "https://vuldb.com/vuln/462219",
+          "date": "Sun, 20 Dec 2026 19:24:32 +0100",
+          "description": "A vulnerability categorized as problematic has been discovered in Eclipse Ditto up to 3.8.16/3.9.11. This impacts an unknown function of the component Explorer UI. Such manipulation leads to cross sit"
         },
         {
-          "title": "CVE-2026-156218  Linksys WRT320N 1.0.05.002 httpd get_merge_ipaddr stack-based overflow",
-          "link": "https://vuldb.com/vuln/461986",
-          "date": "Sat, 19 Dec 2026 18:16:17 +0100",
-          "description": "A vulnerability classified as very critical has been found in Linksys WRT320N 1.0.05.002. The impacted element is the function get_merge_ipaddr of the component httpd. Performing a manipulation result"
+          "title": "CVE-2026-152212  Eclipse Ditto up to 3.8.16/3.9.11 things-search service privileges management",
+          "link": "https://vuldb.com/vuln/462218",
+          "date": "Sun, 20 Dec 2026 19:24:22 +0100",
+          "description": "A vulnerability was found in Eclipse Ditto up to 3.8.16/3.9.11. It has been rated as problematic. This affects an unknown function of the component things-search service. This manipulation causes impr"
         },
         {
-          "title": "CVE-2026-156217  D-Link DAP-2310 1.00 ATP CGI redirect_htm SetPath stack-based overflow",
-          "link": "https://vuldb.com/vuln/461985",
-          "date": "Sat, 19 Dec 2026 18:16:13 +0100",
-          "description": "A vulnerability described as critical has been identified in D-Link DAP-2310 1.00. The affected element is the function redirect_htm of the component ATP CGI Handler. Such manipulation of the argument"
+          "title": "CVE-2026-152757  Eclipse Ditto up to 3.8.16/3.9.11 information disclosure",
+          "link": "https://vuldb.com/vuln/462217",
+          "date": "Sun, 20 Dec 2026 19:24:05 +0100",
+          "description": "A vulnerability was found in Eclipse Ditto up to 3.8.16/3.9.11. It has been declared as problematic. The impacted element is an unknown function. The manipulation results in information disclosure.T"
         },
         {
-          "title": "CVE-2026-156216  D-Link DAP-2310 1.00_o772 Web Backend /sbin/atp ExeShell exeshell os command injection",
-          "link": "https://vuldb.com/vuln/461984",
-          "date": "Sat, 19 Dec 2026 18:16:09 +0100",
-          "description": "A vulnerability marked as very critical has been reported in D-Link DAP-2310 1.00_o772. Impacted is the function ExeShell of the file /sbin/atp of the component Web Backend. This manipulation of the a"
+          "title": "CVE-2026-151683  Eclipse Ditto up to 3.8.16/3.9.11 Things service improper authorization",
+          "link": "https://vuldb.com/vuln/462216",
+          "date": "Sun, 20 Dec 2026 19:23:45 +0100",
+          "description": "A vulnerability was found in Eclipse Ditto up to 3.8.16/3.9.11. It has been classified as critical. The affected element is an unknown function of the component Things service. The manipulation leads"
         },
         {
-          "title": "CVE-2026-156215  D-Link DIR-1260 up to 4.5.2 anweb action_ping/action_traceroute I/s os command injection",
-          "link": "https://vuldb.com/vuln/461983",
-          "date": "Sat, 19 Dec 2026 18:16:02 +0100",
-          "description": "A vulnerability labeled as very critical has been found in D-Link DIR-1260 up to 4.5.2. This issue affects the function action_ping/action_traceroute of the component anweb. The manipulation of the ar"
+          "title": "CVE-2026-155500  Eclipse Ditto up to 3.8.16/3.9.11 Connectivity Service /api/2/connections require sandbox",
+          "link": "https://vuldb.com/vuln/462215",
+          "date": "Sun, 20 Dec 2026 19:23:26 +0100",
+          "description": "A vulnerability was found in Eclipse Ditto up to 3.8.16/3.9.11 and classified as problematic. Impacted is the function require of the file /api/2/connections of the component Connectivity Service. Exe"
         },
         {
-          "title": "CVE-2026-156214  hejunhui DDXJ-CMS up to bdf054e7aeaae9d37395a9f9b2fa0275c267c5be User Management CmsController.java cmsUserChangePasswordPOST userId authorization (IL0L8T)",
-          "link": "https://vuldb.com/vuln/461982",
-          "date": "Sat, 19 Dec 2026 18:15:57 +0100",
-          "description": "A vulnerability identified as critical has been detected in hejunhui DDXJ-CMS up to bdf054e7aeaae9d37395a9f9b2fa0275c267c5be. This vulnerability affects the function cmsUserChangePasswordPOST of the f"
+          "title": "CVE-2026-154918  Eclipse iceoryx iceoryx-gateway-dds iox_chunk_datagram_header.hpp out-of-bounds",
+          "link": "https://vuldb.com/vuln/462214",
+          "date": "Sun, 20 Dec 2026 19:08:24 +0100",
+          "description": "A vulnerability has been found in Eclipse iceoryx and classified as critical. This issue affects some unknown processing of the file iox_chunk_datagram_header.hpp of the component iceoryx-gateway-dds."
         }
       ]
-    },
-    "ZERODAYINITIATIVE": {
-      "items": []
     },
     "HK-CERT": {
       "items": [
@@ -205,64 +202,64 @@
     "OBS-Vigilance": {
       "items": [
         {
+          "title": "OpenStack Cinder: information disclosure via Messages API",
+          "link": "https://vigilance.fr/vulnerability/OpenStack-Cinder-information-disclosure-via-Messages-API-52949",
+          "date": "Visit link for details",
+          "description": "An attacker can bypass access restrictions to data of OpenStack Cinder, via Messages API, in order to read sensitive information..."
+        },
+        {
+          "title": "TYPO3 Extensions: multiple vulnerabilities dated 20/10/2026",
+          "link": "https://vigilance.fr/vulnerability/TYPO3-Extensions-multiple-vulnerabilities-dated-20-10-2026-52946",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of TYPO3 Extensions, dated 20/10/2026..."
+        },
+        {
+          "title": "eMudhra emSign: Man-in-the-Middle via Intermediate Certificates",
+          "link": "https://vigilance.fr/vulnerability/eMudhra-emSign-Man-in-the-Middle-via-Intermediate-Certificates-52945",
+          "date": "Visit link for details",
+          "description": "An attacker can act as a Man-in-the-Middle on eMudhra emSign, via Intermediate Certificates, in order to read or write data in the session..."
+        },
+        {
+          "title": "Ruby JSON: use after free via Duplicate-key Streams",
+          "link": "https://vigilance.fr/vulnerability/Ruby-JSON-use-after-free-via-Duplicate-key-Streams-52943",
+          "date": "Visit link for details",
+          "description": "An attacker can force the reuse of a freed memory area of Ruby JSON, via Duplicate-key Streams, in order to trigger a denial of service, and possibly to run code..."
+        },
+        {
+          "title": "Oracle Identity Manager: code execution via REST WebServices",
+          "link": "https://vigilance.fr/vulnerability/Oracle-Identity-Manager-code-execution-via-REST-WebServices-50111",
+          "date": "Visit link for details",
+          "description": "An attacker can use a vulnerability of Oracle Identity Manager, via REST WebServices, in order to run code..."
+        },
+        {
+          "title": "rdesktop: multiple vulnerabilities dated 20/10/2026",
+          "link": "https://vigilance.fr/vulnerability/rdesktop-multiple-vulnerabilities-dated-20-10-2026-52941",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of rdesktop, dated 20/10/2026..."
+        },
+        {
+          "title": "OpenBSD: multiple vulnerabilities dated 20/10/2026",
+          "link": "https://vigilance.fr/vulnerability/OpenBSD-multiple-vulnerabilities-dated-20-10-2026-52940",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of OpenBSD, dated 20/10/2026..."
+        },
+        {
+          "title": "NSD: four vulnerabilities dated 20/10/2026",
+          "link": "https://vigilance.fr/vulnerability/NSD-four-vulnerabilities-dated-20-10-2026-52939",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of NSD, dated 20/10/2026..."
+        },
+        {
+          "title": "Django: two vulnerabilities dated 20/10/2026",
+          "link": "https://vigilance.fr/vulnerability/Django-two-vulnerabilities-dated-20-10-2026-52938",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of Django, dated 20/10/2026..."
+        },
+        {
           "title": "FasterXML Jackson Databind: read-write access via Type Parameters",
           "link": "https://vigilance.fr/vulnerability/FasterXML-Jackson-Databind-read-write-access-via-Type-Parameters-52934",
           "date": "Visit link for details",
           "description": "An attacker can bypass access restrictions of FasterXML Jackson Databind, via Type Parameters, in order to read or alter data..."
-        },
-        {
-          "title": "Xen: denial of service via VCVTPS2PH",
-          "link": "https://vigilance.fr/vulnerability/Xen-denial-of-service-via-VCVTPS2PH-53457",
-          "date": "Visit link for details",
-          "description": "An attacker, in a guest system, can cause a fatal error of Xen, via VCVTPS2PH, in order to trigger a denial of service..."
-        },
-        {
-          "title": "Linux kernel: multiple vulnerabilities dated 19/10/2026",
-          "link": "https://vigilance.fr/vulnerability/Linux-kernel-multiple-vulnerabilities-dated-19-10-2026-52932",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of the Linux kernel, dated 19/10/2026..."
-        },
-        {
-          "title": "GNU InetUtils: buffer overflow via telnetd LINEMODE SLC",
-          "link": "https://vigilance.fr/vulnerability/GNU-InetUtils-buffer-overflow-via-telnetd-LINEMODE-SLC-50078",
-          "date": "Visit link for details",
-          "description": "An attacker can trigger a buffer overflow of GNU InetUtils, via telnetd LINEMODE SLC, in order to trigger a denial of service, and possibly to run code..."
-        },
-        {
-          "title": "WebKit: code execution via Navigation API",
-          "link": "https://vigilance.fr/vulnerability/WebKit-code-execution-via-Navigation-API-50074",
-          "date": "Visit link for details",
-          "description": "An attacker can use a vulnerability of WebKit, via Navigation API, in order to run code..."
-        },
-        {
-          "title": "TYPO3 Mailqueue: code execution via Deserialization",
-          "link": "https://vigilance.fr/vulnerability/TYPO3-Mailqueue-code-execution-via-Deserialization-50060",
-          "date": "Visit link for details",
-          "description": "An attacker can use a vulnerability of TYPO3 Mailqueue, via Deserialization, in order to run code..."
-        },
-        {
-          "title": "Angular: information disclosure via XSRF Token",
-          "link": "https://vigilance.fr/vulnerability/Angular-information-disclosure-via-XSRF-Token-52929",
-          "date": "Visit link for details",
-          "description": "An attacker can bypass access restrictions to data of Angular, via XSRF Token, in order to read sensitive information..."
-        },
-        {
-          "title": "Ivanti Connect Secure: privilege escalation via Dsinvoked Broker",
-          "link": "https://vigilance.fr/vulnerability/Ivanti-Connect-Secure-privilege-escalation-via-Dsinvoked-Broker-52925",
-          "date": "Visit link for details",
-          "description": "An attacker can bypass restrictions of Ivanti Connect Secure, via Dsinvoked Broker, in order to escalate his privileges..."
-        },
-        {
-          "title": "GeoTools: directory traversal via SchemaCache.resolveLocation",
-          "link": "https://vigilance.fr/vulnerability/GeoTools-directory-traversal-via-SchemaCache-resolveLocation-52924",
-          "date": "Visit link for details",
-          "description": "An attacker can traverse directories of GeoTools, via SchemaCache."
-        },
-        {
-          "title": "Linux kernel: memory reading via skb_checksum_help()",
-          "link": "https://vigilance.fr/vulnerability/Linux-kernel-memory-reading-via-skb-checksum-help-52921",
-          "date": "Visit link for details",
-          "description": "An attacker, in a guest system, can read a memory fragment of the Linux kernel, via skb_checksum_help(), in order to obtain sensitive information..."
         }
       ]
     },
@@ -332,6 +329,9 @@
           "description": "Visit link for details"
         }
       ]
+    },
+    "ZERODAYINITIATIVE": {
+      "items": []
     },
     "MA-CERT": {
       "items": [
