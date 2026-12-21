@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T18:59:50.879604+00:00",
+  "generated_at": "2026-12-21T22:20:10.752056+00:00",
   "sources": {
     "US-CERT": {
       "items": [
@@ -71,72 +71,44 @@
     "IBM-X-FORCE-EXCHANGE": {
       "items": []
     },
-    "VulDB": {
-      "items": [
-        {
-          "title": "CVE-2026-155502  Eclipse Ditto up to 3.8.16/3.9.11 Policies Service privileges management",
-          "link": "https://vuldb.com/vuln/462223",
-          "date": "Sun, 20 Dec 2026 19:39:24 +0100",
-          "description": "A vulnerability described as problematic has been identified in Eclipse Ditto up to 3.8.16/3.9.11. This affects an unknown part of the component Policies Service. The manipulation results in improper"
-        },
-        {
-          "title": "CVE-2026-152786  Eclipse Ditto up to 3.8.16/3.9.11 Things Service privileges management",
-          "link": "https://vuldb.com/vuln/462222",
-          "date": "Sun, 20 Dec 2026 19:38:50 +0100",
-          "description": "A vulnerability marked as problematic has been reported in Eclipse Ditto up to 3.8.16/3.9.11. Affected by this issue is some unknown functionality of the component Things Service. The manipulation lea"
-        },
-        {
-          "title": "CVE-2026-142001  Eclipse INCEpTION up to 42.3 TEI Import Format server-side request forgery",
-          "link": "https://vuldb.com/vuln/462221",
-          "date": "Sun, 20 Dec 2026 19:38:42 +0100",
-          "description": "A vulnerability labeled as critical has been found in Eclipse INCEpTION up to 42.3. Affected by this vulnerability is an unknown functionality of the component TEI Import Format. Executing a manipulat"
-        },
-        {
-          "title": "CVE-2026-155137  Eclipse Ditto up to 3.9.11 Policy Enforcer Cache privilege context switching",
-          "link": "https://vuldb.com/vuln/462220",
-          "date": "Sun, 20 Dec 2026 19:38:22 +0100",
-          "description": "A vulnerability identified as critical has been detected in Eclipse Ditto up to 3.9.11. Affected is an unknown function of the component Policy Enforcer Cache. Performing a manipulation results in pri"
-        },
-        {
-          "title": "CVE-2026-151685  Eclipse Ditto up to 3.8.16/3.9.11 Explorer UI cross site scripting",
-          "link": "https://vuldb.com/vuln/462219",
-          "date": "Sun, 20 Dec 2026 19:24:32 +0100",
-          "description": "A vulnerability categorized as problematic has been discovered in Eclipse Ditto up to 3.8.16/3.9.11. This impacts an unknown function of the component Explorer UI. Such manipulation leads to cross sit"
-        },
-        {
-          "title": "CVE-2026-152212  Eclipse Ditto up to 3.8.16/3.9.11 things-search service privileges management",
-          "link": "https://vuldb.com/vuln/462218",
-          "date": "Sun, 20 Dec 2026 19:24:22 +0100",
-          "description": "A vulnerability was found in Eclipse Ditto up to 3.8.16/3.9.11. It has been rated as problematic. This affects an unknown function of the component things-search service. This manipulation causes impr"
-        },
-        {
-          "title": "CVE-2026-152757  Eclipse Ditto up to 3.8.16/3.9.11 information disclosure",
-          "link": "https://vuldb.com/vuln/462217",
-          "date": "Sun, 20 Dec 2026 19:24:05 +0100",
-          "description": "A vulnerability was found in Eclipse Ditto up to 3.8.16/3.9.11. It has been declared as problematic. The impacted element is an unknown function. The manipulation results in information disclosure.T"
-        },
-        {
-          "title": "CVE-2026-151683  Eclipse Ditto up to 3.8.16/3.9.11 Things service improper authorization",
-          "link": "https://vuldb.com/vuln/462216",
-          "date": "Sun, 20 Dec 2026 19:23:45 +0100",
-          "description": "A vulnerability was found in Eclipse Ditto up to 3.8.16/3.9.11. It has been classified as critical. The affected element is an unknown function of the component Things service. The manipulation leads"
-        },
-        {
-          "title": "CVE-2026-155500  Eclipse Ditto up to 3.8.16/3.9.11 Connectivity Service /api/2/connections require sandbox",
-          "link": "https://vuldb.com/vuln/462215",
-          "date": "Sun, 20 Dec 2026 19:23:26 +0100",
-          "description": "A vulnerability was found in Eclipse Ditto up to 3.8.16/3.9.11 and classified as problematic. Impacted is the function require of the file /api/2/connections of the component Connectivity Service. Exe"
-        },
-        {
-          "title": "CVE-2026-154918  Eclipse iceoryx iceoryx-gateway-dds iox_chunk_datagram_header.hpp out-of-bounds",
-          "link": "https://vuldb.com/vuln/462214",
-          "date": "Sun, 20 Dec 2026 19:08:24 +0100",
-          "description": "A vulnerability has been found in Eclipse iceoryx and classified as critical. This issue affects some unknown processing of the file iox_chunk_datagram_header.hpp of the component iceoryx-gateway-dds."
-        }
-      ]
-    },
     "HK-CERT": {
       "items": [
+        {
+          "title": "ChromeOS Multiple Vulnerabilities",
+          "link": "https://www.hkcert.org/security-bulletin/chromeos-multiple-vulnerabilities_20261221",
+          "date": "Release Date: 21 Dec 2026 ",
+          "description": "Multiple vulnerabilities were identified in ChromeOS. A remote attacker could exploit some of these vulnerabilities to trigger security restriction bypass, sensitive information disclosure and remote code execution on the targeted system."
+        },
+        {
+          "title": "SonicWall SMA1000 Series Products Security Restriction Bypass Vulnerability",
+          "link": "https://www.hkcert.org/security-bulletin/sonicwall-sma1000-series-products-security-restriction-bypass-vulnerability_20261221",
+          "date": "Release Date: 21 Dec 2026 ",
+          "description": "A vulnerability was identified in SonicWall SMA1000 Series Products. A remote attacker could exploit this vulnerability to trigger security restriction bypass on the targeted system. Note:CVE-2026-152654 is being scattered exploited. The management console REST API of SonicWall SMA 1000 Series appliances..."
+        },
+        {
+          "title": "RedHat Linux Kernel Multiple Vulnerabilities",
+          "link": "https://www.hkcert.org/security-bulletin/redhat-linux-kernel-multiple-vulnerabilities_20261201",
+          "date": " Release Date: 1 Dec 2026 ",
+          "description": "Multiple vulnerabilities were identified in Red Hat Enterprise Linux Kernel. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, elevation of privilege, security restriction bypass, sensitive information disclosure, remote code execution and data manipulation on the targeted system. [..."
+        },
+        {
+          "title": "Ruckus Products Multiple Vulnerabilities",
+          "link": "https://www.hkcert.org/security-bulletin/ruckus-products-multiple-vulnerabilities_20261221",
+          "date": "Release Date: 21 Dec 2026 ",
+          "description": "Multiple vulnerabilities were identified in Ruckus products. A remote attacker could exploit some of these vulnerabilities to trigger elevation of privilege, security restriction bypass, sensitive information disclosure, remote code execution and data manipulation on the targeted system."
+        },
+        {
+          "title": "Microsoft Edge Multiple Vulnerabilities",
+          "link": "https://www.hkcert.org/security-bulletin/microsoft-edge-multiple-vulnerabilities_20261221",
+          "date": "Release Date: 21 Dec 2026 ",
+          "description": "Multiple vulnerabilities were identified in Microsoft Edge. A remote attacker could exploit some of these vulnerabilities to trigger cross-site scripting, denial of service condition, elevation of privilege, security restriction bypass, sensitive information disclosure, remote code execution, data manipulation and spoofing on..."
+        },
+        {
+          "title": "Drupal Information Disclosure Vulnerability",
+          "link": "https://www.hkcert.org/security-bulletin/drupal-information-disclosure-vulnerability_20261217",
+          "date": " Release Date: 17 Dec 2026 ",
+          "description": "A vulnerability has been identified in Drupal Core. A remote user can exploit this vulnerability to trigger sensitive information disclosure on the targeted system. Note:CVE-2026-154269 is being exploited in the wild. If JSON:API module are installed, the Drupal..."
+        },
         {
           "title": "Google Chrome Multiple Vulnerabilities",
           "link": "https://www.hkcert.org/security-bulletin/google-chrome-multiple-vulnerabilities_20261218",
@@ -160,47 +132,190 @@
           "link": "https://www.hkcert.org/security-bulletin/vmware-products-multiple-vulnerabilities_20261218",
           "date": "Release Date: 18 Dec 2026 ",
           "description": "Multiple vulnerabilities were identified in VMware products. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, elevation of privilege, security restriction bypass, sensitive information disclosure, remote code execution and data manipulation on the targeted system."
+        }
+      ]
+    },
+    "VulDB": {
+      "items": [
+        {
+          "title": "CVE-2026-105419  Zephyr Project up to 4.4.2 DNS Resolver resolve.c dns_validate_msg heap-based overflow",
+          "link": "https://vuldb.com/vuln/462878",
+          "date": "Mon, 21 Dec 2026 23:15:34 +0100",
+          "description": "A vulnerability identified as critical has been detected in Zephyr Project Zephyr up to 4.4.2. This affects the function dns_validate_msg of the file subsys/net/lib/dns/resolve.c of the component DNS"
         },
         {
-          "title": "Cisco Products Multiple Vulnerabilities",
-          "link": "https://www.hkcert.org/security-bulletin/cisco-products-multiple-vulnerabilities_20261217",
-          "date": "Release Date: 17 Dec 2026 ",
-          "description": "Multiple vulnerabilities were identified in Cisco Products. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, security restriction bypass and remote code execution on the targeted system. Note:CVE-2026-142119 is being exploited in the wild. ..."
+          "title": "CVE-2026-145449  Apple macOS up to 15.8.3 memory corruption",
+          "link": "https://vuldb.com/vuln/462877",
+          "date": "Mon, 21 Dec 2026 23:15:26 +0100",
+          "description": "A vulnerability categorized as problematic has been discovered in Apple macOS up to 15.8.3. The impacted element is an unknown function. The manipulation results in memory corruption.This vulnerabil"
         },
         {
-          "title": "F5 BIG-IP Remote Code Execution Vulnerability",
-          "link": "https://www.hkcert.org/security-bulletin/f5-big-ip-remote-code-execution-vulnerability_20261217",
-          "date": "Release Date: 17 Dec 2026 ",
-          "description": "A vulnerability was identified in F5 BIG-IP. A remote attacker could exploit this vulnerability to trigger denial of service condition, remote code execution and data manipulation on the targeted system. Note:CVE-2026-142119 is being exploited in the wild. ..."
+          "title": "CVE-2026-155403  TP-Link M8200 Web Management Interface improper authorization",
+          "link": "https://vuldb.com/vuln/462876",
+          "date": "Mon, 21 Dec 2026 23:14:47 +0100",
+          "description": "A vulnerability was found in TP-Link M8200. It has been rated as very critical. The affected element is an unknown function of the component Web Management Interface. The manipulation leads to imprope"
         },
         {
-          "title": "GitLab Remote Code Execution Vulnerability",
-          "link": "https://www.hkcert.org/security-bulletin/gitlab-remote-code-execution-vulnerability_20261217",
-          "date": "Release Date: 17 Dec 2026 ",
-          "description": "A vulnerability was identified in GitLab. A remote attacker could exploit this vulnerability to trigger remote code execution on the targeted system."
+          "title": "CVE-2026-115854  Zephyr Project up to 4.3.1/4.4.2 L2CAP Host l2cap.c l2cap_data_pull resource consumption",
+          "link": "https://vuldb.com/vuln/462875",
+          "date": "Mon, 21 Dec 2026 23:14:40 +0100",
+          "description": "A vulnerability was found in Zephyr Project Zephyr up to 4.3.1/4.4.2. It has been declared as critical. Impacted is the function l2cap_data_pull of the file subsys/bluetooth/host/l2cap.c of the compon"
         },
         {
-          "title": "IBM WebSphere Products Multiple Vulnerabilities",
-          "link": "https://www.hkcert.org/security-bulletin/ibm-websphere-products-multiple-vulnerabilities_20261217",
-          "date": "Release Date: 17 Dec 2026 ",
-          "description": "Multiple vulnerabilities were identified in IBM WebSphere Products. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition and sensitive information disclosure on the targeted system."
+          "title": "CVE-2026-115853  Zephyr Project up to 4.3.1/4.4.2 PTP Stack subsys/net/ip/net_if.c net_if_add_tx_timestamp use after free",
+          "link": "https://vuldb.com/vuln/462874",
+          "date": "Mon, 21 Dec 2026 23:14:01 +0100",
+          "description": "A vulnerability was found in Zephyr Project Zephyr up to 4.3.1/4.4.2. It has been classified as very critical. This issue affects the function net_if_add_tx_timestamp of the file subsys/net/ip/net_if."
         },
         {
-          "title": "ONLYOFFICE Workspace Remote Code Execution Vulnerability",
-          "link": "https://www.hkcert.org/security-bulletin/onlyoffice-workspace-remote-code-execution-vulnerability_20261217",
-          "date": "Release Date: 17 Dec 2026 ",
-          "description": "A vulnerability was identified in ONLYOFFICE Workspace. A remote attacker could exploit this vulnerability to trigger remote code execution and security restriction bypass on the targeted system. Note:CVE-2026-142119 is being exploited in the wild. ONLYOFFICE Workspace versions 12...."
+          "title": "CVE-2026-115855  Zephyr Project up to 4.3.1/4.4.2 Nordic HAL ECB ecb.c do_ecb race condition",
+          "link": "https://vuldb.com/vuln/462873",
+          "date": "Mon, 21 Dec 2026 23:13:39 +0100",
+          "description": "A vulnerability was found in Zephyr Project Zephyr up to 4.3.1/4.4.2 and classified as very critical. This vulnerability affects the function do_ecb of the file subsys/bluetooth/controller/ll_sw/nordi"
         },
         {
-          "title": "Fortinet Products Multiple Vulnerabilities",
-          "link": "https://www.hkcert.org/security-bulletin/fortinet-products-multiple-vulnerabilities_20261210",
-          "date": " Release Date: 10 Dec 2026 ",
-          "description": "Multiple vulnerabilities were identified in Fortinet Products. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition,  security restriction bypass, remote code execution and data manipulation on the targeted system. Note:CVE-2026-147577 is being exploited..."
+          "title": "CVE-2026-115852  Zephyr Project up to 4.4.2 MAX32 USB Device Controller Driver udc_max32.c udc_submit_ep_event double free",
+          "link": "https://vuldb.com/vuln/462872",
+          "date": "Mon, 21 Dec 2026 23:13:02 +0100",
+          "description": "A vulnerability has been found in Zephyr Project Zephyr up to 4.4.2 and classified as very critical. This affects the function udc_submit_ep_event of the file drivers/usb/udc/udc_max32.c of the compon"
+        },
+        {
+          "title": "CVE-2026-115860  Zephyr Project up to 4.3.1/4.4.2 Extended Advertising Receive Path lll_scan_aux.c ext_hdr_len out-of-bounds",
+          "link": "https://vuldb.com/vuln/462871",
+          "date": "Mon, 21 Dec 2026 23:13:01 +0100",
+          "description": "A vulnerability, which was classified as problematic, was found in Zephyr Project Zephyr up to 4.3.1/4.4.2. Affected by this issue is the function lll_scan_aux_setup/ull_scan_aux_setup/ext_adv_data_ge"
+        },
+        {
+          "title": "CVE-2026-114593  Zephyr Project up to 4.3.1/4.4.2 ISO-TP Receive Path isotp.c process_cf/receive_add_mem memory corruption",
+          "link": "https://vuldb.com/vuln/462870",
+          "date": "Mon, 21 Dec 2026 23:12:25 +0100",
+          "description": "A vulnerability, which was classified as very critical, has been found in Zephyr Project Zephyr up to 4.3.1/4.4.2. Affected by this vulnerability is the function process_cf/receive_add_mem of the file"
+        },
+        {
+          "title": "CVE-2026-114590  ZephyrProject Zephyr up to 4.3.1/4.4.2 Ethernet Bridge bridge.c bridge_iface_send_process memory corruption",
+          "link": "https://vuldb.com/vuln/462869",
+          "date": "Mon, 21 Dec 2026 23:11:58 +0100",
+          "description": "A vulnerability classified as critical was found in ZephyrProject Zephyr up to 4.3.1/4.4.2. Affected is the function bridge_iface_send_process of the file subsys/net/l2/ethernet/bridge/bridge.c of the"
+        }
+      ]
+    },
+    "ZERODAYINITIATIVE": {
+      "items": []
+    },
+    "EU-CERT": {
+      "items": [
+        {
+          "title": "2026-029: Critical Vulnerability in Keycloak",
+          "link": "https://cert.europa.eu/publications/security-advisories/2026-029/",
+          "date": "Monday, December 21, 2026 04:48:57 PM CET",
+          "description": "On 15 December 2026, RedHat published an advisory addressing a critical authentication bypass affecting Keycloak deployments configured with external identity brokering. An attacker could exploit this vulnerability to impersonate local users, including realm administrators."
+        },
+        {
+          "title": "2026-028: Critical Vulnerability in Cisco ASA and FTD",
+          "link": "https://cert.europa.eu/publications/security-advisories/2026-028/",
+          "date": "Thursday, December 17, 2026 11:31:02 AM CET",
+          "description": "On 16 December 2026, Cisco published a security advisory addressing a critical vulnerability affecting Cisco Secure Firewall Adaptive Security Appliance (ASA) and Firewall Threat Defense (FTD) software. The vulnerability could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. According to Cisco, the vulnerability was fixed in the first fixed releases that are listed in the security hardening advisory published in September 2026."
+        },
+        {
+          "title": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
+          "link": "https://cert.europa.eu/publications/security-advisories/2026-027/",
+          "date": "Thursday, December 10, 2026 11:19:17 PM CET",
+          "description": "On 10 December 2026, Citrix published a security bulletin addressing 12 vulnerabilities affecting NetScaler ADC, NetScaler Gateway and NetScaler SVM, among which 4 are critical."
+        },
+        {
+          "title": "2026-026: Critical Code Injection Vulnerability in Cisco Secure Email Gateway",
+          "link": "https://cert.europa.eu/publications/security-advisories/2026-026/",
+          "date": "Thursday, December 10, 2026 02:36:06 PM CET",
+          "description": "On 9 December 2026, Cisco published a security advisory addressing a code injection vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway. The vulnerability could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system by sending a crafted email through an affected device."
+        },
+        {
+          "title": "2026-025: Critical Vulnerability in F5 BIG-IP Access Policy Manager",
+          "link": "https://cert.europa.eu/publications/security-advisories/2026-025/",
+          "date": "Thursday, December 10, 2026 02:35:33 PM CET",
+          "description": "On 9 December 2026, F5 published a security advisory and an out-of-band security notification addressing a critical vulnerability affecting BIG-IP Access Policy Manager (APM) with a configured Virtual Desktop Infrastructure (VDI) profile. An unauthenticated remote attacker can exploit the flaw to run arbitrary code."
+        },
+        {
+          "title": "2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys",
+          "link": "https://cert.europa.eu/publications/security-advisories/2026-024/",
+          "date": "Thursday, December 10, 2026 10:05:24 PM CET",
+          "description": "On 8 December 2026, Microsoft released security updates addressing two critical vulnerabilities affecting web servers running Microsoft Internet Information Services (IIS):"
+        },
+        {
+          "title": "2026-023: Critical Zero-Day Vulnerability in Microsoft Exchange Server",
+          "link": "https://cert.europa.eu/publications/security-advisories/2026-023/",
+          "date": "Monday, December 07, 2026 03:16:17 PM CET",
+          "description": "On 6 December 2026, Microsoft published a security advisory for a vulnerability affecting Exchange Server Outlook Web Access (OWA), tracked as CVE-2026-145693, which can lead to arbitrary JavaScript being executed in the user's browser context."
+        },
+        {
+          "title": "2026-022: Critical vulnerabilities in Nginx",
+          "link": "https://cert.europa.eu/publications/security-advisories/2026-022/",
+          "date": "Wednesday, November 18, 2026 06:30:42 PM CET",
+          "description": "On 18 November 2026, F5 published an advisory addressing five vulnerabilities in NGINX that allow an unauthenticated remote attacker to execute code with the privileges of the NGINX worker process."
+        },
+        {
+          "title": "2026-021: High Severity Vulnerability in Java SE and OpenJDK",
+          "link": "https://cert.europa.eu/publications/security-advisories/2026-021/",
+          "date": "Wednesday, November 18, 2026 10:11:05 AM CET",
+          "description": "On 17 November 2026, Oracle and the OpenJDK project released fixes for CVE-2026-114938, a high severity vulnerability in OpenJDK which could lead, under certain circumstances, in unauthenticated Remote Code Execution (RCE)."
+        },
+        {
+          "title": "2026-020: Critical Vulnerabilities in Citrix NetScaler ADC and NetScaler Gateway",
+          "link": "https://cert.europa.eu/publications/security-advisories/2026-020/",
+          "date": "Thursday, November 12, 2026 06:20:53 PM CET",
+          "description": "On 12 November 2026, the Cloud Software Group published security bulletins for its Citrix products addressing 28 memory flaws in Citrix NetScaler ADC and Citrix NetScaler Gateway. One of these vulnerabilities, CVE-2026-120868, affects every deployment, including those using the default configuration. The vendor bulletin describes the impact as unpredictable behaviour and denial of service."
         }
       ]
     },
     "OBS-Vigilance": {
       "items": [
+        {
+          "title": "OpenStack Swift: information disclosure via PUT Tempurls",
+          "link": "https://vigilance.fr/vulnerability/OpenStack-Swift-information-disclosure-via-PUT-Tempurls-52977",
+          "date": "Visit link for details",
+          "description": "An attacker can bypass access restrictions to data of OpenStack Swift, via PUT Tempurls, in order to read sensitive information..."
+        },
+        {
+          "title": "7-Zip: multiple vulnerabilities dated 21/10/2026",
+          "link": "https://vigilance.fr/vulnerability/7-Zip-multiple-vulnerabilities-dated-21-10-2026-52969",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of 7-Zip, dated 21/10/2026..."
+        },
+        {
+          "title": "Eclipse OpenJ9: three vulnerabilities dated 21/10/2026",
+          "link": "https://vigilance.fr/vulnerability/Eclipse-OpenJ9-three-vulnerabilities-dated-21-10-2026-52968",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of Eclipse OpenJ9, dated 21/10/2026..."
+        },
+        {
+          "title": "Eclipse OpenJ9: file reading via DTFJ",
+          "link": "https://vigilance.fr/vulnerability/Eclipse-OpenJ9-file-reading-via-DTFJ-52965",
+          "date": "Visit link for details",
+          "description": "An attacker can read a file of Eclipse OpenJ9, via DTFJ, in order to obtain sensitive information..."
+        },
+        {
+          "title": "IBM QRadar SIEM: out-of-bounds memory reading dated 21/10/2026",
+          "link": "https://vigilance.fr/vulnerability/IBM-QRadar-SIEM-out-of-bounds-memory-reading-dated-21-10-2026-52956",
+          "date": "Visit link for details",
+          "description": "An attacker can force a read at an invalid memory address of IBM QRadar SIEM, dated 21/10/2026, in order to trigger a denial of service, or to obtain sensitive information..."
+        },
+        {
+          "title": "TeamPass: denial of service via Fresh Installation",
+          "link": "https://vigilance.fr/vulnerability/TeamPass-denial-of-service-via-Fresh-Installation-52955",
+          "date": "Visit link for details",
+          "description": "An attacker can cause a fatal error of TeamPass, via Fresh Installation, in order to trigger a denial of service..."
+        },
+        {
+          "title": "Stormshield Network Security: three vulnerabilities dated 21/10/2026",
+          "link": "https://vigilance.fr/vulnerability/Stormshield-Network-Security-three-vulnerabilities-dated-21-10-2026-52952",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of Stormshield Network Security, dated 21/10/2026..."
+        },
+        {
+          "title": "c-ares: multiple vulnerabilities dated 21/10/2026",
+          "link": "https://vigilance.fr/vulnerability/c-ares-multiple-vulnerabilities-dated-21-10-2026-52951",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of c-ares, dated 21/10/2026..."
+        },
         {
           "title": "OpenStack Cinder: information disclosure via Messages API",
           "link": "https://vigilance.fr/vulnerability/OpenStack-Cinder-information-disclosure-via-Messages-API-52949",
@@ -212,62 +327,29 @@
           "link": "https://vigilance.fr/vulnerability/TYPO3-Extensions-multiple-vulnerabilities-dated-20-10-2026-52946",
           "date": "Visit link for details",
           "description": "An attacker can use several vulnerabilities of TYPO3 Extensions, dated 20/10/2026..."
-        },
-        {
-          "title": "eMudhra emSign: Man-in-the-Middle via Intermediate Certificates",
-          "link": "https://vigilance.fr/vulnerability/eMudhra-emSign-Man-in-the-Middle-via-Intermediate-Certificates-52945",
-          "date": "Visit link for details",
-          "description": "An attacker can act as a Man-in-the-Middle on eMudhra emSign, via Intermediate Certificates, in order to read or write data in the session..."
-        },
-        {
-          "title": "Ruby JSON: use after free via Duplicate-key Streams",
-          "link": "https://vigilance.fr/vulnerability/Ruby-JSON-use-after-free-via-Duplicate-key-Streams-52943",
-          "date": "Visit link for details",
-          "description": "An attacker can force the reuse of a freed memory area of Ruby JSON, via Duplicate-key Streams, in order to trigger a denial of service, and possibly to run code..."
-        },
-        {
-          "title": "Oracle Identity Manager: code execution via REST WebServices",
-          "link": "https://vigilance.fr/vulnerability/Oracle-Identity-Manager-code-execution-via-REST-WebServices-50111",
-          "date": "Visit link for details",
-          "description": "An attacker can use a vulnerability of Oracle Identity Manager, via REST WebServices, in order to run code..."
-        },
-        {
-          "title": "rdesktop: multiple vulnerabilities dated 20/10/2026",
-          "link": "https://vigilance.fr/vulnerability/rdesktop-multiple-vulnerabilities-dated-20-10-2026-52941",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of rdesktop, dated 20/10/2026..."
-        },
-        {
-          "title": "OpenBSD: multiple vulnerabilities dated 20/10/2026",
-          "link": "https://vigilance.fr/vulnerability/OpenBSD-multiple-vulnerabilities-dated-20-10-2026-52940",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of OpenBSD, dated 20/10/2026..."
-        },
-        {
-          "title": "NSD: four vulnerabilities dated 20/10/2026",
-          "link": "https://vigilance.fr/vulnerability/NSD-four-vulnerabilities-dated-20-10-2026-52939",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of NSD, dated 20/10/2026..."
-        },
-        {
-          "title": "Django: two vulnerabilities dated 20/10/2026",
-          "link": "https://vigilance.fr/vulnerability/Django-two-vulnerabilities-dated-20-10-2026-52938",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of Django, dated 20/10/2026..."
-        },
-        {
-          "title": "FasterXML Jackson Databind: read-write access via Type Parameters",
-          "link": "https://vigilance.fr/vulnerability/FasterXML-Jackson-Databind-read-write-access-via-Type-Parameters-52934",
-          "date": "Visit link for details",
-          "description": "An attacker can bypass access restrictions of FasterXML Jackson Databind, via Type Parameters, in order to read or alter data..."
         }
       ]
     },
-    "EU-CERT": {
-      "items": []
-    },
     "CA-CCS": {
       "items": [
+        {
+          "title": "ConnectWise security advisory (AV26-1292)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/connectwise-security-advisory-av26-1292",
+          "date": "2026-12-21",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "Red Hat security advisory (AV26-1291)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1291",
+          "date": "2026-12-21",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "IBM security advisory (AV26-1290)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/ibm-security-advisory-av26-1290",
+          "date": "2026-12-21",
+          "description": "Visit link for details"
+        },
         {
           "title": "Mitel security advisory (AV26-1227) – Update 2",
           "link": "https://www.cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1227",
@@ -309,32 +391,53 @@
           "link": "https://www.cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285",
           "date": "2026-12-18",
           "description": "Visit link for details"
-        },
-        {
-          "title": "Progress security advisory (AV26-1284)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/progress-security-advisory-av26-1284",
-          "date": "2026-12-18",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "Tenable security advisory (AV26-1283)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/tenable-security-advisory-av26-1283",
-          "date": "2026-12-17",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "Zimbra security advisory (AV26-1282)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/zimbra-security-advisory-av26-1282",
-          "date": "2026-12-17",
-          "description": "Visit link for details"
         }
       ]
     },
-    "ZERODAYINITIATIVE": {
-      "items": []
-    },
     "MA-CERT": {
       "items": [
+        {
+          "title": "73282112/26 - Vulnérabilités affectant le navigateur Microsoft Edge",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-affectant-le-navigateur-microsoft-edge-26",
+          "date": " ",
+          "description": "Microsoft a publié une mise à jour de sécurité qui permet de corriger plusieurs   vulnérabilités affectant le navigateur Microsoft Edge. L’exploitation de ces vulnérabilités peut permettre à…"
+        },
+        {
+          "title": "73272112/26 - Vulnérabilités affectant Google ChromeOS",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-affectant-google-chromeos",
+          "date": " ",
+          "description": "Google a  publié une mise à jour de sécurité qui permet de corriger plusieurs vulnérabilités    affectant le système d’exploitation ChromeOS. L’exploitation de ces vulnérabilités…"
+        },
+        {
+          "title": "73262112/26 - Vulnérabilité critique activement exploitée affectant Ping Identity PingAM",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-critique-activement-exploitee-affectant-ping-identity-pingam",
+          "date": " ",
+          "description": "Ping Identity annonce la correction d’une vulnérabilité critique affectant les versions susmention-nées de son produit PingAM. Cette vulnérabilité est activement exploitée et elle peut permettre à un…"
+        },
+        {
+          "title": "73252112/26 - Vulnérabilités dans les produits Red Hat",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-les-produits-red-hat-0",
+          "date": " ",
+          "description": "Red Hat a publié des mises à jour de sécurité afin de corriger plusieurs vulnérabilités affectant les produits susmentionnés. Leur exploitation pourrait permettre à un attaquant d’élever ses…"
+        },
+        {
+          "title": "73242112/26 - Vulnérabilités dans les produits Mitel",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-les-produits-mitel",
+          "date": " ",
+          "description": "Mitel a publié des mises à jour de sécurité afin de corriger plusieurs vulnérabilités affectant les produits susmentionnés. Huit de ces vulnérabilités, identifiées sous les références ci-dessous, font…"
+        },
+        {
+          "title": "73232112/26 - Vulnérabilités affectant HPE Integrated Lights-Out (iLO)",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-affectant-hpe-integrated-lights-out-ilo",
+          "date": " ",
+          "description": "HPE a publié des mises à jour de sécurité afin de corriger plusieurs vulnérabilités affectant HPE Integrated Lights-Out (iLO). Leur exploitation pourrait permettre à un attaquant de contourner les…"
+        },
+        {
+          "title": "73222112/26 - Vulnérabilité dans LibreOffice",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-dans-libreoffice-5",
+          "date": " ",
+          "description": "Une vulnérabilité a été corrigée dans les versions susmentionnées de LibreOffice. Cette faille, qui résulte d’une vérification incorrecte des signatures numériques, pourrait permettre à un attaquant…"
+        },
         {
           "title": "73211812/26 - Vulnérabilité critique activement exploitée affectant ONLYOFFICE Workspace",
           "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-critique-activement-exploitee-affectant-onlyoffice-workspace",
@@ -352,48 +455,6 @@
           "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-affectant-cisco-secure-firewall-adaptive-security-appliance-and-secure",
           "date": " ",
           "description": "Cisco annonce la correction de plusieurs vulnérabilités affectant certaines versions de ses produits susmentionnés. L’exploitation de ces vulnérabilités peut   permettre  à un attaquant…"
-        },
-        {
-          "title": "73181812/26 - Vulnérabilités activement exploitée affectant Acronis Backup plugin for…",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-activement-exploitee-affectant-acronis-backup-plugin-cpanel",
-          "date": " ",
-          "description": "Deux vulnérabilités affectant les versions susmentionnées d’Acronis Backup plugin for cPanel and WHM (Linux)  ont été corrigées. Ces   vulnérabilités sont activement exploitées et…"
-        },
-        {
-          "title": "73171812/26 - Vulnérabilités critiques affectant des produits de VMware",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-affectant-des-produits-de-vmware-0",
-          "date": " ",
-          "description": "VMware annonce la correction de plusieurs vulnérabilités critiques affectant ses produits susmentionnés. L'exploitation de ces vulnérabilités peut  permettre à un attaquant d’exécuter du…"
-        },
-        {
-          "title": "73161812/26 - Vulnérabilités dans HAProxy",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-haproxy",
-          "date": " ",
-          "description": "Deux vulnérabilités ont été identifiées dans HAProxy, affectant les mécanismes de multiplexage des protocoles QUIC et HTTP/2. Leur exploitation pourrait permettre à un attaquant distant non…"
-        },
-        {
-          "title": "73151812/26 - Vulnérabilités affectant Google Chrome",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-affectant-google-chrome-0",
-          "date": " ",
-          "description": "Google vient de publier une mise à jour de sécurité afin de corriger plusieurs vulnérabilités affectant le navigateur Google Chrome. L’exploitation de ces vulnérabilités pourrait permettre à un…"
-        },
-        {
-          "title": "73141812/26 - Vulnérabilités dans les produits Apache",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-les-produits-apache-10",
-          "date": " ",
-          "description": "Apache a publié des mises à jour de sécurité afin de corriger plusieurs vulnérabilités affectant les produits susmentionnés. Leur exploitation pourrait permettre à un attaquant d’exécuter du code ou…"
-        },
-        {
-          "title": "73131812/26 - Vulnérabilités dans les produits IBM",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-les-produits-ibm-31",
-          "date": " ",
-          "description": "IBM a publié des mises à jour de sécurité afin de corriger plusieurs vulnérabilités affectant les produits susmentionnés. Leur exploitation pourrait permettre à un attaquant d’exécuter du code ou des…"
-        },
-        {
-          "title": "73121812/26 - Vulnérabilités dans les produits Tenable",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-les-produits-tenable-1",
-          "date": " ",
-          "description": "Tenable a publié des mises à jour de sécurité afin de corriger plusieurs vulnérabilités affectant les produits susmentionnés. Leur exploitation pourrait permettre à un attaquant d’exécuter des…"
         }
       ]
     }
