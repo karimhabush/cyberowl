@@ -1,8 +1,14 @@
 {
-  "generated_at": "2026-12-21T22:20:10.752056+00:00",
+  "generated_at": "2026-12-22T20:39:25.247277+00:00",
   "sources": {
     "US-CERT": {
       "items": [
+        {
+          "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+          "date": "Dec 22, 2026",
+          "description": "Visit link for details."
+        },
         {
           "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
           "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
@@ -56,12 +62,6 @@
           "link": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
           "date": "Dec 09, 2026",
           "description": "Visit link for details."
-        },
-        {
-          "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-          "link": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
-          "date": "Dec 07, 2026",
-          "description": "Visit link for details."
         }
       ]
     },
@@ -71,8 +71,157 @@
     "IBM-X-FORCE-EXCHANGE": {
       "items": []
     },
+    "VulDB": {
+      "items": [
+        {
+          "title": "CVE-2026-77208  Flowable up to 8.0.0 REST Endpoint deserialization",
+          "link": "https://vuldb.com/vuln/464004",
+          "date": "Tue, 22 Dec 2026 21:16:22 +0100",
+          "description": "A vulnerability, which was classified as critical, has been found in Flowable up to 8.0.0. Affected by this issue is some unknown functionality of the component REST Endpoint. The manipulation leads t"
+        },
+        {
+          "title": "CVE-2026-77210  Flowable up to 8.0.0 Management Table Data REST Endpoint missing encryption",
+          "link": "https://vuldb.com/vuln/464003",
+          "date": "Tue, 22 Dec 2026 21:15:25 +0100",
+          "description": "A vulnerability classified as problematic was found in Flowable up to 8.0.0. Affected by this vulnerability is an unknown functionality of the component Management Table Data REST Endpoint. Executing"
+        },
+        {
+          "title": "CVE-2026-77319  Poweradmin up to 4.2.4/4.3.3 OIDC Account Linking improper authentication",
+          "link": "https://vuldb.com/vuln/464002",
+          "date": "Tue, 22 Dec 2026 21:10:26 +0100",
+          "description": "A vulnerability classified as critical has been found in Poweradmin up to 4.2.4/4.3.3. Affected is an unknown function of the component OIDC Account Linking. Performing a manipulation results in impro"
+        },
+        {
+          "title": "CVE-2026-158189  Red Hat Multicluster Global Hub privileges management",
+          "link": "https://vuldb.com/vuln/464001",
+          "date": "Tue, 22 Dec 2026 21:09:24 +0100",
+          "description": "A vulnerability described as very critical has been identified in Red Hat Multicluster Global Hub. This impacts an unknown function. Such manipulation leads to improper privilege management.This vul"
+        },
+        {
+          "title": "CVE-2026-77231  Camunda up to 8.10.10/8.11.0-alpha1/8.11.0-alpha2 Job Streaming BpmnJobActivationBehavior authorization",
+          "link": "https://vuldb.com/vuln/464000",
+          "date": "Tue, 22 Dec 2026 20:57:24 +0100",
+          "description": "A vulnerability marked as critical has been reported in Camunda up to 8.10.10/8.11.0-alpha1/8.11.0-alpha2. This affects the function BpmnJobActivationBehavior of the component Job Streaming. This mani"
+        },
+        {
+          "title": "CVE-2026-45110  libarchive up to 3.8.9 Pattern Matching archive_match.c archive_match input validation (ID 3359)",
+          "link": "https://vuldb.com/vuln/463999",
+          "date": "Tue, 22 Dec 2026 20:56:49 +0100",
+          "description": "A vulnerability labeled as problematic has been found in libarchive up to 3.8.9. The impacted element is the function archive_match of the file libarchive/archive_match.c of the component Pattern Matc"
+        },
+        {
+          "title": "CVE-2026-77212  Flowable up to 8.0.0 Spring Boot Actuator authorization",
+          "link": "https://vuldb.com/vuln/463998",
+          "date": "Tue, 22 Dec 2026 20:56:24 +0100",
+          "description": "A vulnerability identified as critical has been detected in Flowable up to 8.0.0. The affected element is an unknown function of the component Spring Boot Actuator. The manipulation leads to authoriza"
+        },
+        {
+          "title": "CVE-2026-77232  Camunda up to 8.11.0-alpha2 Authentication Initialization DefaultAuthenticationInitializer camunda.security.authentication.method missing authentication",
+          "link": "https://vuldb.com/vuln/463997",
+          "date": "Tue, 22 Dec 2026 20:55:53 +0100",
+          "description": "A vulnerability categorized as problematic has been discovered in Camunda up to 8.8.48/8.9.30/8.10.12/8.11.0-alpha1/8.11.0-alpha2. Impacted is the function DefaultAuthenticationInitializer of the comp"
+        },
+        {
+          "title": "CVE-2026-77229  Camunda up to 8.9.17/8.10.0-alpha4/8.10.0-alpha5 Zeebe Cluster Transport java.io.ObjectInputStream deserialization",
+          "link": "https://vuldb.com/vuln/463996",
+          "date": "Tue, 22 Dec 2026 20:55:25 +0100",
+          "description": "A vulnerability was found in Camunda up to 8.9.17/8.10.0-alpha4/8.10.0-alpha5. It has been rated as critical. This issue affects the function java.io.ObjectInputStream of the component Zeebe Cluster T"
+        },
+        {
+          "title": "CVE-2026-158187  Red Hat Confidential Compute Attestation improper authorization",
+          "link": "https://vuldb.com/vuln/463995",
+          "date": "Tue, 22 Dec 2026 20:55:17 +0100",
+          "description": "A vulnerability was found in Red Hat Confidential Compute Attestation. It has been declared as problematic. This vulnerability affects unknown code. Such manipulation leads to improper authorization."
+        }
+      ]
+    },
+    "ZERODAYINITIATIVE": {
+      "items": []
+    },
+    "OBS-Vigilance": {
+      "items": [
+        {
+          "title": "BusyBox: file creation via libarchive",
+          "link": "https://vigilance.fr/vulnerability/BusyBox-file-creation-via-libarchive-52987",
+          "date": "Visit link for details",
+          "description": "An attacker can bypass access restrictions of BusyBox, via libarchive, in order to create a file..."
+        },
+        {
+          "title": "Cisco Secure Client: privilege escalation via Secure Firewall Posture Module",
+          "link": "https://vigilance.fr/vulnerability/Cisco-Secure-Client-privilege-escalation-via-Secure-Firewall-Posture-Module-52984",
+          "date": "Visit link for details",
+          "description": "An attacker can bypass restrictions of Cisco Secure Client, via Secure Firewall Posture Module, in order to escalate his privileges..."
+        },
+        {
+          "title": "Linux kernel: two vulnerabilities dated 22/10/2026",
+          "link": "https://vigilance.fr/vulnerability/Linux-kernel-two-vulnerabilities-dated-22-10-2026-52979",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of the Linux kernel, dated 22/10/2026..."
+        },
+        {
+          "title": "PyJWT: multiple vulnerabilities dated 22/10/2026",
+          "link": "https://vigilance.fr/vulnerability/PyJWT-multiple-vulnerabilities-dated-22-10-2026-52978",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of PyJWT, dated 22/10/2026..."
+        },
+        {
+          "title": "OpenStack Swift: information disclosure via PUT Tempurls",
+          "link": "https://vigilance.fr/vulnerability/OpenStack-Swift-information-disclosure-via-PUT-Tempurls-52977",
+          "date": "Visit link for details",
+          "description": "An attacker can bypass access restrictions to data of OpenStack Swift, via PUT Tempurls, in order to read sensitive information..."
+        },
+        {
+          "title": "7-Zip: multiple vulnerabilities dated 21/10/2026",
+          "link": "https://vigilance.fr/vulnerability/7-Zip-multiple-vulnerabilities-dated-21-10-2026-52969",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of 7-Zip, dated 21/10/2026..."
+        },
+        {
+          "title": "Eclipse OpenJ9: three vulnerabilities dated 21/10/2026",
+          "link": "https://vigilance.fr/vulnerability/Eclipse-OpenJ9-three-vulnerabilities-dated-21-10-2026-52968",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of Eclipse OpenJ9, dated 21/10/2026..."
+        },
+        {
+          "title": "Eclipse OpenJ9: file reading via DTFJ",
+          "link": "https://vigilance.fr/vulnerability/Eclipse-OpenJ9-file-reading-via-DTFJ-52965",
+          "date": "Visit link for details",
+          "description": "An attacker can read a file of Eclipse OpenJ9, via DTFJ, in order to obtain sensitive information..."
+        },
+        {
+          "title": "IBM QRadar SIEM: out-of-bounds memory reading dated 21/10/2026",
+          "link": "https://vigilance.fr/vulnerability/IBM-QRadar-SIEM-out-of-bounds-memory-reading-dated-21-10-2026-52956",
+          "date": "Visit link for details",
+          "description": "An attacker can force a read at an invalid memory address of IBM QRadar SIEM, dated 21/10/2026, in order to trigger a denial of service, or to obtain sensitive information..."
+        },
+        {
+          "title": "TeamPass: denial of service via Fresh Installation",
+          "link": "https://vigilance.fr/vulnerability/TeamPass-denial-of-service-via-Fresh-Installation-52955",
+          "date": "Visit link for details",
+          "description": "An attacker can cause a fatal error of TeamPass, via Fresh Installation, in order to trigger a denial of service..."
+        }
+      ]
+    },
     "HK-CERT": {
       "items": [
+        {
+          "title": "Apple Products Multiple Vulnerabilities",
+          "link": "https://www.hkcert.org/security-bulletin/apple-products-multiple-vulnerabilities_20261222",
+          "date": "Release Date: 22 Dec 2026 ",
+          "description": "Multiple vulnerabilities were identified in Apple Products. A remote attacker could exploit some of these vulnerabilities to trigger security restriction bypass, sensitive information disclosure and remote code execution on the targeted system. Note:CVE-2026-145459 is being scattered exploited. Apple is..."
+        },
+        {
+          "title": "RedHat Linux Kernel Multiple Vulnerabilities",
+          "link": "https://www.hkcert.org/security-bulletin/redhat-linux-kernel-multiple-vulnerabilities_20261201",
+          "date": " Release Date: 1 Dec 2026 ",
+          "description": "Multiple vulnerabilities were identified in Red Hat Enterprise Linux Kernel. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, elevation of privilege, security restriction bypass, sensitive information disclosure, remote code execution and data manipulation on the targeted system. ..."
+        },
+        {
+          "title": "Ubuntu Linux Kernel Multiple Vulnerabilities",
+          "link": "https://www.hkcert.org/security-bulletin/ubuntu-linux-kernel-multiple-vulnerabilities_20261201",
+          "date": " Release Date: 1 Dec 2026 ",
+          "description": "Multiple vulnerabilities were identified in Ubuntu Linux Kernel. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, elevation of privilege, security restriction bypass, sensitive information disclosure, remote code execution and data manipulation on the targeted system. Note:..."
+        },
         {
           "title": "ChromeOS Multiple Vulnerabilities",
           "link": "https://www.hkcert.org/security-bulletin/chromeos-multiple-vulnerabilities_20261221",
@@ -84,12 +233,6 @@
           "link": "https://www.hkcert.org/security-bulletin/sonicwall-sma1000-series-products-security-restriction-bypass-vulnerability_20261221",
           "date": "Release Date: 21 Dec 2026 ",
           "description": "A vulnerability was identified in SonicWall SMA1000 Series Products. A remote attacker could exploit this vulnerability to trigger security restriction bypass on the targeted system. Note:CVE-2026-152654 is being scattered exploited. The management console REST API of SonicWall SMA 1000 Series appliances..."
-        },
-        {
-          "title": "RedHat Linux Kernel Multiple Vulnerabilities",
-          "link": "https://www.hkcert.org/security-bulletin/redhat-linux-kernel-multiple-vulnerabilities_20261201",
-          "date": " Release Date: 1 Dec 2026 ",
-          "description": "Multiple vulnerabilities were identified in Red Hat Enterprise Linux Kernel. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, elevation of privilege, security restriction bypass, sensitive information disclosure, remote code execution and data manipulation on the targeted system. [..."
         },
         {
           "title": "Ruckus Products Multiple Vulnerabilities",
@@ -120,87 +263,8 @@
           "link": "https://www.hkcert.org/security-bulletin/node-js-remote-code-execution-vulnerability_20261218",
           "date": "Release Date: 18 Dec 2026 ",
           "description": "A vulnerability has been identified in Node.js. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition and remote code execution on the targeted system."
-        },
-        {
-          "title": "PHP Multiple Vulnerabilities",
-          "link": "https://www.hkcert.org/security-bulletin/php-multiple-vulnerabilities_20261218",
-          "date": "Release Date: 18 Dec 2026 ",
-          "description": "Multiple vulnerabilities were identified in PHP. A remote attacker could exploit some of these vulnerabilities to trigger cross-site scripting, denial of service condition, security restriction bypass, sensitive information disclosure, remote code execution and data manipulation on the targeted system. Note:Given..."
-        },
-        {
-          "title": "VMWare Products Multiple Vulnerabilities",
-          "link": "https://www.hkcert.org/security-bulletin/vmware-products-multiple-vulnerabilities_20261218",
-          "date": "Release Date: 18 Dec 2026 ",
-          "description": "Multiple vulnerabilities were identified in VMware products. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, elevation of privilege, security restriction bypass, sensitive information disclosure, remote code execution and data manipulation on the targeted system."
         }
       ]
-    },
-    "VulDB": {
-      "items": [
-        {
-          "title": "CVE-2026-105419  Zephyr Project up to 4.4.2 DNS Resolver resolve.c dns_validate_msg heap-based overflow",
-          "link": "https://vuldb.com/vuln/462878",
-          "date": "Mon, 21 Dec 2026 23:15:34 +0100",
-          "description": "A vulnerability identified as critical has been detected in Zephyr Project Zephyr up to 4.4.2. This affects the function dns_validate_msg of the file subsys/net/lib/dns/resolve.c of the component DNS"
-        },
-        {
-          "title": "CVE-2026-145449  Apple macOS up to 15.8.3 memory corruption",
-          "link": "https://vuldb.com/vuln/462877",
-          "date": "Mon, 21 Dec 2026 23:15:26 +0100",
-          "description": "A vulnerability categorized as problematic has been discovered in Apple macOS up to 15.8.3. The impacted element is an unknown function. The manipulation results in memory corruption.This vulnerabil"
-        },
-        {
-          "title": "CVE-2026-155403  TP-Link M8200 Web Management Interface improper authorization",
-          "link": "https://vuldb.com/vuln/462876",
-          "date": "Mon, 21 Dec 2026 23:14:47 +0100",
-          "description": "A vulnerability was found in TP-Link M8200. It has been rated as very critical. The affected element is an unknown function of the component Web Management Interface. The manipulation leads to imprope"
-        },
-        {
-          "title": "CVE-2026-115854  Zephyr Project up to 4.3.1/4.4.2 L2CAP Host l2cap.c l2cap_data_pull resource consumption",
-          "link": "https://vuldb.com/vuln/462875",
-          "date": "Mon, 21 Dec 2026 23:14:40 +0100",
-          "description": "A vulnerability was found in Zephyr Project Zephyr up to 4.3.1/4.4.2. It has been declared as critical. Impacted is the function l2cap_data_pull of the file subsys/bluetooth/host/l2cap.c of the compon"
-        },
-        {
-          "title": "CVE-2026-115853  Zephyr Project up to 4.3.1/4.4.2 PTP Stack subsys/net/ip/net_if.c net_if_add_tx_timestamp use after free",
-          "link": "https://vuldb.com/vuln/462874",
-          "date": "Mon, 21 Dec 2026 23:14:01 +0100",
-          "description": "A vulnerability was found in Zephyr Project Zephyr up to 4.3.1/4.4.2. It has been classified as very critical. This issue affects the function net_if_add_tx_timestamp of the file subsys/net/ip/net_if."
-        },
-        {
-          "title": "CVE-2026-115855  Zephyr Project up to 4.3.1/4.4.2 Nordic HAL ECB ecb.c do_ecb race condition",
-          "link": "https://vuldb.com/vuln/462873",
-          "date": "Mon, 21 Dec 2026 23:13:39 +0100",
-          "description": "A vulnerability was found in Zephyr Project Zephyr up to 4.3.1/4.4.2 and classified as very critical. This vulnerability affects the function do_ecb of the file subsys/bluetooth/controller/ll_sw/nordi"
-        },
-        {
-          "title": "CVE-2026-115852  Zephyr Project up to 4.4.2 MAX32 USB Device Controller Driver udc_max32.c udc_submit_ep_event double free",
-          "link": "https://vuldb.com/vuln/462872",
-          "date": "Mon, 21 Dec 2026 23:13:02 +0100",
-          "description": "A vulnerability has been found in Zephyr Project Zephyr up to 4.4.2 and classified as very critical. This affects the function udc_submit_ep_event of the file drivers/usb/udc/udc_max32.c of the compon"
-        },
-        {
-          "title": "CVE-2026-115860  Zephyr Project up to 4.3.1/4.4.2 Extended Advertising Receive Path lll_scan_aux.c ext_hdr_len out-of-bounds",
-          "link": "https://vuldb.com/vuln/462871",
-          "date": "Mon, 21 Dec 2026 23:13:01 +0100",
-          "description": "A vulnerability, which was classified as problematic, was found in Zephyr Project Zephyr up to 4.3.1/4.4.2. Affected by this issue is the function lll_scan_aux_setup/ull_scan_aux_setup/ext_adv_data_ge"
-        },
-        {
-          "title": "CVE-2026-114593  Zephyr Project up to 4.3.1/4.4.2 ISO-TP Receive Path isotp.c process_cf/receive_add_mem memory corruption",
-          "link": "https://vuldb.com/vuln/462870",
-          "date": "Mon, 21 Dec 2026 23:12:25 +0100",
-          "description": "A vulnerability, which was classified as very critical, has been found in Zephyr Project Zephyr up to 4.3.1/4.4.2. Affected by this vulnerability is the function process_cf/receive_add_mem of the file"
-        },
-        {
-          "title": "CVE-2026-114590  ZephyrProject Zephyr up to 4.3.1/4.4.2 Ethernet Bridge bridge.c bridge_iface_send_process memory corruption",
-          "link": "https://vuldb.com/vuln/462869",
-          "date": "Mon, 21 Dec 2026 23:11:58 +0100",
-          "description": "A vulnerability classified as critical was found in ZephyrProject Zephyr up to 4.3.1/4.4.2. Affected is the function bridge_iface_send_process of the file subsys/net/l2/ethernet/bridge/bridge.c of the"
-        }
-      ]
-    },
-    "ZERODAYINITIATIVE": {
-      "items": []
     },
     "EU-CERT": {
       "items": [
@@ -266,72 +330,38 @@
         }
       ]
     },
-    "OBS-Vigilance": {
-      "items": [
-        {
-          "title": "OpenStack Swift: information disclosure via PUT Tempurls",
-          "link": "https://vigilance.fr/vulnerability/OpenStack-Swift-information-disclosure-via-PUT-Tempurls-52977",
-          "date": "Visit link for details",
-          "description": "An attacker can bypass access restrictions to data of OpenStack Swift, via PUT Tempurls, in order to read sensitive information..."
-        },
-        {
-          "title": "7-Zip: multiple vulnerabilities dated 21/10/2026",
-          "link": "https://vigilance.fr/vulnerability/7-Zip-multiple-vulnerabilities-dated-21-10-2026-52969",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of 7-Zip, dated 21/10/2026..."
-        },
-        {
-          "title": "Eclipse OpenJ9: three vulnerabilities dated 21/10/2026",
-          "link": "https://vigilance.fr/vulnerability/Eclipse-OpenJ9-three-vulnerabilities-dated-21-10-2026-52968",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of Eclipse OpenJ9, dated 21/10/2026..."
-        },
-        {
-          "title": "Eclipse OpenJ9: file reading via DTFJ",
-          "link": "https://vigilance.fr/vulnerability/Eclipse-OpenJ9-file-reading-via-DTFJ-52965",
-          "date": "Visit link for details",
-          "description": "An attacker can read a file of Eclipse OpenJ9, via DTFJ, in order to obtain sensitive information..."
-        },
-        {
-          "title": "IBM QRadar SIEM: out-of-bounds memory reading dated 21/10/2026",
-          "link": "https://vigilance.fr/vulnerability/IBM-QRadar-SIEM-out-of-bounds-memory-reading-dated-21-10-2026-52956",
-          "date": "Visit link for details",
-          "description": "An attacker can force a read at an invalid memory address of IBM QRadar SIEM, dated 21/10/2026, in order to trigger a denial of service, or to obtain sensitive information..."
-        },
-        {
-          "title": "TeamPass: denial of service via Fresh Installation",
-          "link": "https://vigilance.fr/vulnerability/TeamPass-denial-of-service-via-Fresh-Installation-52955",
-          "date": "Visit link for details",
-          "description": "An attacker can cause a fatal error of TeamPass, via Fresh Installation, in order to trigger a denial of service..."
-        },
-        {
-          "title": "Stormshield Network Security: three vulnerabilities dated 21/10/2026",
-          "link": "https://vigilance.fr/vulnerability/Stormshield-Network-Security-three-vulnerabilities-dated-21-10-2026-52952",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of Stormshield Network Security, dated 21/10/2026..."
-        },
-        {
-          "title": "c-ares: multiple vulnerabilities dated 21/10/2026",
-          "link": "https://vigilance.fr/vulnerability/c-ares-multiple-vulnerabilities-dated-21-10-2026-52951",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of c-ares, dated 21/10/2026..."
-        },
-        {
-          "title": "OpenStack Cinder: information disclosure via Messages API",
-          "link": "https://vigilance.fr/vulnerability/OpenStack-Cinder-information-disclosure-via-Messages-API-52949",
-          "date": "Visit link for details",
-          "description": "An attacker can bypass access restrictions to data of OpenStack Cinder, via Messages API, in order to read sensitive information..."
-        },
-        {
-          "title": "TYPO3 Extensions: multiple vulnerabilities dated 20/10/2026",
-          "link": "https://vigilance.fr/vulnerability/TYPO3-Extensions-multiple-vulnerabilities-dated-20-10-2026-52946",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of TYPO3 Extensions, dated 20/10/2026..."
-        }
-      ]
-    },
     "CA-CCS": {
       "items": [
+        {
+          "title": "Webmin security advisory (AV26-1296)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/webmin-security-advisory-av26-1296",
+          "date": "2026-12-22",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "ServiceNow security advisory (AV26-1285) – Update 1",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285",
+          "date": "2026-12-22",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "Apple security advisory (AV26-1294) - Update 1",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/apple-security-advisory-av26-1294",
+          "date": "2026-12-22",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "Samba security advisory (AV26-1295)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/samba-security-advisory-av26-1295",
+          "date": "2026-12-22",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "Trellix security advisory (AV26-1293)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
+          "date": "2026-12-22",
+          "description": "Visit link for details"
+        },
         {
           "title": "ConnectWise security advisory (AV26-1292)",
           "link": "https://www.cyber.gc.ca/en/alerts-advisories/connectwise-security-advisory-av26-1292",
@@ -361,100 +391,70 @@
           "link": "https://www.cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1281",
           "date": "2026-12-18",
           "description": "Visit link for details"
-        },
-        {
-          "title": "SonicWall security advisory (AV26-1289)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1289",
-          "date": "2026-12-18",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "Spring security advisory (AV26-1288)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/spring-security-advisory-av26-1288",
-          "date": "2026-12-18",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "Google security advisory (AV26-1287)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1287",
-          "date": "2026-12-18",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "Nodejs security advisory (AV26-1286)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/nodejs-security-advisory-av26-1286",
-          "date": "2026-12-18",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "ServiceNow security advisory (AV26-1285)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285",
-          "date": "2026-12-18",
-          "description": "Visit link for details"
         }
       ]
     },
     "MA-CERT": {
       "items": [
         {
+          "title": "73362212/26 - Vulnérabilités dans les produits Trend Micro",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-les-produits-trend-micro",
+          "date": " ",
+          "description": "Trend Micro a publié des mises à jour de sécurité afin de corriger plusieurs vulnérabilités affectant les produits susmentionnés. Leur exploitation pourrait permettre à un attaquant d’exécuter du code…"
+        },
+        {
+          "title": "73352212/26 - Vulnérabilités dans les produits Red Hat",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-les-produits-red-hat-1",
+          "date": " ",
+          "description": "Plusieurs vulnérabilités ont été identifiées dans les produits et composants Red Hat susmentionnés. Leur exploitation pourrait permettre à un attaquant d'exécuter du code arbitraire, d'élever ses…"
+        },
+        {
+          "title": "73342212/26 - Vulnérabilités dans les produits Apache",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-les-produits-apache-11",
+          "date": " ",
+          "description": "Apache a publié des mises à jour de sécurité afin de corriger plusieurs vulnérabilités affectant ses produits. Leur exploitation pourrait permettre à un attaquant d’exécuter du code ou des commandes…"
+        },
+        {
+          "title": "73332212/26 - Vulnérabilités dans Hitachi Replication Manager",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-hitachi-replication-manager",
+          "date": " ",
+          "description": "Hitachi a publié une mise à jour de sécurité afin de corriger plusieurs vulnérabilités affectant Hitachi Replication Manager. Leur exploitation pourrait permettre à un attaquant distant non…"
+        },
+        {
+          "title": "73322212/26 - Vulnérabilité dans Nginx UI",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-dans-nginx-ui",
+          "date": " ",
+          "description": "Une vulnérabilité liée à un défaut de contrôle des autorisations affecte Nginx UI. Son exploitation pourrait permettre à un attaquant distant authentifié de contourner les mécanismes de sécurité,…"
+        },
+        {
+          "title": "73312212/26 - Vulnérabilité Critique affectant webmin",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-critique-affectant-webmin",
+          "date": " ",
+          "description": "Une vulnérabilité critique de contournement du mécanisme d’authentification affecte Webmin. Son exploitation pourrait permettre à un attaquant distant non authentifié d’obtenir un accès avec les…"
+        },
+        {
+          "title": "73302212/26 - Vulnérabilité affectant des produits F5",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-affectant-des-produits-f5-1",
+          "date": " ",
+          "description": "F5 Networks annonce la correction d’une  vulnérabilité affectant ses produits susmentionnés. Un attaquant peut exploiter cette vulnérabilité pour causer un déni de service."
+        },
+        {
+          "title": "73292212/26 - Vulnérabilité critique affectant des produits ConnectWise",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-critique-affectant-des-produits-connectwise",
+          "date": " ",
+          "description": "ConnectWise annonce la correction d’une vulnérabilité critique affectant ses produits       susmentionnés. L’exploitation de ces vulnérabilités peut permettre à un attaquant…"
+        },
+        {
+          "title": "73292212/26 - Vulnérabilités affectant plusieurs produits d’Apple",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-affectant-plusieurs-produits-dapple-8",
+          "date": " ",
+          "description": "Apple annonce la  correction  de trois vulnérabilités affectant     ses produits                  susmentionnés. Ces…"
+        },
+        {
           "title": "73282112/26 - Vulnérabilités affectant le navigateur Microsoft Edge",
           "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-affectant-le-navigateur-microsoft-edge-26",
           "date": " ",
           "description": "Microsoft a publié une mise à jour de sécurité qui permet de corriger plusieurs   vulnérabilités affectant le navigateur Microsoft Edge. L’exploitation de ces vulnérabilités peut permettre à…"
-        },
-        {
-          "title": "73272112/26 - Vulnérabilités affectant Google ChromeOS",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-affectant-google-chromeos",
-          "date": " ",
-          "description": "Google a  publié une mise à jour de sécurité qui permet de corriger plusieurs vulnérabilités    affectant le système d’exploitation ChromeOS. L’exploitation de ces vulnérabilités…"
-        },
-        {
-          "title": "73262112/26 - Vulnérabilité critique activement exploitée affectant Ping Identity PingAM",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-critique-activement-exploitee-affectant-ping-identity-pingam",
-          "date": " ",
-          "description": "Ping Identity annonce la correction d’une vulnérabilité critique affectant les versions susmention-nées de son produit PingAM. Cette vulnérabilité est activement exploitée et elle peut permettre à un…"
-        },
-        {
-          "title": "73252112/26 - Vulnérabilités dans les produits Red Hat",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-les-produits-red-hat-0",
-          "date": " ",
-          "description": "Red Hat a publié des mises à jour de sécurité afin de corriger plusieurs vulnérabilités affectant les produits susmentionnés. Leur exploitation pourrait permettre à un attaquant d’élever ses…"
-        },
-        {
-          "title": "73242112/26 - Vulnérabilités dans les produits Mitel",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-les-produits-mitel",
-          "date": " ",
-          "description": "Mitel a publié des mises à jour de sécurité afin de corriger plusieurs vulnérabilités affectant les produits susmentionnés. Huit de ces vulnérabilités, identifiées sous les références ci-dessous, font…"
-        },
-        {
-          "title": "73232112/26 - Vulnérabilités affectant HPE Integrated Lights-Out (iLO)",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-affectant-hpe-integrated-lights-out-ilo",
-          "date": " ",
-          "description": "HPE a publié des mises à jour de sécurité afin de corriger plusieurs vulnérabilités affectant HPE Integrated Lights-Out (iLO). Leur exploitation pourrait permettre à un attaquant de contourner les…"
-        },
-        {
-          "title": "73222112/26 - Vulnérabilité dans LibreOffice",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-dans-libreoffice-5",
-          "date": " ",
-          "description": "Une vulnérabilité a été corrigée dans les versions susmentionnées de LibreOffice. Cette faille, qui résulte d’une vérification incorrecte des signatures numériques, pourrait permettre à un attaquant…"
-        },
-        {
-          "title": "73211812/26 - Vulnérabilité critique activement exploitée affectant ONLYOFFICE Workspace",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-critique-activement-exploitee-affectant-onlyoffice-workspace",
-          "date": " ",
-          "description": "ONLYOFFICE annonce la correction d’une vulnérabilité critique activement exploitée affectant les versions susmentionnée Workspace. L’exploitation de cette vulnérabilité peut permettre à un…"
-        },
-        {
-          "title": "73201812/26 - Vulnérabilité critique activement exploitée affectant F5 BIG-IP",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-critique-activement-exploitee-affectant-f5-big-ip",
-          "date": " ",
-          "description": "F5 annonce la correction d’une vulnérabilité critique activement exploitées affectant les versions susmentionnées. L’exploitation de ces vulnérabilités peut permettre à un attaquant  authentifié…"
-        },
-        {
-          "title": "73191812/26 - Vulnérabilités affectant Cisco Secure Firewall Adaptive Security Appliance…",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-affectant-cisco-secure-firewall-adaptive-security-appliance-and-secure",
-          "date": " ",
-          "description": "Cisco annonce la correction de plusieurs vulnérabilités affectant certaines versions de ses produits susmentionnés. L’exploitation de ces vulnérabilités peut   permettre  à un attaquant…"
         }
       ]
     }
