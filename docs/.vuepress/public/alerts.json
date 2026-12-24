@@ -1,9 +1,6 @@
 {
-  "generated_at": "2026-12-23T20:22:17.834125+00:00",
+  "generated_at": "2026-12-24T20:25:51.681878+00:00",
   "sources": {
-    "CERT-FR": {
-      "items": []
-    },
     "US-CERT": {
       "items": [
         {
@@ -68,134 +65,73 @@
         }
       ]
     },
-    "VulDB": {
-      "items": [
-        {
-          "title": "CVE-2026-50535  pluginsGLPI Order Plugin up to 2.12.7 Delivery Form cross site scripting",
-          "link": "https://vuldb.com/vuln/464692",
-          "date": "Wed, 23 Dec 2026 20:58:47 +0100",
-          "description": "A vulnerability has been found in pluginsGLPI Order Plugin up to 2.12.7 and classified as problematic. The impacted element is an unknown function of the component Delivery Form. Performing a manipula"
-        },
-        {
-          "title": "CVE-2026-156974  LemonLDAP::NG up to 2.16.10/2.21.6/2.23.x LDAP Self-Registration computeLogin infinite loop",
-          "link": "https://vuldb.com/vuln/464691",
-          "date": "Wed, 23 Dec 2026 20:58:28 +0100",
-          "description": "A vulnerability, which was classified as problematic, was found in LemonLDAP::NG up to 2.16.10/2.21.6/2.23.x. The affected element is the function computeLogin of the component LDAP Self-Registration."
-        },
-        {
-          "title": "CVE-2026-156973  CPANSec LemonLDAP::NG up to 2.16.10/2.21.6/2.23.x Common varIsInUri access control",
-          "link": "https://vuldb.com/vuln/464690",
-          "date": "Wed, 23 Dec 2026 20:58:22 +0100",
-          "description": "A vulnerability, which was classified as critical, has been found in CPANSec LemonLDAP::NG up to 2.16.10/2.21.6/2.23.x. Impacted is the function varIsInUri of the component Common. This manipulation c"
-        },
-        {
-          "title": "CVE-2026-156975  Progress Lemonldap::NG up to 2.16.10/2.21.6/2.23.x Token random values",
-          "link": "https://vuldb.com/vuln/464689",
-          "date": "Wed, 23 Dec 2026 20:57:54 +0100",
-          "description": "A vulnerability classified as problematic was found in Progress Lemonldap::NG up to 2.16.10/2.21.6/2.23.x. This issue affects some unknown processing of the component Token. The manipulation results i"
-        },
-        {
-          "title": "CVE-2026-156972  LemonLDAP::NG up to 2.16.10/2.21.6/2.23.x Portal improper authentication",
-          "link": "https://vuldb.com/vuln/464688",
-          "date": "Wed, 23 Dec 2026 20:57:47 +0100",
-          "description": "A vulnerability classified as problematic has been found in LemonLDAP::NG up to 2.16.10/2.21.6/2.23.x. This vulnerability affects unknown code of the component Portal. The manipulation leads to improp"
-        },
-        {
-          "title": "CVE-2026-120759  HDF Group HDF5 up to 2.3.0 JNI Library h5util.c h5str_render_bin_output out-of-bounds",
-          "link": "https://vuldb.com/vuln/464687",
-          "date": "Wed, 23 Dec 2026 20:57:27 +0100",
-          "description": "A vulnerability described as problematic has been identified in HDF Group HDF5 up to 2.3.0. This affects the function h5str_render_bin_output of the file java/src-jni/jni/h5util.c of the component JNI"
-        },
-        {
-          "title": "CVE-2026-133123  IBM ContextForge MCP Gateway up to 1.1.2 improper authorization",
-          "link": "https://vuldb.com/vuln/464686",
-          "date": "Wed, 23 Dec 2026 20:56:42 +0100",
-          "description": "A vulnerability marked as critical has been reported in IBM ContextForge MCP Gateway up to 1.1.2. Affected by this issue is some unknown functionality. Performing a manipulation results in improper au"
-        },
-        {
-          "title": "CVE-2026-141359  IBM ContextForge MCP Gateway up to 1.1.2 Web UI cross site scripting",
-          "link": "https://vuldb.com/vuln/464685",
-          "date": "Wed, 23 Dec 2026 20:56:39 +0100",
-          "description": "A vulnerability labeled as problematic has been found in IBM ContextForge MCP Gateway up to 1.1.2. Affected by this vulnerability is an unknown functionality of the component Web UI. Such manipulation"
-        },
-        {
-          "title": "CVE-2026-130559  IBM ContextForge MCP Gateway up to 1.1.1 privileges management",
-          "link": "https://vuldb.com/vuln/464684",
-          "date": "Wed, 23 Dec 2026 20:56:19 +0100",
-          "description": "A vulnerability identified as very critical has been detected in IBM ContextForge MCP Gateway up to 1.1.1. Affected is an unknown function. This manipulation causes improper privilege management.Thi"
-        },
-        {
-          "title": "CVE-2026-130568  IBM ContextForge MCP Gateway up to 1.1.1 privileges management",
-          "link": "https://vuldb.com/vuln/464683",
-          "date": "Wed, 23 Dec 2026 20:56:16 +0100",
-          "description": "A vulnerability categorized as critical has been discovered in IBM ContextForge MCP Gateway up to 1.1.1. This impacts an unknown function. The manipulation results in improper privilege management.T"
-        }
-      ]
+    "CERT-FR": {
+      "items": []
     },
     "IBM-X-FORCE-EXCHANGE": {
       "items": []
     },
-    "OBS-Vigilance": {
+    "VulDB": {
       "items": [
         {
-          "title": "proxy-addr: ingress filtering bypass via X-Forwarded-For Header",
-          "link": "https://vigilance.fr/vulnerability/proxy-addr-ingress-filtering-bypass-via-X-Forwarded-For-Header-53002",
-          "date": "Visit link for details",
-          "description": "An attacker can bypass filtering rules of proxy-addr, via X-Forwarded-For Header, in order to send malicious data..."
+          "title": "CVE-2026-159600  MongoDB Ops Manager up to 7.0.22/8.0.24 Performance Advisor authorization",
+          "link": "https://vuldb.com/vuln/465117",
+          "date": "Thu, 24 Dec 2026 20:41:13 +0100",
+          "description": "A vulnerability categorized as problematic has been discovered in MongoDB Ops Manager up to 7.0.22/8.0.24. This vulnerability affects unknown code of the component Performance Advisor. Such manipulati"
         },
         {
-          "title": "IBM MQ Appliance: buffer overflow via MQPUT Message Option",
-          "link": "https://vigilance.fr/vulnerability/IBM-MQ-Appliance-buffer-overflow-via-MQPUT-Message-Option-52998",
-          "date": "Visit link for details",
-          "description": "An attacker can trigger a buffer overflow of IBM MQ Appliance, via MQPUT Message Option, in order to trigger a denial of service, and possibly to run code..."
+          "title": "CVE-2026-159594  Red Hat Enterprise Linux BlueZ src/shared/att.c encode_pdu integer overflow",
+          "link": "https://vuldb.com/vuln/465116",
+          "date": "Thu, 24 Dec 2026 20:40:21 +0100",
+          "description": "A vulnerability was found in Red Hat Enterprise Linux. It has been rated as very critical. This affects the function encode_pdu of the file src/shared/att.c of the component BlueZ. This manipulation c"
         },
         {
-          "title": "WildFly: multiple vulnerabilities dated 23/10/2026",
-          "link": "https://vigilance.fr/vulnerability/WildFly-multiple-vulnerabilities-dated-23-10-2026-52997",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of WildFly, dated 23/10/2026..."
+          "title": "CVE-2026-159597  MongoDB Ops Manager Agent Monitoring Data Ingestion improper authorization",
+          "link": "https://vuldb.com/vuln/465115",
+          "date": "Thu, 24 Dec 2026 20:26:45 +0100",
+          "description": "A vulnerability was found in MongoDB Ops Manager. It has been declared as problematic. Affected by this issue is some unknown functionality of the component Agent Monitoring Data Ingestion. The manipu"
         },
         {
-          "title": "Linux kernel: multiple vulnerabilities dated 23/10/2026",
-          "link": "https://vigilance.fr/vulnerability/Linux-kernel-multiple-vulnerabilities-dated-23-10-2026-52994",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of the Linux kernel, dated 23/10/2026..."
+          "title": "CVE-2026-159599  MongoDB Ops Manager up to 7.0.22/8.0.24 Webhook Alert Templating resource consumption",
+          "link": "https://vuldb.com/vuln/465114",
+          "date": "Thu, 24 Dec 2026 20:25:25 +0100",
+          "description": "A vulnerability was found in MongoDB Ops Manager up to 7.0.22/8.0.24. It has been classified as problematic. Affected by this vulnerability is an unknown functionality of the component Webhook Alert T"
         },
         {
-          "title": "pip: code execution via Doubly Encoded Package URLs",
-          "link": "https://vigilance.fr/vulnerability/pip-code-execution-via-Doubly-Encoded-Package-URLs-52992",
-          "date": "Visit link for details",
-          "description": "An attacker can use a vulnerability of pip, via Doubly Encoded Package URLs, in order to run code..."
+          "title": "CVE-2026-159548  Red Hat OpenShift Container Platform up to 4.15 PTP Operator privileges management (EUVD-2026-166791)",
+          "link": "https://vuldb.com/vuln/465113",
+          "date": "Thu, 24 Dec 2026 19:09:22 +0100",
+          "description": "A vulnerability was found in Red Hat OpenShift Container Platform up to 4.15 and classified as very critical. Affected is an unknown function of the component PTP Operator. Executing a manipulation ca"
         },
         {
-          "title": "Python Core: file creation via tarfile.tar_filter",
-          "link": "https://vigilance.fr/vulnerability/Python-Core-file-creation-via-tarfile-tar-filter-52991",
-          "date": "Visit link for details",
-          "description": "An attacker can bypass access restrictions of Python Core, via tarfile.tar_filter, in order to create a file..."
+          "title": "CVE-2026-159552  ProFTPD Project up to 1.3.9g/1.3.10rc7 mod_ban contrib/mod_ban.c ban_list_add/ban_event_list_add infinite loop (EUVD-2026-166789)",
+          "link": "https://vuldb.com/vuln/465112",
+          "date": "Thu, 24 Dec 2026 18:53:26 +0100",
+          "description": "A vulnerability has been found in ProFTPD Project ProFTPD up to 1.3.9g/1.3.10rc7 and classified as critical. This impacts the function ban_list_add/ban_event_list_add of the file contrib/mod_ban.c of"
         },
         {
-          "title": "Erlang/OTP: multiple vulnerabilities dated 23/10/2026",
-          "link": "https://vigilance.fr/vulnerability/Erlang-OTP-multiple-vulnerabilities-dated-23-10-2026-52990",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of Erlang/OTP, dated 23/10/2026..."
+          "title": "CVE-2026-159551  ProFTPD Project up to 1.3.9g/1.3.10rc7 src/netio.c pr_netio_write denial of service (EUVD-2026-166779)",
+          "link": "https://vuldb.com/vuln/465111",
+          "date": "Thu, 24 Dec 2026 18:37:29 +0100",
+          "description": "A vulnerability, which was classified as problematic, was found in ProFTPD Project ProFTPD up to 1.3.9g/1.3.10rc7. This affects the function pr_netio_write of the file src/netio.c. Such manipulation l"
         },
         {
-          "title": "Roundcube Webmail: multiple vulnerabilities dated 23/10/2026",
-          "link": "https://vigilance.fr/vulnerability/Roundcube-Webmail-multiple-vulnerabilities-dated-23-10-2026-52989",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of Roundcube Webmail, dated 23/10/2026..."
+          "title": "CVE-2026-159549  ProFTPD Project up to 1.3.9g/1.3.10rc7 mod_sftp contrib/mod_sftp/scp.c send_data infinite loop (EUVD-2026-166777)",
+          "link": "https://vuldb.com/vuln/465110",
+          "date": "Thu, 24 Dec 2026 18:36:52 +0100",
+          "description": "A vulnerability, which was classified as critical, has been found in ProFTPD Project ProFTPD up to 1.3.9g/1.3.10rc7. The impacted element is the function send_data of the file contrib/mod_sftp/scp.c o"
         },
         {
-          "title": "AIDE: two vulnerabilities dated 23/10/2026",
-          "link": "https://vigilance.fr/vulnerability/AIDE-two-vulnerabilities-dated-23-10-2026-52988",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of AIDE, dated 23/10/2026..."
+          "title": "CVE-2026-159550  ProFTPD Project up to 1.3.9g/1.3.10rc7 mod_ls modules/mod_ls.c listdir recursion (EUVD-2026-166778)",
+          "link": "https://vuldb.com/vuln/465109",
+          "date": "Thu, 24 Dec 2026 18:36:25 +0100",
+          "description": "A vulnerability classified as critical was found in ProFTPD Project ProFTPD up to 1.3.9g/1.3.10rc7. The affected element is the function listdir of the file modules/mod_ls.c of the component mod_ls. T"
         },
         {
-          "title": "OpenBSD: denial of service via TCP SACK Options",
-          "link": "https://vigilance.fr/vulnerability/OpenBSD-denial-of-service-via-TCP-SACK-Options-50121",
-          "date": "Visit link for details",
-          "description": "An attacker can send malicious TCP SACK Options packets to OpenBSD, in order to trigger a denial of service..."
+          "title": "CVE-2026-158907  Red Hat Enterprise Linux RainerScript use after free (EUVD-2026-166775)",
+          "link": "https://vuldb.com/vuln/465108",
+          "date": "Thu, 24 Dec 2026 18:20:21 +0100",
+          "description": "A vulnerability classified as critical has been found in Red Hat Enterprise Linux. Impacted is an unknown function of the component RainerScript. The manipulation leads to use after free.This vulner"
         }
       ]
     },
@@ -206,6 +142,12 @@
           "link": "https://www.hkcert.org/security-bulletin/redhat-linux-kernel-multiple-vulnerabilities_20261201",
           "date": " Release Date: 1 Dec 2026 ",
           "description": "Multiple vulnerabilities were identified in Red Hat Enterprise Linux Kernel. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, elevation of privilege, security restriction bypass, sensitive information disclosure, remote code execution and data manipulation on the targeted system. ..."
+        },
+        {
+          "title": "SUSE Linux Kernel Multiple Vulnerabilities",
+          "link": "https://www.hkcert.org/security-bulletin/suse-linux-kernel-multiple-vulnerabilities_20261201",
+          "date": " Release Date: 1 Dec 2026 ",
+          "description": "Multiple vulnerabilities were identified in SUSE Linux Kernel. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, elevation of privilege, security restriction bypass, sensitive information disclosure and remote code execution on the targeted system. [Updated on 2026-12..."
         },
         {
           "title": "Ubuntu Linux Kernel Multiple Vulnerabilities",
@@ -254,17 +196,75 @@
           "link": "https://www.hkcert.org/security-bulletin/microsoft-edge-multiple-vulnerabilities_20261221",
           "date": "Release Date: 21 Dec 2026 ",
           "description": "Multiple vulnerabilities were identified in Microsoft Edge. A remote attacker could exploit some of these vulnerabilities to trigger cross-site scripting, denial of service condition, elevation of privilege, security restriction bypass, sensitive information disclosure, remote code execution, data manipulation and spoofing on..."
-        },
-        {
-          "title": "Drupal Information Disclosure Vulnerability",
-          "link": "https://www.hkcert.org/security-bulletin/drupal-information-disclosure-vulnerability_20261217",
-          "date": " Release Date: 17 Dec 2026 ",
-          "description": "A vulnerability has been identified in Drupal Core. A remote user can exploit this vulnerability to trigger sensitive information disclosure on the targeted system. Note:CVE-2026-154269 is being exploited in the wild. If JSON:API module are installed, the Drupal..."
         }
       ]
     },
     "ZERODAYINITIATIVE": {
       "items": []
+    },
+    "OBS-Vigilance": {
+      "items": [
+        {
+          "title": "Apple iOS  macOS: multiple vulnerabilities dated 24/03/2026",
+          "link": "https://vigilance.fr/vulnerability/Apple-iOS-macOS-multiple-vulnerabilities-dated-24-03-2026-50165",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of Apple iOS  macOS, dated 24/03/2026..."
+        },
+        {
+          "title": "nginx: multiple vulnerabilities dated 24/03/2026",
+          "link": "https://vigilance.fr/vulnerability/nginx-multiple-vulnerabilities-dated-24-03-2026-50164",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of nginx, dated 24/03/2026..."
+        },
+        {
+          "title": "Mozilla Firefox  Thunderbird: multiple vulnerabilities dated 24/03/2026",
+          "link": "https://vigilance.fr/vulnerability/Mozilla-Firefox-Thunderbird-multiple-vulnerabilities-dated-24-03-2026-50154",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of Mozilla Firefox  Thunderbird, dated 24/03/2026..."
+        },
+        {
+          "title": "proxy-addr: ingress filtering bypass via X-Forwarded-For Header",
+          "link": "https://vigilance.fr/vulnerability/proxy-addr-ingress-filtering-bypass-via-X-Forwarded-For-Header-53002",
+          "date": "Visit link for details",
+          "description": "An attacker can bypass filtering rules of proxy-addr, via X-Forwarded-For Header, in order to send malicious data..."
+        },
+        {
+          "title": "IBM MQ Appliance: buffer overflow via MQPUT Message Option",
+          "link": "https://vigilance.fr/vulnerability/IBM-MQ-Appliance-buffer-overflow-via-MQPUT-Message-Option-52998",
+          "date": "Visit link for details",
+          "description": "An attacker can trigger a buffer overflow of IBM MQ Appliance, via MQPUT Message Option, in order to trigger a denial of service, and possibly to run code..."
+        },
+        {
+          "title": "WildFly: multiple vulnerabilities dated 23/10/2026",
+          "link": "https://vigilance.fr/vulnerability/WildFly-multiple-vulnerabilities-dated-23-10-2026-52997",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of WildFly, dated 23/10/2026..."
+        },
+        {
+          "title": "Linux kernel: multiple vulnerabilities dated 23/10/2026",
+          "link": "https://vigilance.fr/vulnerability/Linux-kernel-multiple-vulnerabilities-dated-23-10-2026-52994",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of the Linux kernel, dated 23/10/2026..."
+        },
+        {
+          "title": "pip: code execution via Doubly Encoded Package URLs",
+          "link": "https://vigilance.fr/vulnerability/pip-code-execution-via-Doubly-Encoded-Package-URLs-52992",
+          "date": "Visit link for details",
+          "description": "An attacker can use a vulnerability of pip, via Doubly Encoded Package URLs, in order to run code..."
+        },
+        {
+          "title": "Python Core: file creation via tarfile.tar_filter",
+          "link": "https://vigilance.fr/vulnerability/Python-Core-file-creation-via-tarfile-tar-filter-52991",
+          "date": "Visit link for details",
+          "description": "An attacker can bypass access restrictions of Python Core, via tarfile.tar_filter, in order to create a file..."
+        },
+        {
+          "title": "Erlang/OTP: multiple vulnerabilities dated 23/10/2026",
+          "link": "https://vigilance.fr/vulnerability/Erlang-OTP-multiple-vulnerabilities-dated-23-10-2026-52990",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of Erlang/OTP, dated 23/10/2026..."
+        }
+      ]
     },
     "EU-CERT": {
       "items": [
@@ -333,6 +333,18 @@
     "CA-CCS": {
       "items": [
         {
+          "title": "Grafana security advisory (AV26-1303)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1303",
+          "date": "2026-12-24",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "Tanium security advisory (AV26-1302)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/tanium-security-advisory-av26-1302",
+          "date": "2026-12-24",
+          "description": "Visit link for details"
+        },
+        {
           "title": "MongoDB security advisory (AV26-1301)",
           "link": "https://www.cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1301",
           "date": "2026-12-23",
@@ -379,82 +391,70 @@
           "link": "https://www.cyber.gc.ca/en/alerts-advisories/apple-security-advisory-av26-1294",
           "date": "2026-12-22",
           "description": "Visit link for details"
-        },
-        {
-          "title": "Samba security advisory (AV26-1295)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/samba-security-advisory-av26-1295",
-          "date": "2026-12-22",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "Trellix security advisory (AV26-1293)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
-          "date": "2026-12-22",
-          "description": "Visit link for details"
         }
       ]
     },
     "MA-CERT": {
       "items": [
         {
-          "title": "73442312/26 - Vulnérabilité critique affectant MongoDB Ops Manager",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-critique-affectant-mongodb-ops-manager",
+          "title": "73562412/26 - Vulnérabilités critiques activement exploitées affectant Trellix HX",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-activement-exploitees-affectant-trellix-hx",
           "date": " ",
-          "description": "Une vulnérabilité critique affectant les versions susmentionnées de MongoDB Ops a été corrigée. L’exploitation de cette vulnérabilité peut permettre à un attaquant distant non authentifié de…"
+          "description": "Trois vulnérabilités critiques activement exploitées affectent les versions susmentionnées de Trellix HX ont été corrigées. L’exploitation de ces vulnérabilités peut  permettre à un   …"
         },
         {
-          "title": "73452312/26 - Campagne malveillante « LeaderboardCoup » ciblant les agents de…",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/campagne-malveillante-leaderboardcoup-ciblant-les-agents-de-developpement-bases-sur",
+          "title": "73552412/26 - Vulnérabilité non corrigée dans la signature SMB 3.1.1 (AES-GMAC) de…",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-non-corrigee-dans-la-signature-smb-311-aes-gmac-de-microsoft-windows",
           "date": " ",
-          "description": ""
+          "description": "Microsoft a identifié une vulnérabilité affectant la signature des messages du protocole SMB 3.1.1 avec l'algorithme AES-GMAC. Un attaquant qui peut intercepter le trafic SMB d'une victime, sur une…"
         },
         {
-          "title": "73422312/26 - Vulnérabilités dans les produits Grafana",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-les-produits-grafana",
+          "title": "73542412/26 - Vulnérabilités dans webmin",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-webmin",
           "date": " ",
-          "description": "Grafana Labs a publié des mises à jour de sécurité afin de corriger plusieurs vulnérabilités affectant Grafana Enterprise, Grafana OSS et Grafana Loki Datasource. Leur exploitation pourrait permettre…"
+          "description": "Deux vulnérabilités liées à une gestion incorrecte des autorisations affectent Webmin. Leur exploitation pourrait permettre à un attaquant authentifié de contourner les restrictions d’accès, d’élever…"
         },
         {
-          "title": "73412312/26 - Vulnérabilités dans les produits Apache",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-les-produits-apache-12",
+          "title": "73532412/26 - Vulnérabilités dans NLTK",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-nltk",
           "date": " ",
-          "description": "Apache a publié des avis de sécurité concernant plusieurs vulnérabilités affectant les produits susmentionnés. Leur exploitation pourrait permettre à un attaquant d’exécuter du code arbitraire à…"
+          "description": "Plusieurs vulnérabilités affectent NLTK, une bibliothèque Python destinée au traitement automatique du langage naturel. Leur exploitation pourrait permettre à un attaquant d’exécuter du code…"
         },
         {
-          "title": "73402312/26 - Vulnérabilités dans les produits Adobe",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-les-produits-adobe-0",
+          "title": "73522412/26 - Vulnérabilités dans les produits Red Hat",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-les-produits-red-hat-2",
           "date": " ",
-          "description": "Adobe a publié des mises à jour de sécurité afin de corriger plusieurs vulnérabilités affectant les produits susmentionnés. Leur exploitation pourrait permettre à un attaquant d’exécuter du code…"
+          "description": "Plusieurs vulnérabilités affectent les produits Red Hat susmentionnés. Leur exploitation pourrait permettre à un attaquant d’exécuter du code arbitraire, d’élever ses privilèges, de contourner les…"
         },
         {
-          "title": "73392312/26 - Vulnérabilités affectant Elastic Kibana",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-affectant-elastic-kibana",
+          "title": "73512412/26 - Vulnérabilités critiques dans les produits Mitel",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-dans-les-produits-mitel",
           "date": " ",
-          "description": "Elastic a publié des mises à jour de sécurité afin de corriger plusieurs vulnérabilités affectant Kibana. Leur exploitation pourrait permettre à un attaquant de contourner les mécanismes…"
+          "description": "Mitel a publié des mises à jour de sécurité afin de corriger plusieurs vulnérabilités critiques affectant les produits susmentionnés. Leur exploitation pourrait permettre à un attaquant non…"
         },
         {
-          "title": "73382312/26 - Vulnérabilité Critique affectant LibVNCServer",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-critique-affectant-libvncserver",
+          "title": "73502412/26 - Vulnérabilités Critique dans les produits IBM",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critique-dans-les-produits-ibm",
           "date": " ",
-          "description": "Une vulnérabilité critique de type débordement de mémoire tampon sur le tas (Heap-based Buffer Overflow) a été identifiée dans LibVNCServer. Son exploitation pourrait permettre à un attaquant distant…"
+          "description": "IBM a publié des mises à jour de sécurité afin de corriger plusieurs vulnérabilités critique affectant les produits susmentionnés. Leur exploitation pourrait permettre à un attaquant d’exécuter du…"
         },
         {
-          "title": "73372312/26 - Vulnérabilité critique corrigée dans SAMBA",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-critique-corrigee-dans-samba",
+          "title": "73492412/26 - Vulnérabilités affectant TeamViewer",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-affectant-teamviewer-0",
           "date": " ",
-          "description": "Une vulnérabilité critique affectant les versions susmentionnées de Samba a  été corrigée. L'exploitation de cette vulnérabilité peut permettre à un attaquant  distant  non authentifié…"
+          "description": "TeamViewer annonce la disponibilité de mises à jour de sécurité permettant la correction  de deux vulnérabilités affectant ses produits susmentionnés. L'exploitation  de ces vulnérabilités…"
         },
         {
-          "title": "73362212/26 - Vulnérabilités dans les produits Trend Micro",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-les-produits-trend-micro",
+          "title": "73482412/26 - Vulnérabilités activement exploitées dans Movable Type",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-activement-exploitees-dans-movable-type",
           "date": " ",
-          "description": "Trend Micro a publié des mises à jour de sécurité afin de corriger plusieurs vulnérabilités affectant les produits susmentionnés. Leur exploitation pourrait permettre à un attaquant d’exécuter du code…"
+          "description": "Plusieurs vulnérabilités critiques ont été corrigées dans les produits susmentionnés de Movable Type. Les deux vulnérabilités « CVE-2026-139968 et CVE-2026-144980 » font l’objet d’une…"
         },
         {
-          "title": "73352212/26 - Vulnérabilités dans les produits Red Hat",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-les-produits-red-hat-1",
+          "title": "73472412/26 - Deux vulnérabilités zero-day activement exploitées dans Quantum CatDV…",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/deux-vulnerabilites-zero-day-activement-exploitees-dans-quantum-catdv-server",
           "date": " ",
-          "description": "Plusieurs vulnérabilités ont été identifiées dans les produits et composants Red Hat susmentionnés. Leur exploitation pourrait permettre à un attaquant d'exécuter du code arbitraire, d'élever ses…"
+          "description": "Deux vulnérabilités de type zero-day affectent Quantum CatDV Server. Ces deux vulnérabilités font l’objet d’une exploitation active. Leur exploitation pourrait permettre à un attaquant de créer des…"
         }
       ]
     }
