@@ -4,6 +4,8 @@
 
  |Title|Description|Date|
  |---|---|---|
+ |[Cisco ASA  IOS  IOS XE: denial of service via IKEv2](https://vigilance.fr/vulnerability/Cisco-ASA-IOS-IOS-XE-denial-of-service-via-IKEv2-50190)|An attacker can cause a fatal error of Cisco ASA  IOS  IOS XE, via IKEv2, in order to trigger a denial of service...|Visit link for details|
+ |[Cisco IOS XE: memory leak via TLS](https://vigilance.fr/vulnerability/Cisco-IOS-XE-memory-leak-via-TLS-50187)|An attacker can create a memory leak of Cisco IOS XE, via TLS, in order to trigger a denial of service...|Visit link for details|
  |[Apple iOS  macOS: multiple vulnerabilities dated 24/03/2026](https://vigilance.fr/vulnerability/Apple-iOS-macOS-multiple-vulnerabilities-dated-24-03-2026-50165)|An attacker can use several vulnerabilities of Apple iOS  macOS, dated 24/03/2026...|Visit link for details|
  |[nginx: multiple vulnerabilities dated 24/03/2026](https://vigilance.fr/vulnerability/nginx-multiple-vulnerabilities-dated-24-03-2026-50164)|An attacker can use several vulnerabilities of nginx, dated 24/03/2026...|Visit link for details|
  |[Mozilla Firefox  Thunderbird: multiple vulnerabilities dated 24/03/2026](https://vigilance.fr/vulnerability/Mozilla-Firefox-Thunderbird-multiple-vulnerabilities-dated-24-03-2026-50154)|An attacker can use several vulnerabilities of Mozilla Firefox  Thunderbird, dated 24/03/2026...|Visit link for details|
@@ -12,6 +14,4 @@
  |[WildFly: multiple vulnerabilities dated 23/10/2026](https://vigilance.fr/vulnerability/WildFly-multiple-vulnerabilities-dated-23-10-2026-52997)|An attacker can use several vulnerabilities of WildFly, dated 23/10/2026...|Visit link for details|
  |[Linux kernel: multiple vulnerabilities dated 23/10/2026](https://vigilance.fr/vulnerability/Linux-kernel-multiple-vulnerabilities-dated-23-10-2026-52994)|An attacker can use several vulnerabilities of the Linux kernel, dated 23/10/2026...|Visit link for details|
  |[pip: code execution via Doubly Encoded Package URLs](https://vigilance.fr/vulnerability/pip-code-execution-via-Doubly-Encoded-Package-URLs-52992)|An attacker can use a vulnerability of pip, via Doubly Encoded Package URLs, in order to run code...|Visit link for details|
- |[Python Core: file creation via tarfile.tar_filter](https://vigilance.fr/vulnerability/Python-Core-file-creation-via-tarfile-tar-filter-52991)|An attacker can bypass access restrictions of Python Core, via tarfile.tar_filter, in order to create a file...|Visit link for details|
- |[Erlang/OTP: multiple vulnerabilities dated 23/10/2026](https://vigilance.fr/vulnerability/Erlang-OTP-multiple-vulnerabilities-dated-23-10-2026-52990)|An attacker can use several vulnerabilities of Erlang/OTP, dated 23/10/2026...|Visit link for details|
  
