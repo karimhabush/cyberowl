@@ -1,204 +1,73 @@
 {
-  "generated_at": "2026-12-26T19:15:19.887229+00:00",
+  "generated_at": "2026-12-27T19:22:01.328538+00:00",
   "sources": {
-    "US-CERT": {
-      "items": [
-        {
-          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-          "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-          "date": "Dec 23, 2026",
-          "description": "Visit link for details."
-        },
-        {
-          "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-          "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-          "date": "Dec 22, 2026",
-          "description": "Visit link for details."
-        },
-        {
-          "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-          "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-          "date": "Dec 18, 2026",
-          "description": "Visit link for details."
-        },
-        {
-          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-          "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-          "date": "Dec 17, 2026",
-          "description": "Visit link for details."
-        },
-        {
-          "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
-          "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
-          "date": "Dec 16, 2026",
-          "description": "Visit link for details."
-        },
-        {
-          "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-          "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-          "date": "Dec 15, 2026",
-          "description": "Visit link for details."
-        },
-        {
-          "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
-          "link": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
-          "date": "Dec 14, 2026",
-          "description": "Visit link for details."
-        },
-        {
-          "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-          "link": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
-          "date": "Dec 11, 2026",
-          "description": "Visit link for details."
-        },
-        {
-          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-          "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-          "date": "Dec 10, 2026",
-          "description": "Visit link for details."
-        },
-        {
-          "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
-          "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
-          "date": "Dec 10, 2026",
-          "description": "Visit link for details."
-        }
-      ]
-    },
-    "CERT-FR": {
+    "IBM-X-FORCE-EXCHANGE": {
       "items": []
     },
-    "IBM-X-FORCE-EXCHANGE": {
+    "CERT-FR": {
       "items": []
     },
     "VulDB": {
       "items": [
         {
-          "title": "CVE-2026-158706  extensionsforjoomla E4J Monetico Checkout Extension 1.0 Notification Script path traversal",
-          "link": "https://vuldb.com/vuln/465624",
-          "date": "Sat, 26 Dec 2026 19:52:28 +0100",
-          "description": "A vulnerability marked as critical has been reported in extensionsforjoomla E4J Monetico Checkout Extension 1.0. This issue affects some unknown processing of the component Notification Script. The ma"
+          "title": "CVE-2026-160609  w1.fi wpa_supplicant/hostap up to 2.11 EAP-TEAP Peer src/eap_peer/eap_teap.c improper authentication (7edd350)",
+          "link": "https://vuldb.com/vuln/465927",
+          "date": "Sun, 27 Dec 2026 20:00:20 +0100",
+          "description": "A vulnerability was found in w1.fi wpa_supplicant and hostap up to 2.11. It has been declared as problematic. Affected is an unknown function of the file src/eap_peer/eap_teap.c of the component EAP-T"
         },
         {
-          "title": "CVE-2026-160333  amir20 Dozzle up to 11.5.x Webhook Dispatcher cross-site request forgery",
-          "link": "https://vuldb.com/vuln/465623",
-          "date": "Sat, 26 Dec 2026 19:08:19 +0100",
-          "description": "A vulnerability labeled as problematic has been found in amir20 Dozzle up to 11.5.x. This vulnerability affects unknown code of the component Webhook Dispatcher. Executing a manipulation can lead to c"
+          "title": "CVE-2026-137445  Apache Airflow Keycloak Provider up to 0.14.x Keycloak Auth Manager improper authorization",
+          "link": "https://vuldb.com/vuln/465926",
+          "date": "Sun, 27 Dec 2026 19:58:24 +0100",
+          "description": "A vulnerability was found in Apache Airflow Keycloak Provider up to 0.14.x. It has been classified as problematic. This impacts an unknown function of the component Keycloak Auth Manager. This manipul"
         },
         {
-          "title": "CVE-2026-156700  HikaShop Extension up to 1.0.0/6.8.5 PayPal Checkout access control",
-          "link": "https://vuldb.com/vuln/465622",
-          "date": "Sat, 26 Dec 2026 19:07:46 +0100",
-          "description": "A vulnerability identified as critical has been detected in HikaShop Extension up to 1.0.0/6.8.5. This affects an unknown part of the component PayPal Checkout. Performing a manipulation results in im"
+          "title": "CVE-2026-160589  Vim up to 9.2.1606 Cucumber filetype plugin os command injection",
+          "link": "https://vuldb.com/vuln/465925",
+          "date": "Sun, 27 Dec 2026 19:43:26 +0100",
+          "description": "A vulnerability was found in Vim up to 9.2.1606 and classified as problematic. This affects an unknown function of the component Cucumber filetype plugin. The manipulation results in os command inject"
         },
         {
-          "title": "CVE-2026-160331  Shelf-nu Shelf.nu up to 2.5.0 Asset Service authorization",
-          "link": "https://vuldb.com/vuln/465621",
-          "date": "Sat, 26 Dec 2026 19:07:39 +0100",
-          "description": "A vulnerability categorized as problematic has been discovered in Shelf-nu Shelf.nu up to 2.5.0. Affected by this issue is some unknown functionality of the component Asset Service. Such manipulation"
+          "title": "CVE-2026-160590  Vim up to 9.2.1545 Ruby filetype plugin findfile os command injection",
+          "link": "https://vuldb.com/vuln/465924",
+          "date": "Sun, 27 Dec 2026 19:27:53 +0100",
+          "description": "A vulnerability has been found in Vim and classified as problematic. The impacted element is the function findfile of the component Ruby filetype plugin. The manipulation leads to os command injection"
         },
         {
-          "title": "CVE-2026-156701  hikashop Extension 1.0.0-6.8.5 PayPal Express Payment Plugin access control",
-          "link": "https://vuldb.com/vuln/465620",
-          "date": "Sat, 26 Dec 2026 19:07:38 +0100",
-          "description": "A vulnerability was found in hikashop Extension 1.0.0-6.8.5. It has been rated as critical. Affected by this vulnerability is an unknown functionality of the component PayPal Express Payment Plugin. T"
+          "title": "CVE-2026-159679  Asgaros Forum Plugin up to 3.6.2 on WordPress cross-site request forgery",
+          "link": "https://vuldb.com/vuln/465923",
+          "date": "Sun, 27 Dec 2026 19:14:19 +0100",
+          "description": "A vulnerability, which was classified as problematic, was found in Asgaros Forum Plugin up to 3.6.2 on WordPress. The affected element is an unknown function. Executing a manipulation can lead to cros"
         },
         {
-          "title": "CVE-2026-160330  halo-dev Halo up to 2.27.1 Template spec.template path traversal",
-          "link": "https://vuldb.com/vuln/465619",
-          "date": "Sat, 26 Dec 2026 19:07:20 +0100",
-          "description": "A vulnerability was found in halo-dev Halo up to 2.27.1. It has been declared as critical. Affected is an unknown function of the component Template. The manipulation of the argument spec.template res"
+          "title": "CVE-2026-159676  WPFactory Product Filter by WBW Plugin up to 4.1.3 on WordPress cross site scripting",
+          "link": "https://vuldb.com/vuln/465922",
+          "date": "Sun, 27 Dec 2026 19:13:45 +0100",
+          "description": "A vulnerability, which was classified as problematic, has been found in WPFactory Product Filter by WBW Plugin up to 4.1.3 on WordPress. Impacted is an unknown function. Performing a manipulation resu"
         },
         {
-          "title": "CVE-2026-160332  amir20 Dozzle up to 11.5.x Host Header /api/events/stream enable-shell dns rebinding",
-          "link": "https://vuldb.com/vuln/465618",
-          "date": "Sat, 26 Dec 2026 19:06:58 +0100",
-          "description": "A vulnerability was found in amir20 Dozzle up to 11.5.x. It has been classified as critical. This impacts an unknown function of the file /api/events/stream of the component Host Header. The manipulat"
+          "title": "CVE-2026-159398  Qode Interactive Qi Blocks Plugin up to 1.5.7 on WordPress cross site scripting",
+          "link": "https://vuldb.com/vuln/465921",
+          "date": "Sun, 27 Dec 2026 19:13:41 +0100",
+          "description": "A vulnerability classified as problematic was found in Qode Interactive Qi Blocks Plugin up to 1.5.7 on WordPress. This issue affects some unknown processing. Such manipulation leads to cross site scr"
         },
         {
-          "title": "CVE-2026-160329  DjangoCRM Django-CRM up to 3.1.1 Signature Preview signature_preview special elements in template engine",
-          "link": "https://vuldb.com/vuln/465617",
-          "date": "Sat, 26 Dec 2026 19:06:40 +0100",
-          "description": "A vulnerability was found in DjangoCRM Django-CRM up to 3.1.1 and classified as problematic. This affects the function signature_preview of the component Signature Preview. Executing a manipulation ca"
+          "title": "CVE-2026-159395  Qode Interactive Qi Blocks Plugin up to 1.5.7 on WordPress cross site scripting",
+          "link": "https://vuldb.com/vuln/465920",
+          "date": "Sun, 27 Dec 2026 19:13:24 +0100",
+          "description": "A vulnerability classified as problematic has been found in Qode Interactive Qi Blocks Plugin up to 1.5.7 on WordPress. This vulnerability affects unknown code. This manipulation causes cross site scr"
         },
         {
-          "title": "CVE-2026-157922  HikaShop Extension up to 1.0.0/6.8.5 Mass Actions privileges management",
-          "link": "https://vuldb.com/vuln/465616",
-          "date": "Sat, 26 Dec 2026 19:06:22 +0100",
-          "description": "A vulnerability has been found in HikaShop Extension up to 1.0.0/6.8.5 and classified as problematic. The impacted element is an unknown function of the component Mass Actions. Performing a manipulati"
+          "title": "CVE-2026-159672  WPMU DEV Defender Security Plugin 6.5.0 on WordPress access control",
+          "link": "https://vuldb.com/vuln/465919",
+          "date": "Sun, 27 Dec 2026 19:13:21 +0100",
+          "description": "A vulnerability described as problematic has been identified in WPMU DEV Defender Security Plugin 6.5.0 on WordPress. This affects an unknown part. The manipulation results in improper access controls"
         },
         {
-          "title": "CVE-2026-156691  Joomsky JS Jobs Extension 1.0.0-1.5.9 sql injection",
-          "link": "https://vuldb.com/vuln/465615",
-          "date": "Sat, 26 Dec 2026 18:51:20 +0100",
-          "description": "A vulnerability, which was classified as critical, was found in Joomsky JS Jobs Extension 1.0.0-1.5.9. The affected element is an unknown function. Such manipulation leads to sql injection.This vuln"
-        }
-      ]
-    },
-    "ZERODAYINITIATIVE": {
-      "items": []
-    },
-    "OBS-Vigilance": {
-      "items": [
-        {
-          "title": "Microsoft .NET: privilege escalation dated 26/10/2026",
-          "link": "https://vigilance.fr/vulnerability/Microsoft-NET-privilege-escalation-dated-26-10-2026-53012",
-          "date": "Visit link for details",
-          "description": "An attacker can bypass restrictions of Microsoft .NET, dated 26/10/2026, in order to escalate his privileges..."
-        },
-        {
-          "title": "Linux kernel: multiple vulnerabilities dated 26/10/2026",
-          "link": "https://vigilance.fr/vulnerability/Linux-kernel-multiple-vulnerabilities-dated-26-10-2026-53010",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of the Linux kernel, dated 26/10/2026..."
-        },
-        {
-          "title": "Inkscape: file reading via XInclude",
-          "link": "https://vigilance.fr/vulnerability/Inkscape-file-reading-via-XInclude-53009",
-          "date": "Visit link for details",
-          "description": "An attacker can read a file of Inkscape, via XInclude, in order to obtain sensitive information..."
-        },
-        {
-          "title": "Redis: buffer overflow via PUBLISH/SPUBLISH Message",
-          "link": "https://vigilance.fr/vulnerability/Redis-buffer-overflow-via-PUBLISH-SPUBLISH-Message-53008",
-          "date": "Visit link for details",
-          "description": "An attacker can trigger a buffer overflow of Redis, via PUBLISH/SPUBLISH Message, in order to trigger a denial of service, and possibly to run code..."
-        },
-        {
-          "title": "RabbitMQ Server: five vulnerabilities dated 26/10/2026",
-          "link": "https://vigilance.fr/vulnerability/RabbitMQ-Server-five-vulnerabilities-dated-26-10-2026-53006",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of RabbitMQ Server, dated 26/10/2026..."
-        },
-        {
-          "title": "Samba: file read/write via vfs_ceph_rgw",
-          "link": "https://vigilance.fr/vulnerability/Samba-file-read-write-via-vfs-ceph-rgw-53005",
-          "date": "Visit link for details",
-          "description": "An attacker can bypass access restrictions of Samba, via vfs_ceph_rgw, in order to read or alter files..."
-        },
-        {
-          "title": "TeamPass: file write via Attachments Upload",
-          "link": "https://vigilance.fr/vulnerability/TeamPass-file-write-via-Attachments-Upload-53004",
-          "date": "Visit link for details",
-          "description": "An attacker can bypass access restrictions of TeamPass, via Attachments Upload, in order to alter files..."
-        },
-        {
-          "title": "FreeBSD: ingress filtering bypass via Ignored PF Rules",
-          "link": "https://vigilance.fr/vulnerability/FreeBSD-ingress-filtering-bypass-via-Ignored-PF-Rules-50211",
-          "date": "Visit link for details",
-          "description": "An attacker can bypass filtering rules of FreeBSD, via Ignored PF Rules, in order to send malicious data..."
-        },
-        {
-          "title": "FreeBSD: denial of service via Nvmf Driver",
-          "link": "https://vigilance.fr/vulnerability/FreeBSD-denial-of-service-via-Nvmf-Driver-50209",
-          "date": "Visit link for details",
-          "description": "An attacker can cause a fatal error of FreeBSD, via Nvmf Driver, in order to trigger a denial of service..."
-        },
-        {
-          "title": "FreeBSD: memory leak via TCP Mbuf",
-          "link": "https://vigilance.fr/vulnerability/FreeBSD-memory-leak-via-TCP-Mbuf-50208",
-          "date": "Visit link for details",
-          "description": "An attacker can create a memory leak of FreeBSD, via TCP Mbuf, in order to trigger a denial of service..."
+          "title": "CVE-2026-159323  Brainstorm Force Astra Widgets Plugin up to 1.2.18 on WordPress cross site scripting",
+          "link": "https://vuldb.com/vuln/465918",
+          "date": "Sun, 27 Dec 2026 19:12:45 +0100",
+          "description": "A vulnerability marked as problematic has been reported in Brainstorm Force Astra Widgets Plugin up to 1.2.18 on WordPress. Affected by this issue is some unknown functionality. The manipulation leads"
         }
       ]
     },
@@ -266,6 +135,137 @@
         }
       ]
     },
+    "US-CERT": {
+      "items": [
+        {
+          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "date": "Dec 23, 2026",
+          "description": "Visit link for details."
+        },
+        {
+          "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+          "date": "Dec 22, 2026",
+          "description": "Visit link for details."
+        },
+        {
+          "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+          "date": "Dec 18, 2026",
+          "description": "Visit link for details."
+        },
+        {
+          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+          "date": "Dec 17, 2026",
+          "description": "Visit link for details."
+        },
+        {
+          "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+          "date": "Dec 16, 2026",
+          "description": "Visit link for details."
+        },
+        {
+          "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+          "date": "Dec 15, 2026",
+          "description": "Visit link for details."
+        },
+        {
+          "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
+          "link": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
+          "date": "Dec 14, 2026",
+          "description": "Visit link for details."
+        },
+        {
+          "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+          "date": "Dec 11, 2026",
+          "description": "Visit link for details."
+        },
+        {
+          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "date": "Dec 10, 2026",
+          "description": "Visit link for details."
+        },
+        {
+          "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+          "date": "Dec 10, 2026",
+          "description": "Visit link for details."
+        }
+      ]
+    },
+    "ZERODAYINITIATIVE": {
+      "items": []
+    },
+    "EU-CERT": {
+      "items": [
+        {
+          "title": "2026-029: Critical Vulnerability in Keycloak",
+          "link": "https://cert.europa.eu/publications/security-advisories/2026-029/",
+          "date": "Monday, December 21, 2026 04:48:57 PM CET",
+          "description": "On 15 December 2026, RedHat published an advisory addressing a critical authentication bypass affecting Keycloak deployments configured with external identity brokering. An attacker could exploit this vulnerability to impersonate local users, including realm administrators."
+        },
+        {
+          "title": "2026-028: Critical Vulnerability in Cisco ASA and FTD",
+          "link": "https://cert.europa.eu/publications/security-advisories/2026-028/",
+          "date": "Thursday, December 17, 2026 11:31:02 AM CET",
+          "description": "On 16 December 2026, Cisco published a security advisory addressing a critical vulnerability affecting Cisco Secure Firewall Adaptive Security Appliance (ASA) and Firewall Threat Defense (FTD) software. The vulnerability could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. According to Cisco, the vulnerability was fixed in the first fixed releases that are listed in the security hardening advisory published in September 2026."
+        },
+        {
+          "title": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
+          "link": "https://cert.europa.eu/publications/security-advisories/2026-027/",
+          "date": "Thursday, December 10, 2026 11:19:17 PM CET",
+          "description": "On 10 December 2026, Citrix published a security bulletin addressing 12 vulnerabilities affecting NetScaler ADC, NetScaler Gateway and NetScaler SVM, among which 4 are critical."
+        },
+        {
+          "title": "2026-026: Critical Code Injection Vulnerability in Cisco Secure Email Gateway",
+          "link": "https://cert.europa.eu/publications/security-advisories/2026-026/",
+          "date": "Thursday, December 10, 2026 02:36:06 PM CET",
+          "description": "On 9 December 2026, Cisco published a security advisory addressing a code injection vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway. The vulnerability could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system by sending a crafted email through an affected device."
+        },
+        {
+          "title": "2026-025: Critical Vulnerability in F5 BIG-IP Access Policy Manager",
+          "link": "https://cert.europa.eu/publications/security-advisories/2026-025/",
+          "date": "Thursday, December 10, 2026 02:35:33 PM CET",
+          "description": "On 9 December 2026, F5 published a security advisory and an out-of-band security notification addressing a critical vulnerability affecting BIG-IP Access Policy Manager (APM) with a configured Virtual Desktop Infrastructure (VDI) profile. An unauthenticated remote attacker can exploit the flaw to run arbitrary code."
+        },
+        {
+          "title": "2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys",
+          "link": "https://cert.europa.eu/publications/security-advisories/2026-024/",
+          "date": "Thursday, December 10, 2026 10:05:24 PM CET",
+          "description": "On 8 December 2026, Microsoft released security updates addressing two critical vulnerabilities affecting web servers running Microsoft Internet Information Services (IIS):"
+        },
+        {
+          "title": "2026-023: Critical Zero-Day Vulnerability in Microsoft Exchange Server",
+          "link": "https://cert.europa.eu/publications/security-advisories/2026-023/",
+          "date": "Monday, December 07, 2026 03:16:17 PM CET",
+          "description": "On 6 December 2026, Microsoft published a security advisory for a vulnerability affecting Exchange Server Outlook Web Access (OWA), tracked as CVE-2026-145693, which can lead to arbitrary JavaScript being executed in the user's browser context."
+        },
+        {
+          "title": "2026-022: Critical vulnerabilities in Nginx",
+          "link": "https://cert.europa.eu/publications/security-advisories/2026-022/",
+          "date": "Wednesday, November 18, 2026 06:30:42 PM CET",
+          "description": "On 18 November 2026, F5 published an advisory addressing five vulnerabilities in NGINX that allow an unauthenticated remote attacker to execute code with the privileges of the NGINX worker process."
+        },
+        {
+          "title": "2026-021: High Severity Vulnerability in Java SE and OpenJDK",
+          "link": "https://cert.europa.eu/publications/security-advisories/2026-021/",
+          "date": "Wednesday, November 18, 2026 10:11:05 AM CET",
+          "description": "On 17 November 2026, Oracle and the OpenJDK project released fixes for CVE-2026-114938, a high severity vulnerability in OpenJDK which could lead, under certain circumstances, in unauthenticated Remote Code Execution (RCE)."
+        },
+        {
+          "title": "2026-020: Critical Vulnerabilities in Citrix NetScaler ADC and NetScaler Gateway",
+          "link": "https://cert.europa.eu/publications/security-advisories/2026-020/",
+          "date": "Thursday, November 12, 2026 06:20:53 PM CET",
+          "description": "On 12 November 2026, the Cloud Software Group published security bulletins for its Citrix products addressing 28 memory flaws in Citrix NetScaler ADC and Citrix NetScaler Gateway. One of these vulnerabilities, CVE-2026-120868, affects every deployment, including those using the default configuration. The vendor bulletin describes the impact as unpredictable behaviour and denial of service."
+        }
+      ]
+    },
     "CA-CCS": {
       "items": [
         {
@@ -330,67 +330,67 @@
         }
       ]
     },
-    "EU-CERT": {
+    "OBS-Vigilance": {
       "items": [
         {
-          "title": "2026-029: Critical Vulnerability in Keycloak",
-          "link": "https://cert.europa.eu/publications/security-advisories/2026-029/",
-          "date": "Monday, December 21, 2026 04:48:57 PM CET",
-          "description": "On 15 December 2026, RedHat published an advisory addressing a critical authentication bypass affecting Keycloak deployments configured with external identity brokering. An attacker could exploit this vulnerability to impersonate local users, including realm administrators."
+          "title": "Docker Desktop: logged sensitive information via API Keys / OAuth Access Token",
+          "link": "https://vigilance.fr/vulnerability/Docker-Desktop-logged-sensitive-information-via-API-Keys-OAuth-Access-Token-53020",
+          "date": "Visit link for details",
+          "description": "An attacker can read logs of Docker Desktop, via API Keys / OAuth Access Token, in order to obtain sensitive information..."
         },
         {
-          "title": "2026-028: Critical Vulnerability in Cisco ASA and FTD",
-          "link": "https://cert.europa.eu/publications/security-advisories/2026-028/",
-          "date": "Thursday, December 17, 2026 11:31:02 AM CET",
-          "description": "On 16 December 2026, Cisco published a security advisory addressing a critical vulnerability affecting Cisco Secure Firewall Adaptive Security Appliance (ASA) and Firewall Threat Defense (FTD) software. The vulnerability could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. According to Cisco, the vulnerability was fixed in the first fixed releases that are listed in the security hardening advisory published in September 2026."
+          "title": "Grafana: multiple vulnerabilities dated 27/10/2026",
+          "link": "https://vigilance.fr/vulnerability/Grafana-multiple-vulnerabilities-dated-27-10-2026-53019",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of Grafana, dated 27/10/2026..."
         },
         {
-          "title": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
-          "link": "https://cert.europa.eu/publications/security-advisories/2026-027/",
-          "date": "Thursday, December 10, 2026 11:19:17 PM CET",
-          "description": "On 10 December 2026, Citrix published a security bulletin addressing 12 vulnerabilities affecting NetScaler ADC, NetScaler Gateway and NetScaler SVM, among which 4 are critical."
+          "title": "OpenStack Heat: information disclosure via Referenced Software Config",
+          "link": "https://vigilance.fr/vulnerability/OpenStack-Heat-information-disclosure-via-Referenced-Software-Config-53017",
+          "date": "Visit link for details",
+          "description": "An attacker can bypass access restrictions to data of OpenStack Heat, via Referenced Software Config, in order to read sensitive information..."
         },
         {
-          "title": "2026-026: Critical Code Injection Vulnerability in Cisco Secure Email Gateway",
-          "link": "https://cert.europa.eu/publications/security-advisories/2026-026/",
-          "date": "Thursday, December 10, 2026 02:36:06 PM CET",
-          "description": "On 9 December 2026, Cisco published a security advisory addressing a code injection vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway. The vulnerability could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system by sending a crafted email through an affected device."
+          "title": "Symantec Ghost Solution Suite: information disclosure via Stored Domain Credentials",
+          "link": "https://vigilance.fr/vulnerability/Symantec-Ghost-Solution-Suite-information-disclosure-via-Stored-Domain-Credentials-53016",
+          "date": "Visit link for details",
+          "description": "An attacker can bypass access restrictions to data of Symantec Ghost Solution Suite, via Stored Domain Credentials, in order to read sensitive information..."
         },
         {
-          "title": "2026-025: Critical Vulnerability in F5 BIG-IP Access Policy Manager",
-          "link": "https://cert.europa.eu/publications/security-advisories/2026-025/",
-          "date": "Thursday, December 10, 2026 02:35:33 PM CET",
-          "description": "On 9 December 2026, F5 published a security advisory and an out-of-band security notification addressing a critical vulnerability affecting BIG-IP Access Policy Manager (APM) with a configured Virtual Desktop Infrastructure (VDI) profile. An unauthenticated remote attacker can exploit the flaw to run arbitrary code."
+          "title": "ProFTPD: memory corruption dated 27/10/2026",
+          "link": "https://vigilance.fr/vulnerability/ProFTPD-memory-corruption-dated-27-10-2026-53014",
+          "date": "Visit link for details",
+          "description": "An attacker can trigger a memory corruption of ProFTPD, dated 27/10/2026, in order to trigger a denial of service, and possibly to run code..."
         },
         {
-          "title": "2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys",
-          "link": "https://cert.europa.eu/publications/security-advisories/2026-024/",
-          "date": "Thursday, December 10, 2026 10:05:24 PM CET",
-          "description": "On 8 December 2026, Microsoft released security updates addressing two critical vulnerabilities affecting web servers running Microsoft Internet Information Services (IIS):"
+          "title": "SWUpdate: Man-in-the-Middle via swupdate_cms_verify_openssl.c",
+          "link": "https://vigilance.fr/vulnerability/SWUpdate-Man-in-the-Middle-via-swupdate-cms-verify-openssl-c-53013",
+          "date": "Visit link for details",
+          "description": "An attacker can act as a Man-in-the-Middle on SWUpdate, via swupdate_cms_verify_"
         },
         {
-          "title": "2026-023: Critical Zero-Day Vulnerability in Microsoft Exchange Server",
-          "link": "https://cert.europa.eu/publications/security-advisories/2026-023/",
-          "date": "Monday, December 07, 2026 03:16:17 PM CET",
-          "description": "On 6 December 2026, Microsoft published a security advisory for a vulnerability affecting Exchange Server Outlook Web Access (OWA), tracked as CVE-2026-145693, which can lead to arbitrary JavaScript being executed in the user's browser context."
+          "title": "Microsoft .NET: privilege escalation dated 26/10/2026",
+          "link": "https://vigilance.fr/vulnerability/Microsoft-NET-privilege-escalation-dated-26-10-2026-53012",
+          "date": "Visit link for details",
+          "description": "An attacker can bypass restrictions of Microsoft .NET, dated 26/10/2026, in order to escalate his privileges..."
         },
         {
-          "title": "2026-022: Critical vulnerabilities in Nginx",
-          "link": "https://cert.europa.eu/publications/security-advisories/2026-022/",
-          "date": "Wednesday, November 18, 2026 06:30:42 PM CET",
-          "description": "On 18 November 2026, F5 published an advisory addressing five vulnerabilities in NGINX that allow an unauthenticated remote attacker to execute code with the privileges of the NGINX worker process."
+          "title": "Linux kernel: multiple vulnerabilities dated 26/10/2026",
+          "link": "https://vigilance.fr/vulnerability/Linux-kernel-multiple-vulnerabilities-dated-26-10-2026-53010",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of the Linux kernel, dated 26/10/2026..."
         },
         {
-          "title": "2026-021: High Severity Vulnerability in Java SE and OpenJDK",
-          "link": "https://cert.europa.eu/publications/security-advisories/2026-021/",
-          "date": "Wednesday, November 18, 2026 10:11:05 AM CET",
-          "description": "On 17 November 2026, Oracle and the OpenJDK project released fixes for CVE-2026-114938, a high severity vulnerability in OpenJDK which could lead, under certain circumstances, in unauthenticated Remote Code Execution (RCE)."
+          "title": "Inkscape: file reading via XInclude",
+          "link": "https://vigilance.fr/vulnerability/Inkscape-file-reading-via-XInclude-53009",
+          "date": "Visit link for details",
+          "description": "An attacker can read a file of Inkscape, via XInclude, in order to obtain sensitive information..."
         },
         {
-          "title": "2026-020: Critical Vulnerabilities in Citrix NetScaler ADC and NetScaler Gateway",
-          "link": "https://cert.europa.eu/publications/security-advisories/2026-020/",
-          "date": "Thursday, November 12, 2026 06:20:53 PM CET",
-          "description": "On 12 November 2026, the Cloud Software Group published security bulletins for its Citrix products addressing 28 memory flaws in Citrix NetScaler ADC and Citrix NetScaler Gateway. One of these vulnerabilities, CVE-2026-120868, affects every deployment, including those using the default configuration. The vendor bulletin describes the impact as unpredictable behaviour and denial of service."
+          "title": "Redis: buffer overflow via PUBLISH/SPUBLISH Message",
+          "link": "https://vigilance.fr/vulnerability/Redis-buffer-overflow-via-PUBLISH-SPUBLISH-Message-53008",
+          "date": "Visit link for details",
+          "description": "An attacker can trigger a buffer overflow of Redis, via PUBLISH/SPUBLISH Message, in order to trigger a denial of service, and possibly to run code..."
         }
       ]
     },
