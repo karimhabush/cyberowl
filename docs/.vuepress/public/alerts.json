@@ -1,8 +1,14 @@
 {
-  "generated_at": "2026-12-29T00:01:53.212402+00:00",
+  "generated_at": "2026-12-29T21:41:45.934513+00:00",
   "sources": {
     "US-CERT": {
       "items": [
+        {
+          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "date": "Dec 29, 2026",
+          "description": "Visit link for details."
+        },
         {
           "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
           "link": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
@@ -56,146 +62,79 @@
           "link": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
           "date": "Dec 11, 2026",
           "description": "Visit link for details."
-        },
-        {
-          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-          "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-          "date": "Dec 10, 2026",
-          "description": "Visit link for details."
         }
       ]
+    },
+    "IBM-X-FORCE-EXCHANGE": {
+      "items": []
     },
     "CERT-FR": {
       "items": []
     },
-    "IBM-X-FORCE-EXCHANGE": {
+    "ZERODAYINITIATIVE": {
       "items": []
     },
     "VulDB": {
       "items": [
         {
-          "title": "CVE-2026-161320  Digital Bazaar Forge up to 1.4.4 pki.verifyCertificateChain/cert.getExtension certificate validation",
-          "link": "https://vuldb.com/vuln/466483",
-          "date": "Tue, 29 Dec 2026 00:15:17 +0100",
-          "description": "A vulnerability, which was classified as problematic, was found in Digital Bazaar Forge up to 1.4.4. Impacted is the function pki.verifyCertificateChain/cert.getExtension. The manipulation results in"
+          "title": "CVE-2026-162180  VoidZero Vite Plus up to 1.11.0 Package Manager Resolution inclusion of functionality from untrusted control sphere",
+          "link": "https://vuldb.com/vuln/467278",
+          "date": "Tue, 29 Dec 2026 22:04:25 +0100",
+          "description": "A vulnerability classified as problematic has been found in VoidZero Vite Plus up to 1.11.0. This affects an unknown function of the component Package Manager Resolution. Performing a manipulation res"
         },
         {
-          "title": "CVE-2026-161319  Digitalbazaar Forge up to 1.4.4 pki.verifyCertificateChain certificate validation",
-          "link": "https://vuldb.com/vuln/466482",
-          "date": "Tue, 29 Dec 2026 00:14:19 +0100",
-          "description": "A vulnerability, which was classified as problematic, has been found in Digitalbazaar Forge up to 1.4.4. This issue affects the function pki.verifyCertificateChain. The manipulation leads to improper"
+          "title": "CVE-2026-162193  Smackcoders WP Ultimate Exporter Plugin up to 3.1.0 on WordPress CSV Export _enclose_value csv injection",
+          "link": "https://vuldb.com/vuln/467277",
+          "date": "Tue, 29 Dec 2026 22:03:23 +0100",
+          "description": "A vulnerability described as critical has been identified in Smackcoders WP Ultimate Exporter Plugin up to 3.1.0 on WordPress. The impacted element is the function _enclose_value of the component CSV"
         },
         {
-          "title": "CVE-2026-161308  DigitalBazaar Forge up to 1.4.4 RC2 Decryption forge.rc2 input validation",
-          "link": "https://vuldb.com/vuln/466481",
-          "date": "Mon, 28 Dec 2026 23:59:20 +0100",
-          "description": "A vulnerability classified as problematic was found in DigitalBazaar Forge up to 1.4.4. This vulnerability affects unknown code of the file forge.rc2 of the component RC2 Decryption. Executing a manip"
+          "title": "CVE-2026-162203  vgmstream r2117/r2168 CRID Metadata Parser src/meta/crid.c get_sfa_header_offset infinite loop (Issue 2097)",
+          "link": "https://vuldb.com/vuln/467276",
+          "date": "Tue, 29 Dec 2026 21:56:41 +0100",
+          "description": "A vulnerability marked as problematic has been reported in vgmstream r2117/r2168. The affected element is the function get_sfa_header_offset of the file src/meta/crid.c of the component CRID Metadata"
         },
         {
-          "title": "CVE-2026-161318  Digitalbazaar Forge up to 1.4.4 pki.verifyCertificateChain certificate validation",
-          "link": "https://vuldb.com/vuln/466480",
-          "date": "Mon, 28 Dec 2026 23:58:52 +0100",
-          "description": "A vulnerability classified as problematic has been found in Digitalbazaar Forge up to 1.4.4. This affects the function pki.verifyCertificateChain. Performing a manipulation results in improper certifi"
+          "title": "CVE-2026-162202  vgmstream r2117/r2168 Caf Metadata Parser src/meta/caf.c init_vgmstream_caf infinite loop (Issue 2096)",
+          "link": "https://vuldb.com/vuln/467275",
+          "date": "Tue, 29 Dec 2026 21:56:37 +0100",
+          "description": "A vulnerability labeled as problematic has been found in vgmstream r2117/r2168. Impacted is the function init_vgmstream_caf of the file src/meta/caf.c of the component Caf Metadata Parser. The manipul"
         },
         {
-          "title": "CVE-2026-161306  DigitalBazaar Forge up to 1.4.4 RSA Key Generation locking",
-          "link": "https://vuldb.com/vuln/466479",
-          "date": "Mon, 28 Dec 2026 23:58:44 +0100",
-          "description": "A vulnerability described as problematic has been identified in DigitalBazaar Forge up to 1.4.4. Affected by this issue is the function pki.rsa.generateKeyPair/pki.rsa.createKeyPairGenerationState/pki"
+          "title": "CVE-2026-162201  vgmstream r2117/r2168 Wwise Vorbis Parser vorbis_custom_utils_wwise.c ww2ogg_generate_vorbis_setup infinite loop (Issue 2095)",
+          "link": "https://vuldb.com/vuln/467274",
+          "date": "Tue, 29 Dec 2026 21:56:33 +0100",
+          "description": "A vulnerability identified as problematic has been detected in vgmstream r2117/r2168. This issue affects the function ww2ogg_generate_vorbis_setup of the file src/coding/vorbis_custom_utils_wwise.c of"
         },
         {
-          "title": "CVE-2026-161316  DigitalBazaar Forge up to 1.4.4 AES-GCM Mode input validation",
-          "link": "https://vuldb.com/vuln/466478",
-          "date": "Mon, 28 Dec 2026 23:58:23 +0100",
-          "description": "A vulnerability marked as critical has been reported in DigitalBazaar Forge up to 1.4.4. Affected by this vulnerability is an unknown functionality of the component AES-GCM Mode. This manipulation cau"
+          "title": "CVE-2026-162200  vgmstream r2117/r2168 Wwise Vorbis Decoder vorbis_custom_utils_wwise.c ww2ogg_codebook_library_rebuild infinite loop (Issue 2094)",
+          "link": "https://vuldb.com/vuln/467273",
+          "date": "Tue, 29 Dec 2026 21:56:29 +0100",
+          "description": "A vulnerability categorized as problematic has been discovered in vgmstream r2117/r2168. This vulnerability affects the function ww2ogg_codebook_library_rebuild of the file src/coding/vorbis_custom_ut"
         },
         {
-          "title": "CVE-2026-161317  Digital Bazaar Forge up to 1.4.4 pki.verifyCertificateChain certificate validation",
-          "link": "https://vuldb.com/vuln/466477",
-          "date": "Mon, 28 Dec 2026 23:58:07 +0100",
-          "description": "A vulnerability labeled as problematic has been found in Digital Bazaar Forge up to 1.4.4. Affected is the function pki.verifyCertificateChain. The manipulation results in improper certificate validat"
+          "title": "CVE-2026-162199  vgmstream up to r2168 Wwise Vorbis parser vorbis_custom_utils_wwise.c ww2ogg_codebook_library_copy infinite loop (Issue 2093)",
+          "link": "https://vuldb.com/vuln/467272",
+          "date": "Tue, 29 Dec 2026 21:56:25 +0100",
+          "description": "A vulnerability was found in vgmstream r2023/r2055/r2083/r2117/r2168. It has been rated as problematic. This affects the function ww2ogg_codebook_library_copy of the file src/coding/vorbis_custom_util"
         },
         {
-          "title": "CVE-2026-161312  Digitalbazaar Forge up to 1.4.4 Serialization forge.form.serialize name xml injection",
-          "link": "https://vuldb.com/vuln/466476",
-          "date": "Mon, 28 Dec 2026 23:57:52 +0100",
-          "description": "A vulnerability identified as problematic has been detected in Digitalbazaar Forge up to 1.4.4. This impacts the function forge.form.serialize of the component Serialization. The manipulation of the a"
+          "title": "CVE-2026-162198  wangrongding SuperHive up to 0.9.7 Local Access Check local-access.ts isLocal authentication spoofing (Issue 42)",
+          "link": "https://vuldb.com/vuln/467271",
+          "date": "Tue, 29 Dec 2026 21:56:21 +0100",
+          "description": "A vulnerability was found in wangrongding SuperHive up to 0.9.7. It has been declared as critical. Affected by this issue is the function isLocal of the file apps/server/src/local-access.ts of the com"
         },
         {
-          "title": "CVE-2026-161315  Digital Bazaar Forge up to 1.4.4 TLS Client forge.tls connection.process input validation",
-          "link": "https://vuldb.com/vuln/466475",
-          "date": "Mon, 28 Dec 2026 23:57:41 +0100",
-          "description": "A vulnerability categorized as problematic has been discovered in Digital Bazaar Forge up to 1.4.4. This affects the function connection.process of the file forge.tls of the component TLS Client. Exec"
+          "title": "CVE-2026-162197  artokun comfyui-mcp up to 1.0.1 Panel UI-bridge WebSocket Listener ui-bridge.ts attemptListen origin validation (Issue 3090)",
+          "link": "https://vuldb.com/vuln/467270",
+          "date": "Tue, 29 Dec 2026 21:56:17 +0100",
+          "description": "A vulnerability was found in artokun comfyui-mcp up to 1.0.1. It has been classified as critical. Affected by this vulnerability is the function attemptListen of the file src/services/ui-bridge.ts of"
         },
         {
-          "title": "CVE-2026-161314  DigitalBazaar Forge up to 1.4.4 TLS Connection forge.tls process null pointer dereference",
-          "link": "https://vuldb.com/vuln/466474",
-          "date": "Mon, 28 Dec 2026 23:57:20 +0100",
-          "description": "A vulnerability was found in DigitalBazaar Forge up to 1.4.4. It has been rated as problematic. The impacted element is the function process of the file forge.tls of the component TLS Connection. Perf"
-        }
-      ]
-    },
-    "OBS-Vigilance": {
-      "items": [
-        {
-          "title": "Microsoft Edge Chromium: three vulnerabilities dated 28/10/2026",
-          "link": "https://vigilance.fr/vulnerability/Microsoft-Edge-Chromium-three-vulnerabilities-dated-28-10-2026-53037",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of Microsoft Edge Chromium, dated 28/10/2026..."
-        },
-        {
-          "title": "IBM Power System: three vulnerabilities dated 28/10/2026",
-          "link": "https://vigilance.fr/vulnerability/IBM-Power-System-three-vulnerabilities-dated-28-10-2026-53036",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of IBM Power System, dated 28/10/2026..."
-        },
-        {
-          "title": "Linux kernel: multiple vulnerabilities dated 28/10/2026",
-          "link": "https://vigilance.fr/vulnerability/Linux-kernel-multiple-vulnerabilities-dated-28-10-2026-53033",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of the Linux kernel, dated 28/10/2026..."
-        },
-        {
-          "title": "authd: file reading via Identity Providers",
-          "link": "https://vigilance.fr/vulnerability/authd-file-reading-via-Identity-Providers-53028",
-          "date": "Visit link for details",
-          "description": "An attacker can read a file of authd, via Identity Providers, in order to obtain sensitive information..."
-        },
-        {
-          "title": "IBM i: information disclosure via Host-Based Printer Subsystem",
-          "link": "https://vigilance.fr/vulnerability/IBM-i-information-disclosure-via-Host-Based-Printer-Subsystem-53027",
-          "date": "Visit link for details",
-          "description": "An attacker can bypass access restrictions to data of IBM i, via Host-Based Printer Subsystem, in order to read sensitive information..."
-        },
-        {
-          "title": "Python Core: ingress filtering bypass via Content-Length",
-          "link": "https://vigilance.fr/vulnerability/Python-Core-ingress-filtering-bypass-via-Content-Length-53026",
-          "date": "Visit link for details",
-          "description": "An attacker can bypass filtering rules of Python Core, via Content-Length, in order to send malicious data..."
-        },
-        {
-          "title": "php-mongodb: three vulnerabilities dated 27/10/2026",
-          "link": "https://vigilance.fr/vulnerability/php-mongodb-three-vulnerabilities-dated-27-10-2026-53025",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of php-mongodb, dated 27/10/2026..."
-        },
-        {
-          "title": "Docker Desktop: logged sensitive information via API Keys / OAuth Access Token",
-          "link": "https://vigilance.fr/vulnerability/Docker-Desktop-logged-sensitive-information-via-API-Keys-OAuth-Access-Token-53020",
-          "date": "Visit link for details",
-          "description": "An attacker can read logs of Docker Desktop, via API Keys / OAuth Access Token, in order to obtain sensitive information..."
-        },
-        {
-          "title": "Grafana: multiple vulnerabilities dated 27/10/2026",
-          "link": "https://vigilance.fr/vulnerability/Grafana-multiple-vulnerabilities-dated-27-10-2026-53019",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of Grafana, dated 27/10/2026..."
-        },
-        {
-          "title": "OpenStack Heat: information disclosure via Referenced Software Config",
-          "link": "https://vigilance.fr/vulnerability/OpenStack-Heat-information-disclosure-via-Referenced-Software-Config-53017",
-          "date": "Visit link for details",
-          "description": "An attacker can bypass access restrictions to data of OpenStack Heat, via Referenced Software Config, in order to read sensitive information..."
+          "title": "CVE-2026-162196  mengxi-ream read-frog up to 1.71.2 Translation Only Page Translation Mode translation-modes.ts translateTranslationOnlyRun/planInPlaceTextSwap cross site scripting (Issue 2769)",
+          "link": "https://vuldb.com/vuln/467269",
+          "date": "Tue, 29 Dec 2026 21:56:13 +0100",
+          "description": "A vulnerability was found in mengxi-ream read-frog up to 1.71.2 and classified as problematic. Affected is the function translateTranslationOnlyRun/planInPlaceTextSwap of the file src/utils/host/trans"
         }
       ]
     },
@@ -263,8 +202,133 @@
         }
       ]
     },
-    "ZERODAYINITIATIVE": {
-      "items": []
+    "OBS-Vigilance": {
+      "items": [
+        {
+          "title": "Python Core: ingress filtering bypass via socket.getaddrinfo()",
+          "link": "https://vigilance.fr/vulnerability/Python-Core-ingress-filtering-bypass-via-socket-getaddrinfo-53046",
+          "date": "Visit link for details",
+          "description": "An attacker can bypass filtering rules of Python Core, via socket.getaddrinfo()"
+        },
+        {
+          "title": "Kaspersky Endpoint Security: privilege escalation via Network Agent",
+          "link": "https://vigilance.fr/vulnerability/Kaspersky-Endpoint-Security-privilege-escalation-via-Network-Agent-53045",
+          "date": "Visit link for details",
+          "description": "An attacker can bypass restrictions of Kaspersky Endpoint Security, via Network Agent, in order to escalate his privileges..."
+        },
+        {
+          "title": "GCC: use after free via erase_if()",
+          "link": "https://vigilance.fr/vulnerability/GCC-use-after-free-via-erase-if-53561",
+          "date": "Visit link for details",
+          "description": "An attacker can force the reuse of a freed memory area of GCC, via erase_if(), in order to trigger a denial of service, and possibly to run code..."
+        },
+        {
+          "title": "libtomcrypt: information disclosure via ECDSA Signing Network-visible Timing Variation",
+          "link": "https://vigilance.fr/vulnerability/libtomcrypt-information-disclosure-via-ECDSA-Signing-Network-visible-Timing-Variation-53560",
+          "date": "Visit link for details",
+          "description": "An attacker can bypass access restrictions to data of libtomcrypt, via ECDSA Signing Network-visible Timing Variation, in order to read sensitive information..."
+        },
+        {
+          "title": "Jcodings: overload via Emacs-Mule Sequences",
+          "link": "https://vigilance.fr/vulnerability/Jcodings-overload-via-Emacs-Mule-Sequences-53558",
+          "date": "Visit link for details",
+          "description": "An attacker can trigger an overload of Jcodings, via Emacs-Mule Sequences, in order to trigger a denial of service..."
+        },
+        {
+          "title": "Microsoft Edge Chromium: three vulnerabilities dated 28/10/2026",
+          "link": "https://vigilance.fr/vulnerability/Microsoft-Edge-Chromium-three-vulnerabilities-dated-28-10-2026-53037",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of Microsoft Edge Chromium, dated 28/10/2026..."
+        },
+        {
+          "title": "IBM Power System: three vulnerabilities dated 28/10/2026",
+          "link": "https://vigilance.fr/vulnerability/IBM-Power-System-three-vulnerabilities-dated-28-10-2026-53036",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of IBM Power System, dated 28/10/2026..."
+        },
+        {
+          "title": "Linux kernel: multiple vulnerabilities dated 28/10/2026",
+          "link": "https://vigilance.fr/vulnerability/Linux-kernel-multiple-vulnerabilities-dated-28-10-2026-53033",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of the Linux kernel, dated 28/10/2026..."
+        },
+        {
+          "title": "authd: file reading via Identity Providers",
+          "link": "https://vigilance.fr/vulnerability/authd-file-reading-via-Identity-Providers-53028",
+          "date": "Visit link for details",
+          "description": "An attacker can read a file of authd, via Identity Providers, in order to obtain sensitive information..."
+        },
+        {
+          "title": "IBM i: information disclosure via Host-Based Printer Subsystem",
+          "link": "https://vigilance.fr/vulnerability/IBM-i-information-disclosure-via-Host-Based-Printer-Subsystem-53027",
+          "date": "Visit link for details",
+          "description": "An attacker can bypass access restrictions to data of IBM i, via Host-Based Printer Subsystem, in order to read sensitive information..."
+        }
+      ]
+    },
+    "CA-CCS": {
+      "items": [
+        {
+          "title": "[Control systems] Hitachi security advisory (AV26-1307)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/control-systems-hitachi-security-advisory-av26-1307",
+          "date": "2026-12-29",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "Dell security advisory (AV26-1306)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1306",
+          "date": "2026-12-29",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "PaperCut security advisory (AV26-1305)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
+          "date": "2026-12-29",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "IBM security advisory (AV26-1304)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/ibm-security-advisory-av26-1304",
+          "date": "2026-12-29",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "SonicWall security advisory (AV26-1289) – Update 1",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1289",
+          "date": "2026-12-29",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "Grafana security advisory (AV26-1303)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1303",
+          "date": "2026-12-24",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "Tanium security advisory (AV26-1302)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/tanium-security-advisory-av26-1302",
+          "date": "2026-12-24",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "MongoDB security advisory (AV26-1301)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1301",
+          "date": "2026-12-23",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "Adobe security advisory (AV26-1300)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1300",
+          "date": "2026-12-23",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "PHP Group security advisory (AV26-1299)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/php-group-security-advisory-av26-1299",
+          "date": "2026-12-23",
+          "description": "Visit link for details"
+        }
+      ]
     },
     "EU-CERT": {
       "items": [
@@ -330,131 +394,67 @@
         }
       ]
     },
-    "CA-CCS": {
-      "items": [
-        {
-          "title": "Grafana security advisory (AV26-1303)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1303",
-          "date": "2026-12-24",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "Tanium security advisory (AV26-1302)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/tanium-security-advisory-av26-1302",
-          "date": "2026-12-24",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "MongoDB security advisory (AV26-1301)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1301",
-          "date": "2026-12-23",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "Adobe security advisory (AV26-1300)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1300",
-          "date": "2026-12-23",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "PHP Group security advisory (AV26-1299)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/php-group-security-advisory-av26-1299",
-          "date": "2026-12-23",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "HPE security advisory (AV26-1298)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/hpe-security-advisory-av26-1298",
-          "date": "2026-12-23",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "TeamViewer security advisory (AV26-1297)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/teamviewer-security-advisory-av26-1297",
-          "date": "2026-12-23",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "Webmin security advisory (AV26-1296)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/webmin-security-advisory-av26-1296",
-          "date": "2026-12-22",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "ServiceNow security advisory (AV26-1285) – Update 1",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285",
-          "date": "2026-12-22",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "Apple security advisory (AV26-1294) - Update 1",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/apple-security-advisory-av26-1294",
-          "date": "2026-12-22",
-          "description": "Visit link for details"
-        }
-      ]
-    },
     "MA-CERT": {
       "items": [
         {
-          "title": "73712812/26 - Vulnérabilités critiques dans RSA Authentication Manager",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-dans-rsa-authentication-manager",
+          "title": "73802912/26 - Vulnérabilités affectant des produits F5",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-affectant-des-produits-f5-6",
           "date": " ",
-          "description": "Deux vulnérabilités critiques ont été identifiées dans RSA Authentication Manager. Leur exploitation pourrait permettre à un attaquant distant non authentifié d'exécuter du code arbitraire et de…"
+          "description": "F5 Networks annonce la correction de trois  vulnérabilités affectant ses produits susmentionnés. La preuve du concept  de deux de ces vulnérabilités est publique. Un attaquant peut exploiter…"
         },
         {
-          "title": "73702812/26 - Vulnérabilité critique dans Cacti",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-critique-dans-cacti",
+          "title": "73822912/26 - Vulnérabilités critique dans PaperCut NG/MF",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critique-dans-papercut-ngmf",
           "date": " ",
-          "description": "Une vulnérabilité critique de type contournement de l’authentification a été identifiée dans Cacti. Son exploitation pourrait permettre à un attaquant distant non authentifié de créer des comptes…"
+          "description": "PaperCut a publié des mises à jour de sécurité afin de corriger plusieurs vulnérabilités affectant les versions susmentionnées de PaperCut NG/MF et ayant fait l’objet du bulletin de sécurité «…"
         },
         {
-          "title": "73692812/26 - Vulnérabilité critiques dans MySqlConnector",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-critiques-dans-mysqlconnector",
+          "title": "73812912/26 - Vulnérabilités critiques dans HaloPSA (Halo2Shell)",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-dans-halopsa-halo2shell",
           "date": " ",
-          "description": "Une vulnérabilité critique de type validation incorrecte des certificats TLS a été identifiée dans MySqlConnector. Son exploitation pourrait permettre à un attaquant de mener une attaque de type homme…"
+          "description": "Une vulnérabilité critique de type contournement de l’authentification, baptisée « Halo2Shell », a été identifiée dans HaloPSA. Son exploitation pourrait permettre à un attaquant distant non…"
         },
         {
-          "title": "73682512/26 - Vulnérabilité critique d’exécution de code à distance affectant Adminer",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-critique-dexecution-de-code-distance-affectant-adminer",
+          "title": "73792912/26 - Vulnérabilités dans Velociraptor",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-velociraptor",
           "date": " ",
-          "description": "Une vulnérabilité critique d'exécution de code à distance (RCE) a été identifiée dans Adminer, un outil d'administration de bases de données accessible via une interface web.Cette…"
+          "description": "Plusieurs vulnérabilités ont été identifiées dans Velociraptor. Leur exploitation pourrait permettre à un attaquant de contourner les mécanismes d’authentification et de contrôle d’accès, d’élever ses…"
         },
         {
-          "title": "73662512/26 - Vulnérabilité Critique affectant facileManager",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-critique-affectant-facilemanager",
+          "title": "73782912/26 - Vulnérabilités affectant Nginx UI",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-affectant-nginx-ui",
           "date": " ",
-          "description": "Une vulnérabilité critique de type injection SQL a été identifiée dans facileManager. Son exploitation pourrait permettre à un attaquant distant non authentifié d’accéder à des informations sensibles,…"
+          "description": "Deux vulnérabilités ont été identifiées dans Nginx UI. Leur exploitation pourrait permettre à un attaquant authentifié de contourner les mécanismes de contrôle d’accès, d’accéder à des ressources…"
         },
         {
-          "title": "73652512/26 - Vulnérabilités critiques dans Certimate",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-dans-certimate",
+          "title": "73772912/26 - Vulnérabilité dans OpenSSH",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-dans-openssh-0",
           "date": " ",
-          "description": "Deux vulnérabilités critiques ont été identifiées dans Certimate. Leur exploitation pourrait permettre à un attaquant distant de réaliser des attaques de type homme du milieu (MITM), d’usurper…"
+          "description": "Une vulnérabilité liée à une vérification insuffisante des autorisations Kerberos 5 a été identifiée dans OpenSSH (sshd). Son exploitation pourrait permettre à un attaquant authentifié d’usurper…"
         },
         {
-          "title": "73642512/26 - Vulnérabilités dans les produits Red Hat",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-les-produits-red-hat-3",
+          "title": "73762912/26 - Vulnérabilité dans APache perl",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-dans-apache-perl",
           "date": " ",
-          "description": "Plusieurs vulnérabilités ont été identifiées dans les produits Red Hat susmentionnés. Leur exploitation pourrait permettre à un attaquant d’élever ses privilèges, de contourner les mécanismes…"
+          "description": "Une vulnérabilité a été identifiée dans le module Apache2::Status d’Apache Perl. Son exploitation pourrait permettre à un attaquant d’exécuter du code Perl arbitraire sur le système affecté."
         },
         {
-          "title": "73632512/26 - Vulnérabilités dans Argo CD",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-argo-cd",
+          "title": "73752912/26 - Vulnérabilité critique dans Wing FTP Server",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-critique-dans-wing-ftp-server",
           "date": " ",
-          "description": "Argo CD a publié des mises à jour de sécurité afin de corriger plusieurs vulnérabilités affectant les versions susmentionnées. Leur exploitation pourrait permettre à un attaquant d’exécuter des…"
+          "description": "Une vulnérabilité critique de type injection de code (CWE-94) a été identifiée dans Wing FTP Server. Son exploitation pourrait permettre à un attaquant authentifié disposant de faibles privilèges…"
         },
         {
-          "title": "73622512/26 - Vulnérabilités critiques dans les produits Dell",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-dans-les-produits-dell",
+          "title": "73742912/26 - Vulnérabilité critique activement exploitée affectant Citrix Endpoint…",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-critique-activement-exploitee-affectant-citrix-endpoint-management",
           "date": " ",
-          "description": "Dell a publié des mises à jour de sécurité afin de corriger plusieurs vulnérabilités critiques affectant ses produits susmentionnés. Leur exploitation pourrait permettre à un attaquant d’exécuter du…"
+          "description": "Citrix annonce la correction d’une vulnérabilité critique affectant les versions susmentionnées de son produit « Endpoint Management  - XenMobile Server ». Cette vulnérabilité est…"
         },
         {
-          "title": "73612512/26 - Vulnérabilités Critique dans Convex Auth",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critique-dans-convex-auth",
+          "title": "73732812/26 - Vulnérabilités dans Vim",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-vim",
           "date": " ",
-          "description": "Plusieurs vulnérabilités critiques ont été identifiées dans Convex Auth. Leur exploitation pourrait permettre à un attaquant distant non authentifié de contourner les mécanismes d’authentification et…"
+          "description": "Plusieurs vulnérabilités ont été identifiées dans l’éditeur de texte Vim. Leur exploitation pourrait permettre à un attaquant de contourner les mécanismes de sécurité et d’exécuter du code ou des…"
         }
       ]
     }
