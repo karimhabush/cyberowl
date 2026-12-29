@@ -1,73 +1,201 @@
 {
-  "generated_at": "2026-12-27T19:22:01.328538+00:00",
+  "generated_at": "2026-12-29T00:01:53.212402+00:00",
   "sources": {
-    "IBM-X-FORCE-EXCHANGE": {
-      "items": []
+    "US-CERT": {
+      "items": [
+        {
+          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+          "date": "Dec 28, 2026",
+          "description": "Visit link for details."
+        },
+        {
+          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "date": "Dec 23, 2026",
+          "description": "Visit link for details."
+        },
+        {
+          "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+          "date": "Dec 22, 2026",
+          "description": "Visit link for details."
+        },
+        {
+          "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+          "date": "Dec 18, 2026",
+          "description": "Visit link for details."
+        },
+        {
+          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+          "date": "Dec 17, 2026",
+          "description": "Visit link for details."
+        },
+        {
+          "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+          "date": "Dec 16, 2026",
+          "description": "Visit link for details."
+        },
+        {
+          "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+          "date": "Dec 15, 2026",
+          "description": "Visit link for details."
+        },
+        {
+          "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
+          "link": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
+          "date": "Dec 14, 2026",
+          "description": "Visit link for details."
+        },
+        {
+          "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+          "date": "Dec 11, 2026",
+          "description": "Visit link for details."
+        },
+        {
+          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "date": "Dec 10, 2026",
+          "description": "Visit link for details."
+        }
+      ]
     },
     "CERT-FR": {
+      "items": []
+    },
+    "IBM-X-FORCE-EXCHANGE": {
       "items": []
     },
     "VulDB": {
       "items": [
         {
-          "title": "CVE-2026-160609  w1.fi wpa_supplicant/hostap up to 2.11 EAP-TEAP Peer src/eap_peer/eap_teap.c improper authentication (7edd350)",
-          "link": "https://vuldb.com/vuln/465927",
-          "date": "Sun, 27 Dec 2026 20:00:20 +0100",
-          "description": "A vulnerability was found in w1.fi wpa_supplicant and hostap up to 2.11. It has been declared as problematic. Affected is an unknown function of the file src/eap_peer/eap_teap.c of the component EAP-T"
+          "title": "CVE-2026-161320  Digital Bazaar Forge up to 1.4.4 pki.verifyCertificateChain/cert.getExtension certificate validation",
+          "link": "https://vuldb.com/vuln/466483",
+          "date": "Tue, 29 Dec 2026 00:15:17 +0100",
+          "description": "A vulnerability, which was classified as problematic, was found in Digital Bazaar Forge up to 1.4.4. Impacted is the function pki.verifyCertificateChain/cert.getExtension. The manipulation results in"
         },
         {
-          "title": "CVE-2026-137445  Apache Airflow Keycloak Provider up to 0.14.x Keycloak Auth Manager improper authorization",
-          "link": "https://vuldb.com/vuln/465926",
-          "date": "Sun, 27 Dec 2026 19:58:24 +0100",
-          "description": "A vulnerability was found in Apache Airflow Keycloak Provider up to 0.14.x. It has been classified as problematic. This impacts an unknown function of the component Keycloak Auth Manager. This manipul"
+          "title": "CVE-2026-161319  Digitalbazaar Forge up to 1.4.4 pki.verifyCertificateChain certificate validation",
+          "link": "https://vuldb.com/vuln/466482",
+          "date": "Tue, 29 Dec 2026 00:14:19 +0100",
+          "description": "A vulnerability, which was classified as problematic, has been found in Digitalbazaar Forge up to 1.4.4. This issue affects the function pki.verifyCertificateChain. The manipulation leads to improper"
         },
         {
-          "title": "CVE-2026-160589  Vim up to 9.2.1606 Cucumber filetype plugin os command injection",
-          "link": "https://vuldb.com/vuln/465925",
-          "date": "Sun, 27 Dec 2026 19:43:26 +0100",
-          "description": "A vulnerability was found in Vim up to 9.2.1606 and classified as problematic. This affects an unknown function of the component Cucumber filetype plugin. The manipulation results in os command inject"
+          "title": "CVE-2026-161308  DigitalBazaar Forge up to 1.4.4 RC2 Decryption forge.rc2 input validation",
+          "link": "https://vuldb.com/vuln/466481",
+          "date": "Mon, 28 Dec 2026 23:59:20 +0100",
+          "description": "A vulnerability classified as problematic was found in DigitalBazaar Forge up to 1.4.4. This vulnerability affects unknown code of the file forge.rc2 of the component RC2 Decryption. Executing a manip"
         },
         {
-          "title": "CVE-2026-160590  Vim up to 9.2.1545 Ruby filetype plugin findfile os command injection",
-          "link": "https://vuldb.com/vuln/465924",
-          "date": "Sun, 27 Dec 2026 19:27:53 +0100",
-          "description": "A vulnerability has been found in Vim and classified as problematic. The impacted element is the function findfile of the component Ruby filetype plugin. The manipulation leads to os command injection"
+          "title": "CVE-2026-161318  Digitalbazaar Forge up to 1.4.4 pki.verifyCertificateChain certificate validation",
+          "link": "https://vuldb.com/vuln/466480",
+          "date": "Mon, 28 Dec 2026 23:58:52 +0100",
+          "description": "A vulnerability classified as problematic has been found in Digitalbazaar Forge up to 1.4.4. This affects the function pki.verifyCertificateChain. Performing a manipulation results in improper certifi"
         },
         {
-          "title": "CVE-2026-159679  Asgaros Forum Plugin up to 3.6.2 on WordPress cross-site request forgery",
-          "link": "https://vuldb.com/vuln/465923",
-          "date": "Sun, 27 Dec 2026 19:14:19 +0100",
-          "description": "A vulnerability, which was classified as problematic, was found in Asgaros Forum Plugin up to 3.6.2 on WordPress. The affected element is an unknown function. Executing a manipulation can lead to cros"
+          "title": "CVE-2026-161306  DigitalBazaar Forge up to 1.4.4 RSA Key Generation locking",
+          "link": "https://vuldb.com/vuln/466479",
+          "date": "Mon, 28 Dec 2026 23:58:44 +0100",
+          "description": "A vulnerability described as problematic has been identified in DigitalBazaar Forge up to 1.4.4. Affected by this issue is the function pki.rsa.generateKeyPair/pki.rsa.createKeyPairGenerationState/pki"
         },
         {
-          "title": "CVE-2026-159676  WPFactory Product Filter by WBW Plugin up to 4.1.3 on WordPress cross site scripting",
-          "link": "https://vuldb.com/vuln/465922",
-          "date": "Sun, 27 Dec 2026 19:13:45 +0100",
-          "description": "A vulnerability, which was classified as problematic, has been found in WPFactory Product Filter by WBW Plugin up to 4.1.3 on WordPress. Impacted is an unknown function. Performing a manipulation resu"
+          "title": "CVE-2026-161316  DigitalBazaar Forge up to 1.4.4 AES-GCM Mode input validation",
+          "link": "https://vuldb.com/vuln/466478",
+          "date": "Mon, 28 Dec 2026 23:58:23 +0100",
+          "description": "A vulnerability marked as critical has been reported in DigitalBazaar Forge up to 1.4.4. Affected by this vulnerability is an unknown functionality of the component AES-GCM Mode. This manipulation cau"
         },
         {
-          "title": "CVE-2026-159398  Qode Interactive Qi Blocks Plugin up to 1.5.7 on WordPress cross site scripting",
-          "link": "https://vuldb.com/vuln/465921",
-          "date": "Sun, 27 Dec 2026 19:13:41 +0100",
-          "description": "A vulnerability classified as problematic was found in Qode Interactive Qi Blocks Plugin up to 1.5.7 on WordPress. This issue affects some unknown processing. Such manipulation leads to cross site scr"
+          "title": "CVE-2026-161317  Digital Bazaar Forge up to 1.4.4 pki.verifyCertificateChain certificate validation",
+          "link": "https://vuldb.com/vuln/466477",
+          "date": "Mon, 28 Dec 2026 23:58:07 +0100",
+          "description": "A vulnerability labeled as problematic has been found in Digital Bazaar Forge up to 1.4.4. Affected is the function pki.verifyCertificateChain. The manipulation results in improper certificate validat"
         },
         {
-          "title": "CVE-2026-159395  Qode Interactive Qi Blocks Plugin up to 1.5.7 on WordPress cross site scripting",
-          "link": "https://vuldb.com/vuln/465920",
-          "date": "Sun, 27 Dec 2026 19:13:24 +0100",
-          "description": "A vulnerability classified as problematic has been found in Qode Interactive Qi Blocks Plugin up to 1.5.7 on WordPress. This vulnerability affects unknown code. This manipulation causes cross site scr"
+          "title": "CVE-2026-161312  Digitalbazaar Forge up to 1.4.4 Serialization forge.form.serialize name xml injection",
+          "link": "https://vuldb.com/vuln/466476",
+          "date": "Mon, 28 Dec 2026 23:57:52 +0100",
+          "description": "A vulnerability identified as problematic has been detected in Digitalbazaar Forge up to 1.4.4. This impacts the function forge.form.serialize of the component Serialization. The manipulation of the a"
         },
         {
-          "title": "CVE-2026-159672  WPMU DEV Defender Security Plugin 6.5.0 on WordPress access control",
-          "link": "https://vuldb.com/vuln/465919",
-          "date": "Sun, 27 Dec 2026 19:13:21 +0100",
-          "description": "A vulnerability described as problematic has been identified in WPMU DEV Defender Security Plugin 6.5.0 on WordPress. This affects an unknown part. The manipulation results in improper access controls"
+          "title": "CVE-2026-161315  Digital Bazaar Forge up to 1.4.4 TLS Client forge.tls connection.process input validation",
+          "link": "https://vuldb.com/vuln/466475",
+          "date": "Mon, 28 Dec 2026 23:57:41 +0100",
+          "description": "A vulnerability categorized as problematic has been discovered in Digital Bazaar Forge up to 1.4.4. This affects the function connection.process of the file forge.tls of the component TLS Client. Exec"
         },
         {
-          "title": "CVE-2026-159323  Brainstorm Force Astra Widgets Plugin up to 1.2.18 on WordPress cross site scripting",
-          "link": "https://vuldb.com/vuln/465918",
-          "date": "Sun, 27 Dec 2026 19:12:45 +0100",
-          "description": "A vulnerability marked as problematic has been reported in Brainstorm Force Astra Widgets Plugin up to 1.2.18 on WordPress. Affected by this issue is some unknown functionality. The manipulation leads"
+          "title": "CVE-2026-161314  DigitalBazaar Forge up to 1.4.4 TLS Connection forge.tls process null pointer dereference",
+          "link": "https://vuldb.com/vuln/466474",
+          "date": "Mon, 28 Dec 2026 23:57:20 +0100",
+          "description": "A vulnerability was found in DigitalBazaar Forge up to 1.4.4. It has been rated as problematic. The impacted element is the function process of the file forge.tls of the component TLS Connection. Perf"
+        }
+      ]
+    },
+    "OBS-Vigilance": {
+      "items": [
+        {
+          "title": "Microsoft Edge Chromium: three vulnerabilities dated 28/10/2026",
+          "link": "https://vigilance.fr/vulnerability/Microsoft-Edge-Chromium-three-vulnerabilities-dated-28-10-2026-53037",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of Microsoft Edge Chromium, dated 28/10/2026..."
+        },
+        {
+          "title": "IBM Power System: three vulnerabilities dated 28/10/2026",
+          "link": "https://vigilance.fr/vulnerability/IBM-Power-System-three-vulnerabilities-dated-28-10-2026-53036",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of IBM Power System, dated 28/10/2026..."
+        },
+        {
+          "title": "Linux kernel: multiple vulnerabilities dated 28/10/2026",
+          "link": "https://vigilance.fr/vulnerability/Linux-kernel-multiple-vulnerabilities-dated-28-10-2026-53033",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of the Linux kernel, dated 28/10/2026..."
+        },
+        {
+          "title": "authd: file reading via Identity Providers",
+          "link": "https://vigilance.fr/vulnerability/authd-file-reading-via-Identity-Providers-53028",
+          "date": "Visit link for details",
+          "description": "An attacker can read a file of authd, via Identity Providers, in order to obtain sensitive information..."
+        },
+        {
+          "title": "IBM i: information disclosure via Host-Based Printer Subsystem",
+          "link": "https://vigilance.fr/vulnerability/IBM-i-information-disclosure-via-Host-Based-Printer-Subsystem-53027",
+          "date": "Visit link for details",
+          "description": "An attacker can bypass access restrictions to data of IBM i, via Host-Based Printer Subsystem, in order to read sensitive information..."
+        },
+        {
+          "title": "Python Core: ingress filtering bypass via Content-Length",
+          "link": "https://vigilance.fr/vulnerability/Python-Core-ingress-filtering-bypass-via-Content-Length-53026",
+          "date": "Visit link for details",
+          "description": "An attacker can bypass filtering rules of Python Core, via Content-Length, in order to send malicious data..."
+        },
+        {
+          "title": "php-mongodb: three vulnerabilities dated 27/10/2026",
+          "link": "https://vigilance.fr/vulnerability/php-mongodb-three-vulnerabilities-dated-27-10-2026-53025",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of php-mongodb, dated 27/10/2026..."
+        },
+        {
+          "title": "Docker Desktop: logged sensitive information via API Keys / OAuth Access Token",
+          "link": "https://vigilance.fr/vulnerability/Docker-Desktop-logged-sensitive-information-via-API-Keys-OAuth-Access-Token-53020",
+          "date": "Visit link for details",
+          "description": "An attacker can read logs of Docker Desktop, via API Keys / OAuth Access Token, in order to obtain sensitive information..."
+        },
+        {
+          "title": "Grafana: multiple vulnerabilities dated 27/10/2026",
+          "link": "https://vigilance.fr/vulnerability/Grafana-multiple-vulnerabilities-dated-27-10-2026-53019",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of Grafana, dated 27/10/2026..."
+        },
+        {
+          "title": "OpenStack Heat: information disclosure via Referenced Software Config",
+          "link": "https://vigilance.fr/vulnerability/OpenStack-Heat-information-disclosure-via-Referenced-Software-Config-53017",
+          "date": "Visit link for details",
+          "description": "An attacker can bypass access restrictions to data of OpenStack Heat, via Referenced Software Config, in order to read sensitive information..."
         }
       ]
     },
@@ -132,70 +260,6 @@
           "link": "https://www.hkcert.org/security-bulletin/microsoft-edge-multiple-vulnerabilities_20261221",
           "date": "Release Date: 21 Dec 2026 ",
           "description": "Multiple vulnerabilities were identified in Microsoft Edge. A remote attacker could exploit some of these vulnerabilities to trigger cross-site scripting, denial of service condition, elevation of privilege, security restriction bypass, sensitive information disclosure, remote code execution, data manipulation and spoofing on..."
-        }
-      ]
-    },
-    "US-CERT": {
-      "items": [
-        {
-          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-          "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-          "date": "Dec 23, 2026",
-          "description": "Visit link for details."
-        },
-        {
-          "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-          "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-          "date": "Dec 22, 2026",
-          "description": "Visit link for details."
-        },
-        {
-          "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-          "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-          "date": "Dec 18, 2026",
-          "description": "Visit link for details."
-        },
-        {
-          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-          "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-          "date": "Dec 17, 2026",
-          "description": "Visit link for details."
-        },
-        {
-          "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
-          "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
-          "date": "Dec 16, 2026",
-          "description": "Visit link for details."
-        },
-        {
-          "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-          "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-          "date": "Dec 15, 2026",
-          "description": "Visit link for details."
-        },
-        {
-          "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
-          "link": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
-          "date": "Dec 14, 2026",
-          "description": "Visit link for details."
-        },
-        {
-          "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-          "link": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
-          "date": "Dec 11, 2026",
-          "description": "Visit link for details."
-        },
-        {
-          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-          "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-          "date": "Dec 10, 2026",
-          "description": "Visit link for details."
-        },
-        {
-          "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
-          "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
-          "date": "Dec 10, 2026",
-          "description": "Visit link for details."
         }
       ]
     },
@@ -330,72 +394,26 @@
         }
       ]
     },
-    "OBS-Vigilance": {
-      "items": [
-        {
-          "title": "Docker Desktop: logged sensitive information via API Keys / OAuth Access Token",
-          "link": "https://vigilance.fr/vulnerability/Docker-Desktop-logged-sensitive-information-via-API-Keys-OAuth-Access-Token-53020",
-          "date": "Visit link for details",
-          "description": "An attacker can read logs of Docker Desktop, via API Keys / OAuth Access Token, in order to obtain sensitive information..."
-        },
-        {
-          "title": "Grafana: multiple vulnerabilities dated 27/10/2026",
-          "link": "https://vigilance.fr/vulnerability/Grafana-multiple-vulnerabilities-dated-27-10-2026-53019",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of Grafana, dated 27/10/2026..."
-        },
-        {
-          "title": "OpenStack Heat: information disclosure via Referenced Software Config",
-          "link": "https://vigilance.fr/vulnerability/OpenStack-Heat-information-disclosure-via-Referenced-Software-Config-53017",
-          "date": "Visit link for details",
-          "description": "An attacker can bypass access restrictions to data of OpenStack Heat, via Referenced Software Config, in order to read sensitive information..."
-        },
-        {
-          "title": "Symantec Ghost Solution Suite: information disclosure via Stored Domain Credentials",
-          "link": "https://vigilance.fr/vulnerability/Symantec-Ghost-Solution-Suite-information-disclosure-via-Stored-Domain-Credentials-53016",
-          "date": "Visit link for details",
-          "description": "An attacker can bypass access restrictions to data of Symantec Ghost Solution Suite, via Stored Domain Credentials, in order to read sensitive information..."
-        },
-        {
-          "title": "ProFTPD: memory corruption dated 27/10/2026",
-          "link": "https://vigilance.fr/vulnerability/ProFTPD-memory-corruption-dated-27-10-2026-53014",
-          "date": "Visit link for details",
-          "description": "An attacker can trigger a memory corruption of ProFTPD, dated 27/10/2026, in order to trigger a denial of service, and possibly to run code..."
-        },
-        {
-          "title": "SWUpdate: Man-in-the-Middle via swupdate_cms_verify_openssl.c",
-          "link": "https://vigilance.fr/vulnerability/SWUpdate-Man-in-the-Middle-via-swupdate-cms-verify-openssl-c-53013",
-          "date": "Visit link for details",
-          "description": "An attacker can act as a Man-in-the-Middle on SWUpdate, via swupdate_cms_verify_"
-        },
-        {
-          "title": "Microsoft .NET: privilege escalation dated 26/10/2026",
-          "link": "https://vigilance.fr/vulnerability/Microsoft-NET-privilege-escalation-dated-26-10-2026-53012",
-          "date": "Visit link for details",
-          "description": "An attacker can bypass restrictions of Microsoft .NET, dated 26/10/2026, in order to escalate his privileges..."
-        },
-        {
-          "title": "Linux kernel: multiple vulnerabilities dated 26/10/2026",
-          "link": "https://vigilance.fr/vulnerability/Linux-kernel-multiple-vulnerabilities-dated-26-10-2026-53010",
-          "date": "Visit link for details",
-          "description": "An attacker can use several vulnerabilities of the Linux kernel, dated 26/10/2026..."
-        },
-        {
-          "title": "Inkscape: file reading via XInclude",
-          "link": "https://vigilance.fr/vulnerability/Inkscape-file-reading-via-XInclude-53009",
-          "date": "Visit link for details",
-          "description": "An attacker can read a file of Inkscape, via XInclude, in order to obtain sensitive information..."
-        },
-        {
-          "title": "Redis: buffer overflow via PUBLISH/SPUBLISH Message",
-          "link": "https://vigilance.fr/vulnerability/Redis-buffer-overflow-via-PUBLISH-SPUBLISH-Message-53008",
-          "date": "Visit link for details",
-          "description": "An attacker can trigger a buffer overflow of Redis, via PUBLISH/SPUBLISH Message, in order to trigger a denial of service, and possibly to run code..."
-        }
-      ]
-    },
     "MA-CERT": {
       "items": [
+        {
+          "title": "73712812/26 - Vulnérabilités critiques dans RSA Authentication Manager",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-dans-rsa-authentication-manager",
+          "date": " ",
+          "description": "Deux vulnérabilités critiques ont été identifiées dans RSA Authentication Manager. Leur exploitation pourrait permettre à un attaquant distant non authentifié d'exécuter du code arbitraire et de…"
+        },
+        {
+          "title": "73702812/26 - Vulnérabilité critique dans Cacti",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-critique-dans-cacti",
+          "date": " ",
+          "description": "Une vulnérabilité critique de type contournement de l’authentification a été identifiée dans Cacti. Son exploitation pourrait permettre à un attaquant distant non authentifié de créer des comptes…"
+        },
+        {
+          "title": "73692812/26 - Vulnérabilité critiques dans MySqlConnector",
+          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-critiques-dans-mysqlconnector",
+          "date": " ",
+          "description": "Une vulnérabilité critique de type validation incorrecte des certificats TLS a été identifiée dans MySqlConnector. Son exploitation pourrait permettre à un attaquant de mener une attaque de type homme…"
+        },
         {
           "title": "73682512/26 - Vulnérabilité critique d’exécution de code à distance affectant Adminer",
           "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-critique-dexecution-de-code-distance-affectant-adminer",
@@ -437,24 +455,6 @@
           "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critique-dans-convex-auth",
           "date": " ",
           "description": "Plusieurs vulnérabilités critiques ont été identifiées dans Convex Auth. Leur exploitation pourrait permettre à un attaquant distant non authentifié de contourner les mécanismes d’authentification et…"
-        },
-        {
-          "title": "73592512/26 - Vulnérabilités dans des extensions Joomla",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-des-extensions-joomla-3",
-          "date": " ",
-          "description": "Plusieurs vulnérabilités ont été identifiées dans les extensions Joomla concernées. Leur exploitation pourrait permettre à un attaquant d’exécuter du code ou des commandes arbitraires à distance,…"
-        },
-        {
-          "title": "73582512/26 - Vulnérabilités affectant plusieurs plugins WordPress",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-affectant-plusieurs-plugins-wordpress-1",
-          "date": " ",
-          "description": "Plusieurs vulnérabilités ont été identifiées dans les plugins et thèmes WordPress susmentionnés. Leur exploitation pourrait permettre à un attaquant d’effectuer des injections SQL, d’injecter des…"
-        },
-        {
-          "title": "73602512/26 - Vulnérabilités critiques non corrigées activement exploitées affectant…",
-          "link": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-non-corrigees-activement-exploitees-affectant-papercut-ngmf",
-          "date": " ",
-          "description": "Plusieurs vulnérabilités critiques (zero-day) non encore corrigées affectent les serveurs d’application PaperCut NG/MF exposés sur Internet. Ces failles font actuellement l’objet d’une exploitation…"
         }
       ]
     }
