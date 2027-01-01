@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:09:53.133298+00:00",
+  "generated_at": "2027-01-01T21:32:41.104292+00:00",
   "sources": {
     "US-CERT": {
       "items": [
@@ -68,75 +68,14 @@
     "CERT-FR": {
       "items": []
     },
-    "IBM-X-FORCE-EXCHANGE": {
-      "items": []
-    },
-    "VulDB": {
-      "items": [
-        {
-          "title": "CVE-2026-163674  eanygo SadernT 4.2.27.25 authorization",
-          "link": "https://vuldb.com/vuln/468292",
-          "date": "Thu, 31 Dec 2026 21:43:22 +0100",
-          "description": "A vulnerability was found in eanygo SadernT 4.2.27.25. It has been classified as critical. Affected is an unknown function. Performing a manipulation results in authorization bypass.This vulnerabili"
-        },
-        {
-          "title": "CVE-2026-163672  eanygo SadernT up to 4.2.27.25 sql injection",
-          "link": "https://vuldb.com/vuln/468291",
-          "date": "Thu, 31 Dec 2026 21:26:56 +0100",
-          "description": "A vulnerability was found in eanygo SadernT up to 4.2.27.25 and classified as critical. This impacts an unknown function. Such manipulation leads to sql injection.This vulnerability is referenced as"
-        },
-        {
-          "title": "CVE-2026-109880  Elementor Website Builder Plugin up to 4.4.3 on WordPress cross-site request forgery",
-          "link": "https://vuldb.com/vuln/468290",
-          "date": "Thu, 31 Dec 2026 21:26:20 +0100",
-          "description": "A vulnerability has been found in Elementor Website Builder Plugin up to 4.4.3 on WordPress and classified as problematic. This affects an unknown function. This manipulation causes cross-site request"
-        },
-        {
-          "title": "CVE-2026-163600  Cpanel::JSON::XS up to 4.83 Decoding decode_tag memory leak",
-          "link": "https://vuldb.com/vuln/468289",
-          "date": "Thu, 31 Dec 2026 21:18:50 +0100",
-          "description": "A vulnerability, which was classified as critical, was found in Cpanel::JSON::XS up to 4.83. The impacted element is the function decode_tag of the component Decoding. The manipulation results in memo"
-        },
-        {
-          "title": "CVE-2026-134878  cPanel Cpanel::JSON::XS up to 4.82 JSON Decoder decode_hv memory leak",
-          "link": "https://vuldb.com/vuln/468288",
-          "date": "Thu, 31 Dec 2026 21:18:21 +0100",
-          "description": "A vulnerability, which was classified as problematic, has been found in cPanel Cpanel::JSON::XS up to 4.82. The affected element is the function decode_hv of the component JSON Decoder. The manipulati"
-        },
-        {
-          "title": "CVE-2026-163622  cPanel Cpanel::JSON::XS up to 4.83 _decode_str encoding error",
-          "link": "https://vuldb.com/vuln/468287",
-          "date": "Thu, 31 Dec 2026 21:18:21 +0100",
-          "description": "A vulnerability classified as critical was found in cPanel Cpanel::JSON::XS up to 4.83. Impacted is the function _decode_str. Executing a manipulation can lead to encoding error.This vulnerability i"
-        },
-        {
-          "title": "CVE-2026-131932  Cpanel::JSON::XS up to 4.81 JSON Decoding decode_av/decode_hv allocation of resources",
-          "link": "https://vuldb.com/vuln/468286",
-          "date": "Thu, 31 Dec 2026 21:17:48 +0100",
-          "description": "A vulnerability classified as critical has been found in Cpanel::JSON::XS up to 4.81. This issue affects the function decode_av/decode_hv of the component JSON Decoding. Performing a manipulation resu"
-        },
-        {
-          "title": "CVE-2026-134877  cPanel Cpanel::JSON::XS up to 4.82 THAW decode_av/decode_hv memory leak",
-          "link": "https://vuldb.com/vuln/468285",
-          "date": "Thu, 31 Dec 2026 21:17:44 +0100",
-          "description": "A vulnerability described as problematic has been identified in cPanel Cpanel::JSON::XS up to 4.82. This vulnerability affects the function decode_av/decode_hv of the component THAW. Such manipulation"
-        },
-        {
-          "title": "CVE-2026-163602  cPanel Cpanel::JSON::XS up to 4.83 incr_parse double free",
-          "link": "https://vuldb.com/vuln/468284",
-          "date": "Thu, 31 Dec 2026 21:17:20 +0100",
-          "description": "A vulnerability marked as very critical has been reported in cPanel Cpanel::JSON::XS up to 4.83. This affects the function incr_parse. This manipulation causes double free.This vulnerability appears"
-        },
-        {
-          "title": "CVE-2026-163599  cPanel JSON::XS up to 4.83 Canonical Encoding he_cmp_slow memory allocation",
-          "link": "https://vuldb.com/vuln/468283",
-          "date": "Thu, 31 Dec 2026 21:16:38 +0100",
-          "description": "A vulnerability labeled as problematic has been found in cPanel JSON::XS up to 4.83. Affected by this issue is the function he_cmp_slow of the component Canonical Encoding. The manipulation results in"
-        }
-      ]
-    },
     "OBS-Vigilance": {
       "items": [
+        {
+          "title": "Chrome  Edge  Opera: multiple vulnerabilities dated 01/04/2026",
+          "link": "https://vigilance.fr/vulnerability/Chrome-Edge-Opera-multiple-vulnerabilities-dated-01-04-2026-50308",
+          "date": "Visit link for details",
+          "description": "An attacker can use several vulnerabilities of Chrome  Edge  Opera, dated 01/04/2026..."
+        },
         {
           "title": "Node.js Axios: code execution via Compromised GitHub",
           "link": "https://vigilance.fr/vulnerability/Node-js-Axios-code-execution-via-Compromised-GitHub-50295",
@@ -190,12 +129,140 @@
           "link": "https://vigilance.fr/vulnerability/Python-Core-ingress-filtering-bypass-via-socket-getaddrinfo-53046",
           "date": "Visit link for details",
           "description": "An attacker can bypass filtering rules of Python Core, via socket.getaddrinfo()"
+        }
+      ]
+    },
+    "EU-CERT": {
+      "items": []
+    },
+    "CA-CCS": {
+      "items": [
+        {
+          "title": "Halo security advisory (AV26-1308) - Update 1",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/halo-security-advisory-av26-1308",
+          "date": "2026-12-31",
+          "description": "Visit link for details"
         },
         {
-          "title": "Kaspersky Endpoint Security: privilege escalation via Network Agent",
-          "link": "https://vigilance.fr/vulnerability/Kaspersky-Endpoint-Security-privilege-escalation-via-Network-Agent-53045",
-          "date": "Visit link for details",
-          "description": "An attacker can bypass restrictions of Kaspersky Endpoint Security, via Network Agent, in order to escalate his privileges..."
+          "title": "VMware security advisory (AV26-1279) – Update 1",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1279",
+          "date": "2026-12-30",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "Trellix security advisory (AV26-1293) - Update 1",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
+          "date": "2026-12-30",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "PaperCut security advisory (AV26-1305) - Update 1",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
+          "date": "2026-12-30",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "Ubiquiti security advisory (AV26-1309)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/ubiquiti-security-advisory-av26-1309",
+          "date": "2026-12-30",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "[Control systems] Hitachi security advisory (AV26-1307)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/control-systems-hitachi-security-advisory-av26-1307",
+          "date": "2026-12-29",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "Dell security advisory (AV26-1306)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1306",
+          "date": "2026-12-29",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "IBM security advisory (AV26-1304)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/ibm-security-advisory-av26-1304",
+          "date": "2026-12-29",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "SonicWall security advisory (AV26-1289) – Update 1",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1289",
+          "date": "2026-12-29",
+          "description": "Visit link for details"
+        },
+        {
+          "title": "Grafana security advisory (AV26-1303)",
+          "link": "https://www.cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1303",
+          "date": "2026-12-24",
+          "description": "Visit link for details"
+        }
+      ]
+    },
+    "ZERODAYINITIATIVE": {
+      "items": []
+    },
+    "VulDB": {
+      "items": [
+        {
+          "title": "CVE-2026-162595  Plugins360 Labs All-in-One Video Gallery Plugin up to 5.4.x on WordPress cross site scripting",
+          "link": "https://vuldb.com/vuln/468661",
+          "date": "Fri, 01 Jan 2027 21:32:34 +0100",
+          "description": "A vulnerability labeled as problematic has been found in Plugins360 Labs All-in-One Video Gallery Plugin up to 5.4.x on WordPress. Impacted is an unknown function. The manipulation results in cross si"
+        },
+        {
+          "title": "CVE-2026-162597  Plugins360 Labs All-in-One Video Gallery up to 5.4.x on WordPress allocation of resources",
+          "link": "https://vuldb.com/vuln/468660",
+          "date": "Fri, 01 Jan 2027 21:31:24 +0100",
+          "description": "A vulnerability identified as problematic has been detected in Plugins360 Labs All-in-One Video Gallery up to 5.4.x on WordPress. This issue affects some unknown processing. The manipulation leads to"
+        },
+        {
+          "title": "CVE-2026-163990  LiteSpeedTech LiteSpeed Web Server/OpenLiteSpeed up to 6.3.6/1.9.2 CGI fixStderrLogPermission LS_STDERR_LOG privileges management",
+          "link": "https://vuldb.com/vuln/468659",
+          "date": "Fri, 01 Jan 2027 21:14:27 +0100",
+          "description": "A vulnerability categorized as critical has been discovered in LiteSpeedTech LiteSpeed Web Server and OpenLiteSpeed up to 6.3.6/1.9.2. This vulnerability affects the function fixStderrLogPermission of"
+        },
+        {
+          "title": "CVE-2026-147263  webfactory Email Log Plugin up to 2.64 on WordPress cross site scripting",
+          "link": "https://vuldb.com/vuln/468658",
+          "date": "Fri, 01 Jan 2027 20:44:08 +0100",
+          "description": "A vulnerability was found in webfactory Email Log Plugin up to 2.64 on WordPress. It has been rated as problematic. This affects an unknown part. Performing a manipulation results in cross site script"
+        },
+        {
+          "title": "CVE-2026-156503  Cozmoslabs TranslatePress Plugin up to 3.4.3 on WordPress Translation Dictionary trp-ajax.php wp_mail_filter language information disclosure",
+          "link": "https://vuldb.com/vuln/468657",
+          "date": "Fri, 01 Jan 2027 20:43:25 +0100",
+          "description": "A vulnerability was found in Cozmoslabs TranslatePress Plugin up to 3.4.3 on WordPress. It has been declared as problematic. Affected by this issue is the function wp_mail_filter of the file trp-ajax."
+        },
+        {
+          "title": "CVE-2026-86266  Apache Kyuubi LDAP Authentication improper authorization",
+          "link": "https://vuldb.com/vuln/468656",
+          "date": "Fri, 01 Jan 2027 20:29:09 +0100",
+          "description": "A vulnerability was found in Apache Kyuubi. It has been classified as critical. Affected by this vulnerability is an unknown functionality of the component LDAP Authentication. This manipulation cause"
+        },
+        {
+          "title": "CVE-2026-102617  Apache Kyuubi Hive JDBC driver code injection",
+          "link": "https://vuldb.com/vuln/468655",
+          "date": "Fri, 01 Jan 2027 20:28:22 +0100",
+          "description": "A vulnerability was found in Apache Kyuubi and classified as critical. Affected is an unknown function of the component Hive JDBC driver. The manipulation results in code injection.This vulnerabilit"
+        },
+        {
+          "title": "CVE-2026-163989  D-Link DIR-X1550 1.00B06 LuCI MTK Wi-Fi Controller mtkwifi.lua vif_enable iface os command injection",
+          "link": "https://vuldb.com/vuln/468654",
+          "date": "Fri, 01 Jan 2027 20:25:56 +0100",
+          "description": "A vulnerability has been found in D-Link DIR-X1550 1.00B06 and classified as very critical. This impacts the function vif_enable of the file /usr/lib/lua/luci/controller/mtkwifi.lua of the component L"
+        },
+        {
+          "title": "CVE-2026-163988  PHPGurukul News Portal 4.1 newsportal.sql information disclosure",
+          "link": "https://vuldb.com/vuln/468653",
+          "date": "Fri, 01 Jan 2027 20:25:51 +0100",
+          "description": "A vulnerability, which was classified as problematic, was found in PHPGurukul News Portal 4.1. This affects an unknown function of the file newsportal.sql. Executing a manipulation can lead to informa"
+        },
+        {
+          "title": "CVE-2026-162599  Webful Creations RepairBuddy Plugin up to 4.1247 on WordPress cross site scripting",
+          "link": "https://vuldb.com/vuln/468652",
+          "date": "Fri, 01 Jan 2027 20:10:26 +0100",
+          "description": "A vulnerability, which was classified as problematic, has been found in Webful Creations RepairBuddy Plugin up to 4.1247 on WordPress. The impacted element is an unknown function. Performing a manipul"
         }
       ]
     },
@@ -263,136 +330,8 @@
         }
       ]
     },
-    "ZERODAYINITIATIVE": {
+    "IBM-X-FORCE-EXCHANGE": {
       "items": []
-    },
-    "CA-CCS": {
-      "items": [
-        {
-          "title": "Halo security advisory (AV26-1308) - Update 1",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/halo-security-advisory-av26-1308",
-          "date": "2026-12-31",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "VMware security advisory (AV26-1279) – Update 1",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1279",
-          "date": "2026-12-30",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "Trellix security advisory (AV26-1293) - Update 1",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
-          "date": "2026-12-30",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "PaperCut security advisory (AV26-1305) - Update 1",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
-          "date": "2026-12-30",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "Ubiquiti security advisory (AV26-1309)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/ubiquiti-security-advisory-av26-1309",
-          "date": "2026-12-30",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "[Control systems] Hitachi security advisory (AV26-1307)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/control-systems-hitachi-security-advisory-av26-1307",
-          "date": "2026-12-29",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "Dell security advisory (AV26-1306)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1306",
-          "date": "2026-12-29",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "IBM security advisory (AV26-1304)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/ibm-security-advisory-av26-1304",
-          "date": "2026-12-29",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "SonicWall security advisory (AV26-1289) – Update 1",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1289",
-          "date": "2026-12-29",
-          "description": "Visit link for details"
-        },
-        {
-          "title": "Grafana security advisory (AV26-1303)",
-          "link": "https://www.cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1303",
-          "date": "2026-12-24",
-          "description": "Visit link for details"
-        }
-      ]
-    },
-    "EU-CERT": {
-      "items": [
-        {
-          "title": "2026-029: Critical Vulnerability in Keycloak",
-          "link": "https://cert.europa.eu/publications/security-advisories/2026-029/",
-          "date": "Monday, December 21, 2026 04:48:57 PM CET",
-          "description": "On 15 December 2026, RedHat published an advisory addressing a critical authentication bypass affecting Keycloak deployments configured with external identity brokering. An attacker could exploit this vulnerability to impersonate local users, including realm administrators."
-        },
-        {
-          "title": "2026-028: Critical Vulnerability in Cisco ASA and FTD",
-          "link": "https://cert.europa.eu/publications/security-advisories/2026-028/",
-          "date": "Thursday, December 17, 2026 11:31:02 AM CET",
-          "description": "On 16 December 2026, Cisco published a security advisory addressing a critical vulnerability affecting Cisco Secure Firewall Adaptive Security Appliance (ASA) and Firewall Threat Defense (FTD) software. The vulnerability could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. According to Cisco, the vulnerability was fixed in the first fixed releases that are listed in the security hardening advisory published in September 2026."
-        },
-        {
-          "title": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
-          "link": "https://cert.europa.eu/publications/security-advisories/2026-027/",
-          "date": "Thursday, December 10, 2026 11:19:17 PM CET",
-          "description": "On 10 December 2026, Citrix published a security bulletin addressing 12 vulnerabilities affecting NetScaler ADC, NetScaler Gateway and NetScaler SVM, among which 4 are critical."
-        },
-        {
-          "title": "2026-026: Critical Code Injection Vulnerability in Cisco Secure Email Gateway",
-          "link": "https://cert.europa.eu/publications/security-advisories/2026-026/",
-          "date": "Thursday, December 10, 2026 02:36:06 PM CET",
-          "description": "On 9 December 2026, Cisco published a security advisory addressing a code injection vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway. The vulnerability could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system by sending a crafted email through an affected device."
-        },
-        {
-          "title": "2026-025: Critical Vulnerability in F5 BIG-IP Access Policy Manager",
-          "link": "https://cert.europa.eu/publications/security-advisories/2026-025/",
-          "date": "Thursday, December 10, 2026 02:35:33 PM CET",
-          "description": "On 9 December 2026, F5 published a security advisory and an out-of-band security notification addressing a critical vulnerability affecting BIG-IP Access Policy Manager (APM) with a configured Virtual Desktop Infrastructure (VDI) profile. An unauthenticated remote attacker can exploit the flaw to run arbitrary code."
-        },
-        {
-          "title": "2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys",
-          "link": "https://cert.europa.eu/publications/security-advisories/2026-024/",
-          "date": "Thursday, December 10, 2026 10:05:24 PM CET",
-          "description": "On 8 December 2026, Microsoft released security updates addressing two critical vulnerabilities affecting web servers running Microsoft Internet Information Services (IIS):"
-        },
-        {
-          "title": "2026-023: Critical Zero-Day Vulnerability in Microsoft Exchange Server",
-          "link": "https://cert.europa.eu/publications/security-advisories/2026-023/",
-          "date": "Monday, December 07, 2026 03:16:17 PM CET",
-          "description": "On 6 December 2026, Microsoft published a security advisory for a vulnerability affecting Exchange Server Outlook Web Access (OWA), tracked as CVE-2026-145693, which can lead to arbitrary JavaScript being executed in the user's browser context."
-        },
-        {
-          "title": "2026-022: Critical vulnerabilities in Nginx",
-          "link": "https://cert.europa.eu/publications/security-advisories/2026-022/",
-          "date": "Wednesday, November 18, 2026 06:30:42 PM CET",
-          "description": "On 18 November 2026, F5 published an advisory addressing five vulnerabilities in NGINX that allow an unauthenticated remote attacker to execute code with the privileges of the NGINX worker process."
-        },
-        {
-          "title": "2026-021: High Severity Vulnerability in Java SE and OpenJDK",
-          "link": "https://cert.europa.eu/publications/security-advisories/2026-021/",
-          "date": "Wednesday, November 18, 2026 10:11:05 AM CET",
-          "description": "On 17 November 2026, Oracle and the OpenJDK project released fixes for CVE-2026-114938, a high severity vulnerability in OpenJDK which could lead, under certain circumstances, in unauthenticated Remote Code Execution (RCE)."
-        },
-        {
-          "title": "2026-020: Critical Vulnerabilities in Citrix NetScaler ADC and NetScaler Gateway",
-          "link": "https://cert.europa.eu/publications/security-advisories/2026-020/",
-          "date": "Thursday, November 12, 2026 06:20:53 PM CET",
-          "description": "On 12 November 2026, the Cloud Software Group published security bulletins for its Citrix products addressing 28 memory flaws in Citrix NetScaler ADC and Citrix NetScaler Gateway. One of these vulnerabilities, CVE-2026-120868, affects every deployment, including those using the default configuration. The vendor bulletin describes the impact as unpredictable behaviour and denial of service."
-        }
-      ]
     },
     "MA-CERT": {
       "items": [
